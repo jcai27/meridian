@@ -139,38 +139,38 @@ export function AgentHomeView({
   const isHomeCanvas = !spawning && !activeRun && !activeSchedule;
 
   return (
-    <div className="flex-1 min-h-0 flex flex-col overflow-hidden bg-white">
+    <div className="flex-1 min-h-0 flex flex-col overflow-hidden bg-[#F2F1EC]">
       {toast && (
-        <div className="fixed top-16 right-6 z-50 bg-[#141413] text-[#FAF9F6] text-xs px-4 py-2 rounded-md shadow-md">
+        <div className="fixed top-16 right-6 z-50 bg-[#141413] text-[#FAF9F6] text-xs font-semibold px-4 py-2 rounded-lg shadow-lg">
           {toast}
         </div>
       )}
 
-      {/* Minimal Back Header (only inside an active thread or schedule) */}
+      {/* Clear Back Header (only inside an active thread or schedule) */}
       {!isHomeCanvas && (
-        <div className="px-7 py-3 border-b border-[#EFECE6] flex items-center justify-between gap-3 shrink-0">
+        <div className="px-7 py-3.5 border-b border-[#DCD8CF] bg-white flex items-center justify-between gap-3 shrink-0">
           <button
             onClick={() => {
               setActiveRunId(null);
               setSelectedScheduleId(null);
             }}
-            className="inline-flex items-center gap-1.5 text-xs text-[#57554F] hover:text-[#141413] font-medium cursor-pointer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-[#D4D0C7] bg-[#FAF9F6] hover:bg-[#EFECE6] text-xs font-semibold text-[#141413] cursor-pointer transition"
           >
             <ArrowLeft className="w-3.5 h-3.5" />
-            Home
+            Back to Home
           </button>
 
           {activeSchedule && (
             <div className="flex items-center gap-2">
               <button
                 onClick={() => handleToggleSchedule(activeSchedule)}
-                className="px-2.5 py-1 rounded border border-[#DFDCD4] text-xs text-[#57554F] hover:text-[#141413] cursor-pointer"
+                className="px-3 py-1.5 rounded-lg border border-[#D4D0C7] bg-[#FAF9F6] text-xs font-semibold text-[#44423D] hover:text-[#141413] cursor-pointer"
               >
                 {activeSchedule.enabled ? "Pause" : "Resume"}
               </button>
               <button
                 onClick={() => handleRunScheduleNow(activeSchedule)}
-                className="inline-flex items-center gap-1 px-3 py-1 rounded bg-[#141413] hover:bg-[#2B2A27] text-[#FAF9F6] text-xs font-medium cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#141413] hover:bg-[#2B2A27] text-white text-xs font-semibold cursor-pointer shadow-sm"
               >
                 <Play className="w-3 h-3 fill-current" />
                 Run Now
@@ -183,14 +183,14 @@ export function AgentHomeView({
       {/* Main Single-Column Stage */}
       <div className="flex-1 overflow-y-auto">
         {isHomeCanvas ? (
-          <div className="max-w-2xl mx-auto px-6 pt-20 pb-14 space-y-10">
-            {/* Simple Editorial Prompt + Command Box */}
+          <div className="max-w-2xl mx-auto px-6 pt-16 pb-14 space-y-8">
+            {/* Editorial Prompt + Elevated Command Card */}
             <div className="space-y-5">
-              <h1 className="font-serif text-[30px] leading-tight text-[#141413] tracking-[-0.015em] text-center">
+              <h1 className="font-serif text-[32px] font-semibold leading-tight text-[#141413] tracking-[-0.02em] text-center">
                 What should Meridian work on?
               </h1>
 
-              <div className="rounded-xl border border-[#DFDCD4] bg-white shadow-[0_2px_10px_rgba(20,20,19,0.04)] overflow-hidden focus-within:border-[#141413] transition">
+              <div className="rounded-xl border border-[#CFCBC2] bg-white shadow-[0_3px_14px_rgba(20,20,19,0.07)] overflow-hidden focus-within:border-[#141413] focus-within:ring-2 focus-within:ring-[#141413]/10 transition">
                 <textarea
                   rows={3}
                   value={promptInput}
@@ -202,15 +202,15 @@ export function AgentHomeView({
                     }
                   }}
                   placeholder="Assign a task or schedule a recurring job..."
-                  className="w-full px-4 pt-4 pb-2 text-[14px] text-[#141413] placeholder:text-[#9E9A90] focus:outline-none resize-none leading-relaxed"
+                  className="w-full px-4 pt-4 pb-2 text-[14.5px] text-[#141413] placeholder:text-[#8A877E] focus:outline-none resize-none leading-relaxed"
                 />
-                <div className="px-3.5 py-2.5 flex items-center justify-between gap-2">
-                  <div className="inline-flex items-center gap-1.5 text-[11px] text-[#78746C]">
+                <div className="px-4 py-2.5 bg-[#FAF9F6] border-t border-[#ECEAE4] flex items-center justify-between gap-2">
+                  <div className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#57554F]">
                     <CalendarClock className="w-3.5 h-3.5" />
                     <select
                       value={cadence}
                       onChange={(e) => setCadence(e.target.value)}
-                      className="bg-transparent text-[11.5px] text-[#57554F] hover:text-[#141413] focus:outline-none cursor-pointer"
+                      className="bg-transparent text-xs font-semibold text-[#44423D] hover:text-[#141413] focus:outline-none cursor-pointer"
                     >
                       {CADENCE_OPTIONS.map((opt) => (
                         <option key={opt.label} value={opt.value}>
@@ -223,7 +223,7 @@ export function AgentHomeView({
                   <button
                     onClick={() => handleSubmit()}
                     disabled={!promptInput.trim() || spawning}
-                    className="w-7 h-7 rounded-md bg-[#141413] hover:bg-[#2B2A27] disabled:opacity-30 text-[#FAF9F6] flex items-center justify-center transition cursor-pointer"
+                    className="w-8 h-8 rounded-lg bg-[#141413] hover:bg-[#2B2A27] disabled:opacity-30 text-white flex items-center justify-center transition cursor-pointer shadow-sm"
                     title="Run agent"
                   >
                     <ArrowUp className="w-4 h-4" />
@@ -231,13 +231,13 @@ export function AgentHomeView({
                 </div>
               </div>
 
-              {/* Clean Single-Line Prompt Chips */}
+              {/* High-Contrast Prompt Chips */}
               <div className="flex flex-wrap items-center justify-center gap-2">
                 {QUICK_PROMPTS.map((item) => (
                   <button
                     key={item.label}
                     onClick={() => handleSubmit(item.prompt, item.cadence)}
-                    className="px-3 py-1.5 rounded-full border border-[#E6E4DD] bg-[#FAF9F6] hover:bg-[#F2F0EB] hover:border-[#CFCBC2] text-[12px] text-[#3B3A36] transition cursor-pointer"
+                    className="px-3.5 py-1.5 rounded-full border border-[#D4D0C7] bg-white hover:bg-[#141413] hover:text-white hover:border-[#141413] text-xs font-semibold text-[#2D2C29] shadow-[0_1px_2px_rgba(0,0,0,0.03)] transition cursor-pointer"
                   >
                     {item.label}
                   </button>
@@ -245,26 +245,26 @@ export function AgentHomeView({
               </div>
             </div>
 
-            {/* Recent Runs (only appears after user runs an agent) */}
+            {/* Recent Runs Card */}
             {runs.length > 0 && (
-              <div className="space-y-2 pt-2 border-t border-[#EFECE6]">
-                <div className="text-[10.5px] font-mono uppercase tracking-[0.06em] text-[#8A877E]">
+              <div className="bg-white border border-[#D8D4CA] rounded-xl shadow-[0_1px_3px_rgba(20,20,19,0.05)] overflow-hidden">
+                <div className="px-5 py-2.5 bg-[#F3F2EC] border-b border-[#DCD8CF] text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#57554F]">
                   Recent Runs
                 </div>
-                <div className="divide-y divide-[#F1EFEA]">
+                <div className="divide-y divide-[#ECEAE4]">
                   {runs.map((run) => (
                     <button
                       key={run.run_id}
                       onClick={() => setActiveRunId(run.run_id)}
-                      className="w-full py-2.5 flex items-center justify-between gap-4 text-left hover:bg-[#FAF9F6] px-2 -mx-2 rounded transition cursor-pointer"
+                      className="w-full px-5 py-3 flex items-center justify-between gap-4 text-left hover:bg-[#FAF9F5] transition cursor-pointer"
                     >
                       <div className="min-w-0 flex items-center gap-2.5">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#15803D] shrink-0" />
-                        <span className="text-[13px] text-[#141413] truncate">
+                        <span className="w-2 h-2 rounded-full bg-[#15803D] shrink-0" />
+                        <span className="text-[13px] font-semibold text-[#141413] truncate">
                           {run.prompt}
                         </span>
                       </div>
-                      <span className="text-[11px] font-mono text-[#8A877E] shrink-0">
+                      <span className="px-2 py-0.5 rounded bg-[#F3F2EC] border border-[#DCD8CF] text-[10.5px] font-mono font-semibold text-[#44423D] shrink-0">
                         {run.agent_name}
                       </span>
                     </button>
@@ -273,32 +273,34 @@ export function AgentHomeView({
               </div>
             )}
 
-            {/* Quiet Single-Line Scheduled Agents List */}
+            {/* Scheduled Agents Card */}
             {tasksState && tasksState.tasks.length > 0 && (
-              <div className="space-y-2 pt-2 border-t border-[#EFECE6]">
-                <div className="flex items-center justify-between text-[10.5px] font-mono uppercase tracking-[0.06em] text-[#8A877E]">
-                  <span>Scheduled</span>
-                  <span>{tasksState.active_count} active</span>
+              <div className="bg-white border border-[#D8D4CA] rounded-xl shadow-[0_1px_3px_rgba(20,20,19,0.05)] overflow-hidden">
+                <div className="px-5 py-2.5 bg-[#F3F2EC] border-b border-[#DCD8CF] flex items-center justify-between text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#57554F]">
+                  <span>Scheduled Agents</span>
+                  <span className="font-mono text-[#15803D]">
+                    {tasksState.active_count} Active
+                  </span>
                 </div>
-                <div className="divide-y divide-[#F1EFEA]">
+                <div className="divide-y divide-[#ECEAE4]">
                   {tasksState.tasks.map((task) => (
                     <div
                       key={task.task_id}
                       onClick={() => setSelectedScheduleId(task.task_id)}
-                      className="group py-2.5 px-2 -mx-2 rounded flex items-center justify-between gap-4 hover:bg-[#FAF9F6] transition cursor-pointer"
+                      className="group px-5 py-3.5 flex items-center justify-between gap-4 hover:bg-[#FAF9F5] transition cursor-pointer"
                     >
                       <div className="min-w-0 flex items-center gap-2.5">
                         <span
-                          className={`w-1.5 h-1.5 rounded-full shrink-0 ${
-                            task.enabled ? "bg-[#15803D]" : "bg-[#C8C4BA]"
+                          className={`w-2 h-2 rounded-full shrink-0 ${
+                            task.enabled ? "bg-[#15803D]" : "bg-[#B8B4AA]"
                           }`}
                         />
-                        <span className="text-[13px] text-[#141413] truncate">
+                        <span className="text-[13px] font-semibold text-[#141413] truncate">
                           {task.name}
                         </span>
                       </div>
                       <div className="flex items-center gap-3 shrink-0">
-                        <span className="text-[11px] font-mono text-[#8A877E] hidden sm:inline">
+                        <span className="px-2 py-0.5 rounded bg-[#F5F4F0] border border-[#E2DFD7] text-[11px] font-mono font-medium text-[#57554F] hidden sm:inline">
                           {task.cadence}
                         </span>
                         <button
@@ -306,7 +308,7 @@ export function AgentHomeView({
                             e.stopPropagation();
                             handleRunScheduleNow(task);
                           }}
-                          className="opacity-0 group-hover:opacity-100 text-[11px] font-medium text-[#141413] hover:underline cursor-pointer transition"
+                          className="px-2.5 py-1 rounded-md border border-[#D4D0C7] bg-white hover:bg-[#141413] hover:text-white hover:border-[#141413] text-[11px] font-semibold text-[#141413] cursor-pointer transition"
                         >
                           Run
                         </button>
@@ -318,8 +320,9 @@ export function AgentHomeView({
             )}
           </div>
         ) : (
-          /* Single-Column Thread View */
-          <div className="max-w-2xl mx-auto px-6 py-8 space-y-6">
+          /* Single-Column Thread View in Elevated White Sheet */
+          <div className="max-w-2xl mx-auto px-6 py-8">
+            <div className="bg-white border border-[#D8D4CA] rounded-xl shadow-[0_1px_4px_rgba(20,20,19,0.05)] p-7 space-y-6">
             {spawning && pendingPrompt && (
               <div className="space-y-4">
                 <div className="text-[15px] font-medium text-[#141413]">
@@ -648,13 +651,14 @@ export function AgentHomeView({
                 </div>
               </div>
             )}
+            </div>
           </div>
         )}
       </div>
 
-      {/* Minimal Bottom Composer (only when viewing a thread/schedule) */}
+      {/* Bottom Composer (only when viewing a thread/schedule) */}
       {!isHomeCanvas && (
-        <div className="px-6 py-3.5 border-t border-[#EFECE6] bg-white shrink-0">
+        <div className="px-6 py-3.5 border-t border-[#DCD8CF] bg-white shrink-0">
           <div className="max-w-2xl mx-auto flex items-center gap-2 border border-[#DFDCD4] rounded-lg px-3 py-1.5 focus-within:border-[#141413]">
             <input
               type="text"

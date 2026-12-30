@@ -320,45 +320,50 @@ export default function MeridianApp() {
   };
 
   return (
-    <div className="h-screen w-screen overflow-hidden flex bg-[#FAF9F6] text-[#141413]">
-      {/* Left Navigation Rail — One Dedicated Tab Per Operational Task */}
-      <aside className="hidden md:flex w-[240px] shrink-0 flex-col bg-[#F5F4F0] border-r border-[#E6E4DD] select-none">
+    <div className="h-screen w-screen overflow-hidden flex bg-[#F2F1EC] text-[#141413]">
+      {/* Left Navigation Rail — High-Contrast Matte Obsidian Shell */}
+      <aside className="hidden md:flex w-[252px] shrink-0 flex-col bg-[#141413] text-[#FAF9F6] border-r border-[#262523] select-none">
         {/* Editorial Wordmark */}
-        <div className="h-[52px] px-5 flex items-center gap-2.5 border-b border-[#E6E4DD]">
-          <svg
-            width="18"
-            height="18"
-            viewBox="0 0 20 20"
-            fill="none"
-            className="text-[#141413] shrink-0"
-            aria-hidden="true"
-          >
-            <rect
-              x="1.5"
-              y="1.5"
-              width="17"
-              height="17"
-              rx="2.5"
-              stroke="currentColor"
-              strokeWidth="1.4"
-            />
-            <path
-              d="M5.5 14V6L10 11L14.5 6V14"
-              stroke="currentColor"
-              strokeWidth="1.4"
-              strokeLinecap="square"
-              strokeLinejoin="miter"
-            />
-          </svg>
-          <span className="font-serif text-[18px] tracking-[-0.01em] text-[#141413]">
-            Meridian
+        <div className="h-[56px] px-5 flex items-center justify-between border-b border-[#262523]">
+          <div className="flex items-center gap-2.5">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              fill="none"
+              className="text-white shrink-0"
+              aria-hidden="true"
+            >
+              <rect
+                x="1.5"
+                y="1.5"
+                width="17"
+                height="17"
+                rx="3"
+                stroke="currentColor"
+                strokeWidth="1.6"
+              />
+              <path
+                d="M5.5 14V6L10 11L14.5 6V14"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="square"
+                strokeLinejoin="miter"
+              />
+            </svg>
+            <span className="font-serif text-[19px] font-semibold tracking-[-0.01em] text-white">
+              Meridian
+            </span>
+          </div>
+          <span className="font-mono text-[10px] font-semibold uppercase tracking-[0.06em] px-1.5 py-0.5 rounded bg-[#262523] text-[#B8B4AA] border border-[#353330]">
+            Fund IV
           </span>
         </div>
 
         {/* Task-Specific Navigation */}
-        <div className="flex-1 overflow-y-auto px-3 py-4 space-y-5">
+        <div className="flex-1 overflow-y-auto px-3 py-4 space-y-6">
           <div className="space-y-1">
-            <div className="px-2.5 pb-1 text-[10px] font-mono uppercase tracking-[0.07em] text-[#8A877E]">
+            <div className="px-2.5 pb-1.5 text-[10px] font-bold uppercase tracking-[0.11em] text-[#7D7A72]">
               Workflows
             </div>
             {navItems.map((item) => {
@@ -367,16 +372,19 @@ export default function MeridianApp() {
                 <button
                   key={item.id}
                   onClick={() => setActiveModule(item.id)}
-                  className={`w-full flex items-center justify-between px-2.5 py-2 rounded-md text-left transition cursor-pointer ${
+                  className={`w-full relative flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer ${
                     active
-                      ? "bg-[#EAE8E1] text-[#141413]"
-                      : "text-[#57554F] hover:bg-[#EFECE6] hover:text-[#141413]"
+                      ? "bg-[#2A2926] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-[#3D3B37]"
+                      : "text-[#B5B1A7] hover:bg-[#1F1E1C] hover:text-white"
                   }`}
                 >
+                  {active && (
+                    <span className="absolute left-0 top-2 bottom-2 w-[3px] rounded-r bg-[#FAF9F6]" />
+                  )}
                   <div className="flex items-start gap-2.5 min-w-0">
                     <span
                       className={`mt-0.5 shrink-0 ${
-                        active ? "text-[#141413]" : "text-[#78746C]"
+                        active ? "text-white" : "text-[#8A867E]"
                       }`}
                     >
                       {item.icon}
@@ -384,22 +392,28 @@ export default function MeridianApp() {
                     <div className="min-w-0">
                       <div
                         className={`text-[13px] leading-tight ${
-                          active ? "font-medium" : "font-normal"
+                          active ? "font-semibold text-white" : "font-medium"
                         }`}
                       >
                         {item.label}
                       </div>
-                      <div className="text-[10.5px] text-[#8A877E] truncate mt-0.5">
+                      <div
+                        className={`text-[10.5px] truncate mt-0.5 ${
+                          active ? "text-[#C5C1B8]" : "text-[#78746D]"
+                        }`}
+                      >
                         {item.subtitle}
                       </div>
                     </div>
                   </div>
                   {item.meta !== undefined && (
                     <span
-                      className={`font-mono text-[10.5px] tabular-nums shrink-0 ml-2 ${
+                      className={`font-mono text-[10.5px] tabular-nums shrink-0 ml-2 px-1.5 py-0.5 rounded font-semibold ${
                         item.alert
-                          ? "text-[#991B1B] font-semibold"
-                          : "text-[#8A877E]"
+                          ? "bg-[#991B1B] text-[#FEE2E2]"
+                          : active
+                          ? "bg-[#FAF9F6] text-[#141413]"
+                          : "bg-[#22211F] text-[#9C988F]"
                       }`}
                     >
                       {item.meta}
@@ -410,25 +424,28 @@ export default function MeridianApp() {
             })}
           </div>
 
-          {/* System Section (Connectors) */}
-          <div className="pt-4 border-t border-[#E6E4DD] space-y-1">
-            <div className="px-2.5 pb-1 text-[10px] font-mono uppercase tracking-[0.07em] text-[#8A877E]">
+          {/* System Section (Connectors & Master Data) */}
+          <div className="pt-4 border-t border-[#262523] space-y-1">
+            <div className="px-2.5 pb-1.5 text-[10px] font-bold uppercase tracking-[0.11em] text-[#7D7A72]">
               System
             </div>
             <button
               onClick={() => setActiveModule("connectors")}
-              className={`w-full flex items-center justify-between px-2.5 py-2 rounded-md text-left transition cursor-pointer ${
+              className={`w-full relative flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer ${
                 activeModule === "connectors"
-                  ? "bg-[#EAE8E1] text-[#141413]"
-                  : "text-[#57554F] hover:bg-[#EFECE6] hover:text-[#141413]"
+                  ? "bg-[#2A2926] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-[#3D3B37]"
+                  : "text-[#B5B1A7] hover:bg-[#1F1E1C] hover:text-white"
               }`}
             >
+              {activeModule === "connectors" && (
+                <span className="absolute left-0 top-2 bottom-2 w-[3px] rounded-r bg-[#FAF9F6]" />
+              )}
               <div className="flex items-start gap-2.5 min-w-0">
                 <span
                   className={`mt-0.5 shrink-0 ${
                     activeModule === "connectors"
-                      ? "text-[#141413]"
-                      : "text-[#78746C]"
+                      ? "text-white"
+                      : "text-[#8A867E]"
                   }`}
                 >
                   <Plug className="w-4 h-4" />
@@ -437,19 +454,25 @@ export default function MeridianApp() {
                   <div
                     className={`text-[13px] leading-tight ${
                       activeModule === "connectors"
-                        ? "font-medium"
-                        : "font-normal"
+                        ? "font-semibold text-white"
+                        : "font-medium"
                     }`}
                   >
                     Connectors
                   </div>
-                  <div className="text-[10.5px] text-[#8A877E] truncate mt-0.5">
+                  <div
+                    className={`text-[10.5px] truncate mt-0.5 ${
+                      activeModule === "connectors"
+                        ? "text-[#C5C1B8]"
+                        : "text-[#78746D]"
+                    }`}
+                  >
                     Integrations &amp; sync
                   </div>
                 </div>
               </div>
               {connectorsState && (
-                <span className="font-mono text-[10.5px] tabular-nums shrink-0 ml-2 text-[#166534] font-medium">
+                <span className="font-mono text-[10.5px] tabular-nums shrink-0 ml-2 px-1.5 py-0.5 rounded font-semibold bg-[#14532D] text-[#BBF7D0]">
                   {connectorsState.connected_count}
                 </span>
               )}
@@ -457,18 +480,21 @@ export default function MeridianApp() {
 
             <button
               onClick={() => setActiveModule("master_data")}
-              className={`w-full flex items-center justify-between px-2.5 py-2 rounded-md text-left transition cursor-pointer ${
+              className={`w-full relative flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer ${
                 activeModule === "master_data"
-                  ? "bg-[#EAE8E1] text-[#141413]"
-                  : "text-[#57554F] hover:bg-[#EFECE6] hover:text-[#141413]"
+                  ? "bg-[#2A2926] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-[#3D3B37]"
+                  : "text-[#B5B1A7] hover:bg-[#1F1E1C] hover:text-white"
               }`}
             >
+              {activeModule === "master_data" && (
+                <span className="absolute left-0 top-2 bottom-2 w-[3px] rounded-r bg-[#FAF9F6]" />
+              )}
               <div className="flex items-start gap-2.5 min-w-0">
                 <span
                   className={`mt-0.5 shrink-0 ${
                     activeModule === "master_data"
-                      ? "text-[#141413]"
-                      : "text-[#78746C]"
+                      ? "text-white"
+                      : "text-[#8A867E]"
                   }`}
                 >
                   <Database className="w-4 h-4" />
@@ -477,19 +503,31 @@ export default function MeridianApp() {
                   <div
                     className={`text-[13px] leading-tight ${
                       activeModule === "master_data"
-                        ? "font-medium"
-                        : "font-normal"
+                        ? "font-semibold text-white"
+                        : "font-medium"
                     }`}
                   >
                     Master Data
                   </div>
-                  <div className="text-[10.5px] text-[#8A877E] truncate mt-0.5">
+                  <div
+                    className={`text-[10.5px] truncate mt-0.5 ${
+                      activeModule === "master_data"
+                        ? "text-[#C5C1B8]"
+                        : "text-[#78746D]"
+                    }`}
+                  >
                     Entities, facts &amp; rules
                   </div>
                 </div>
               </div>
               {masterData && (
-                <span className="font-mono text-[10.5px] tabular-nums shrink-0 ml-2 text-[#8A877E]">
+                <span
+                  className={`font-mono text-[10.5px] tabular-nums shrink-0 ml-2 px-1.5 py-0.5 rounded font-semibold ${
+                    activeModule === "master_data"
+                      ? "bg-[#FAF9F6] text-[#141413]"
+                      : "bg-[#22211F] text-[#9C988F]"
+                  }`}
+                >
                   {masterData.summary.locked_facts}
                 </span>
               )}
@@ -497,44 +535,42 @@ export default function MeridianApp() {
           </div>
 
           {/* Active Fund Context */}
-          <div className="px-2.5 pt-4 border-t border-[#E6E4DD] space-y-2 text-[12px]">
-            <div className="text-[10px] font-mono uppercase tracking-[0.07em] text-[#8A877E]">
-              Fund Scope
+          <div className="mx-1 p-3 rounded-lg bg-[#1D1C1A] border border-[#2C2B28] space-y-1 text-[12px]">
+            <div className="text-[10px] font-bold uppercase tracking-[0.1em] text-[#7D7A72]">
+              Active Fund
             </div>
-            <div>
-              <div className="font-medium text-[#141413]">
-                Meridian Capital IV
-              </div>
-              <div className="text-[11px] text-[#78746C]">
-                Target $1.25B · As of Sep 30, 2026
-              </div>
+            <div className="font-semibold text-[#FAF9F6]">
+              Meridian Capital IV
+            </div>
+            <div className="text-[11px] text-[#9A968E]">
+              Target $1.25B · As of Sep 30, 2026
             </div>
           </div>
         </div>
 
         {/* Maker-Checker Persona Footer */}
-        <div className="p-3 border-t border-[#E6E4DD] space-y-2.5 bg-[#F2F0EB]">
+        <div className="p-3.5 border-t border-[#262523] space-y-2.5 bg-[#10100F]">
           <div className="px-1">
-            <div className="text-[12px] font-medium text-[#141413]">
+            <div className="text-[12.5px] font-semibold text-white">
               {role === "Compliance Officer" ? "Sarah Jenkins" : "Alex Rivera"}
             </div>
-            <div className="text-[10.5px] text-[#78746C]">
+            <div className="text-[11px] text-[#8E8A81]">
               {role === "Compliance Officer"
                 ? "Chief Compliance Officer"
                 : "Investor Relations Associate"}
             </div>
           </div>
-          <div className="grid grid-cols-2 bg-[#E6E4DD] p-0.5 rounded-md text-[11px]">
+          <div className="grid grid-cols-2 bg-[#22211F] p-0.5 rounded-md text-[11px] border border-[#32302C]">
             {(["IR Associate", "Compliance Officer"] as UserRole[]).map((r) => {
               const selected = role === r;
               return (
                 <button
                   key={r}
                   onClick={() => setRole(r)}
-                  className={`py-1 px-2 rounded-[4px] font-medium transition cursor-pointer ${
+                  className={`py-1.5 px-2 rounded-[4px] font-semibold transition cursor-pointer ${
                     selected
-                      ? "bg-white text-[#141413] shadow-[0_1px_2px_rgba(0,0,0,0.06)]"
-                      : "text-[#66635B] hover:text-[#141413]"
+                      ? "bg-[#FAF9F6] text-[#141413] shadow-sm"
+                      : "text-[#9A968E] hover:text-white"
                   }`}
                 >
                   {r === "Compliance Officer" ? "CCO" : "IR"}
@@ -546,18 +582,18 @@ export default function MeridianApp() {
       </aside>
 
       {/* Main Content Area */}
-      <div className="flex-1 min-w-0 flex flex-col overflow-hidden">
-        {/* Clean Top Breadcrumb Bar */}
-        <header className="h-[52px] shrink-0 px-6 bg-white border-b border-[#E6E4DD] flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 text-xs min-w-0">
-            <span className="md:hidden font-serif text-base text-[#141413] mr-2">
+      <div className="flex-1 min-w-0 flex flex-col overflow-hidden bg-[#F2F1EC]">
+        {/* High-Contrast Top Breadcrumb Bar */}
+        <header className="h-[56px] shrink-0 px-7 bg-white border-b border-[#DCD8CF] flex items-center justify-between gap-4 shadow-[0_1px_2px_rgba(0,0,0,0.03)] z-20">
+          <div className="flex items-center gap-2.5 min-w-0">
+            <span className="md:hidden font-serif font-semibold text-base text-[#141413] mr-1">
               Meridian
             </span>
-            <span className="text-[#8A877E] hidden sm:inline">
-              Meridian Capital Partners — Fund IV
+            <span className="hidden sm:inline-flex items-center px-2 py-0.5 rounded bg-[#F1EFEA] border border-[#DFDCD4] text-[10.5px] font-bold uppercase tracking-[0.06em] text-[#57554F]">
+              Meridian Fund IV
             </span>
-            <span className="text-[#C8C4BA] hidden sm:inline">/</span>
-            <span className="font-medium text-[#141413] truncate">
+            <span className="text-[#C2BEB5] hidden sm:inline font-medium">/</span>
+            <span className="text-[14px] font-bold tracking-[-0.01em] text-[#141413] truncate">
               {currentLabel}
             </span>
           </div>
@@ -568,7 +604,7 @@ export default function MeridianApp() {
                 <button
                   key={item.id}
                   onClick={() => setActiveModule(item.id)}
-                  className={`px-2 py-1 rounded text-[11px] font-medium whitespace-nowrap ${
+                  className={`px-2.5 py-1 rounded-md text-[11px] font-semibold whitespace-nowrap ${
                     activeModule === item.id
                       ? "bg-[#141413] text-white"
                       : "text-[#57554F]"
@@ -579,12 +615,24 @@ export default function MeridianApp() {
               ))}
             </div>
 
-            <div className="hidden sm:flex items-center gap-2 text-[11px] text-[#78746C]">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#15803D]" />
+            <div
+              className={`hidden sm:inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-semibold border ${
+                role === "Compliance Officer"
+                  ? "bg-[#ECFDF5] border-[#A7F3D0] text-[#065F46]"
+                  : "bg-[#F5F4F0] border-[#D8D4CA] text-[#44423D]"
+              }`}
+            >
+              <span
+                className={`w-2 h-2 rounded-full ${
+                  role === "Compliance Officer"
+                    ? "bg-[#15803D]"
+                    : "bg-[#78746C]"
+                }`}
+              />
               <span>
                 {role === "Compliance Officer"
-                  ? "Approval & Redline Authority"
-                  : "Drafting Mode (Maker)"}
+                  ? "CCO · Approval Authority"
+                  : "IR · Drafting Mode"}
               </span>
             </div>
           </div>

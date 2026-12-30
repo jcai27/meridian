@@ -156,32 +156,46 @@ export function MasterDataView({
         </div>
       </div>
 
-      {/* 4 Clean Sub-Tabs */}
-      <div className="px-7 border-b border-[#ECEAE4] bg-white flex items-center gap-6 overflow-x-auto shrink-0">
-        {(
-          [
-            ["entities", `Entity Hierarchy (${s.entity_classes})`],
-            ["facts", `Locked Master Facts (${s.total_facts})`],
-            ["metrics", `Reporting Standards (${s.metric_definitions})`],
-            ["routing", `Routing Rules (${s.routing_rules})`],
-          ] as [SubTab, string][]
-        ).map(([id, label]) => (
-          <button
-            key={id}
-            onClick={() => setTab(id)}
-            className={`py-3 text-xs border-b-2 transition whitespace-nowrap cursor-pointer ${
-              tab === id
-                ? "border-[#141413] text-[#141413] font-medium"
-                : "border-transparent text-[#78746C] hover:text-[#141413]"
-            }`}
-          >
-            {label}
-          </button>
-        ))}
+      {/* Segmented Sub-Navigation Pills */}
+      <div className="px-7 py-3 border-b border-[#DCD8CF] bg-white shrink-0">
+        <div className="inline-flex items-center gap-1 bg-[#EAE7DF] p-1 rounded-lg border border-[#DCD8CF] overflow-x-auto max-w-full">
+          {(
+            [
+              ["entities", "Entity Hierarchy", s.entity_classes],
+              ["facts", "Locked Master Facts", s.total_facts],
+              ["metrics", "Reporting Standards", s.metric_definitions],
+              ["routing", "Routing Rules", s.routing_rules],
+            ] as [SubTab, string, number][]
+          ).map(([id, label, count]) => {
+            const active = tab === id;
+            return (
+              <button
+                key={id}
+                onClick={() => setTab(id)}
+                className={`inline-flex items-center gap-2 px-3 py-1.5 rounded-md text-xs transition whitespace-nowrap cursor-pointer ${
+                  active
+                    ? "bg-white text-[#141413] font-semibold shadow-sm"
+                    : "text-[#57554F] font-medium hover:text-[#141413]"
+                }`}
+              >
+                <span>{label}</span>
+                <span
+                  className={`font-mono text-[10.5px] px-1.5 py-[1px] rounded ${
+                    active
+                      ? "bg-[#141413] text-white font-bold"
+                      : "bg-[#DCD8CF] text-[#57554F] font-semibold"
+                  }`}
+                >
+                  {count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
       </div>
 
       {/* Main Content Area */}
-      <div className="flex-1 overflow-y-auto bg-[#FAF9F6] p-7">
+      <div className="flex-1 overflow-y-auto bg-[#F2F1EC] p-7">
         {/* 1. Entity Hierarchy */}
         {tab === "entities" && (
           <div className="max-w-5xl space-y-5">

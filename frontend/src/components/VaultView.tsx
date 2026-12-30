@@ -285,20 +285,20 @@ export function VaultView({
           </div>
         </div>
 
-        {/* Search + Drive-Style Quick Filter Chips */}
-        <div className="px-6 py-2.5 border-b border-[#EFECE6] bg-[#FAF9F6] flex flex-wrap items-center justify-between gap-2.5 shrink-0">
+        {/* Search + Segmented Quick Filter Strip */}
+        <div className="px-6 py-3 border-b border-[#DCD8CF] bg-[#F5F4EF] flex flex-wrap items-center justify-between gap-2.5 shrink-0">
           <div className="relative flex-1 min-w-[200px] max-w-xs">
-            <Search className="w-3.5 h-3.5 text-[#8A877E] absolute left-2.5 top-1/2 -translate-y-1/2" />
+            <Search className="w-3.5 h-3.5 text-[#66635B] absolute left-2.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search files, sources, or scope..."
-              className="w-full pl-8 pr-3 py-1 rounded-md border border-[#DFDCD4] bg-white text-xs text-[#141413] placeholder:text-[#9E9A90] focus:outline-none focus:border-[#141413]"
+              className="w-full pl-8 pr-3 py-1.5 rounded-lg border border-[#D4D0C7] bg-white text-xs font-medium text-[#141413] placeholder:text-[#8A877E] focus:outline-none focus:border-[#141413]"
             />
           </div>
 
-          <div className="flex items-center gap-1 text-[11px]">
+          <div className="flex items-center gap-1 bg-[#EAE7DF] p-1 rounded-lg border border-[#DCD8CF] text-[11px]">
             {(
               [
                 ["all", "All"],
@@ -311,10 +311,10 @@ export function VaultView({
               <button
                 key={id}
                 onClick={() => setQuickFilter(id)}
-                className={`px-2 py-1 rounded transition cursor-pointer ${
+                className={`px-2.5 py-1 rounded-md transition cursor-pointer whitespace-nowrap ${
                   quickFilter === id
-                    ? "bg-[#141413] text-[#FAF9F6] font-medium"
-                    : "text-[#57554F] hover:bg-[#EAE8E1]"
+                    ? "bg-white text-[#141413] font-semibold shadow-sm"
+                    : "text-[#57554F] font-medium hover:text-[#141413]"
                 }`}
               >
                 {label}
@@ -395,9 +395,9 @@ export function VaultView({
           </div>
 
           <table className="w-full table-fixed text-left border-collapse">
-            <thead className="sticky top-0 z-10 bg-white border-b border-[#E6E4DD] text-[10px] uppercase tracking-[0.06em] text-[#8A877E] font-medium">
+            <thead className="sticky top-0 z-10 bg-[#F3F2EC] border-y border-[#DCD8CF] text-[10.5px] font-bold uppercase tracking-[0.07em] text-[#57554F]">
               <tr>
-                <th className="py-2 pl-5 pr-2 font-medium w-[38%]">
+                <th className="py-2.5 pl-5 pr-2 w-[38%]">
                   <button
                     onClick={() => toggleSort("name")}
                     className="inline-flex items-center gap-1 hover:text-[#141413] cursor-pointer"
@@ -406,11 +406,11 @@ export function VaultView({
                     <ArrowUpDown className="w-2.5 h-2.5" />
                   </button>
                 </th>
-                <th className="py-2 px-1.5 font-medium w-[15%]">Source</th>
-                <th className="py-2 px-1.5 font-medium hidden sm:table-cell w-[7%] text-center">
+                <th className="py-2.5 px-1.5 w-[15%]">Source</th>
+                <th className="py-2.5 px-1.5 hidden sm:table-cell w-[7%] text-center">
                   Owner
                 </th>
-                <th className="py-2 px-1.5 font-medium hidden sm:table-cell w-[13%]">
+                <th className="py-2.5 px-1.5 hidden sm:table-cell w-[13%]">
                   <button
                     onClick={() => toggleSort("updated")}
                     className="inline-flex items-center gap-1 hover:text-[#141413] cursor-pointer"
