@@ -1,0 +1,2885 @@
+{
+  "vault": {
+    "documents": [
+      {
+        "doc_id": "doc_ppm_terms",
+        "title": "Fund IV PPM \u2014 Summary of Principal Terms",
+        "short_label": "Fund IV PPM",
+        "file_name": "fund_iv_terms.pdf",
+        "doc_type": "pdf",
+        "category": "Legal & Fund Terms",
+        "approval_status": "Approved",
+        "approved_by": "Sarah Jenkins, CCO",
+        "approved_at": "2026-10-14",
+        "version": "v4.2",
+        "doc_code": "MCP-F4-PPM-2026-V42",
+        "description": "Management fee (2.0% / 1.5%), 20% carry, 8% European waterfall hurdle, 3% GP commit, and Key Person clauses.",
+        "source_system": "SharePoint",
+        "entity_scope": "Fund IV",
+        "effective_period": "Q3 2026",
+        "owner_initials": "SJ",
+        "file_size_bytes": 5807,
+        "page_count": 2,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_past_ddq",
+        "title": "Meridian Institutional ILPA DDQ (Approved Reference)",
+        "short_label": "Approved ILPA DDQ",
+        "file_name": "meridian_fund_iii_ddq.pdf",
+        "doc_type": "pdf",
+        "category": "Standardized DDQ",
+        "approval_status": "Approved",
+        "approved_by": "Sarah Jenkins, CCO",
+        "approved_at": "2026-09-28",
+        "version": "Q3 2026",
+        "doc_code": "MCP-ILPA-DDQ-2026-Q3",
+        "description": "Approved firm Q&As covering history, AUM, IC governance, ASC 820 valuation, SOC 2 cybersecurity, ESG, and SEC exams.",
+        "source_system": "SharePoint",
+        "entity_scope": "Firm-Wide",
+        "effective_period": "Q3 2026",
+        "owner_initials": "SJ",
+        "file_size_bytes": 8534,
+        "page_count": 4,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_q3_letter",
+        "title": "Q3 2026 Quarterly Investor Letter",
+        "short_label": "Q3 2026 Letter",
+        "file_name": "q3_2026_investor_letter.pdf",
+        "doc_type": "pdf",
+        "category": "Investor Reporting",
+        "approval_status": "Approved",
+        "approved_by": "Sarah Jenkins, CCO",
+        "approved_at": "2026-10-22",
+        "version": "Q3 2026 Final",
+        "doc_code": "MCP-LTR-2026-Q3",
+        "description": "Verified fund performance summary (28.4% Gross / 21.6% Net IRR), recent healthcare exits, and SEC footnotes.",
+        "source_system": "SharePoint",
+        "entity_scope": "Fund IV",
+        "effective_period": "Q3 2026",
+        "owner_initials": "SJ",
+        "file_size_bytes": 4878,
+        "page_count": 2,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_track_record",
+        "title": "Fund IV Verified Track Record Table",
+        "short_label": "Track Record CSV",
+        "file_name": "fund_iv_track_record.csv",
+        "doc_type": "csv",
+        "category": "Structured Performance Data",
+        "approval_status": "Approved",
+        "approved_by": "David Chen, CFO & Sarah Jenkins, CCO",
+        "approved_at": "2026-10-20",
+        "version": "As of Sep 30, 2026",
+        "doc_code": "MCP-TR-2026-Q3",
+        "description": "18 portfolio companies covering sector, geography, enterprise value, realized proceeds, Net/Gross IRR, and MOIC.",
+        "source_system": "S&P iLEVEL",
+        "entity_scope": "Deals (Fund IV)",
+        "effective_period": "Sep 30, 2026",
+        "owner_initials": "DC",
+        "file_size_bytes": 2044,
+        "page_count": 1,
+        "row_count": 18
+      },
+      {
+        "doc_id": "doc_q4_draft",
+        "title": "Q4 2026 Preliminary Marketing Commentary",
+        "short_label": "Q4 Draft Notes",
+        "file_name": "q4_2026_draft_commentary.pdf",
+        "doc_type": "pdf",
+        "category": "Internal IR Draft",
+        "approval_status": "Draft",
+        "approved_by": null,
+        "approved_at": null,
+        "version": "Draft v0.3",
+        "doc_code": "MCP-DRAFT-2026-Q4",
+        "description": "Unapproved internal draft containing preliminary marks and marketing copy. Excluded from approved answers.",
+        "source_system": "SharePoint (Drafts)",
+        "entity_scope": "Fund IV",
+        "effective_period": "Q4 2026 Draft",
+        "owner_initials": "AR",
+        "file_size_bytes": 2553,
+        "page_count": 1,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_lpac_minutes",
+        "title": "Fund IV Q3 2026 LPAC Meeting Minutes",
+        "short_label": "Q3 LPAC Minutes",
+        "file_name": "fund_iv_lpac_minutes_q3_2026.pdf",
+        "doc_type": "pdf",
+        "category": "Governance & LPAC",
+        "approval_status": "Approved",
+        "approved_by": "Sarah Jenkins, CCO",
+        "approved_at": "2026-10-24",
+        "version": "Final",
+        "doc_code": "MCP-LPAC-2026-Q3",
+        "description": "LPAC certification of 100% Management Fee offsets and Kroll third-party ASC 820 valuation review results.",
+        "source_system": "SharePoint",
+        "entity_scope": "Fund IV",
+        "effective_period": "Q3 2026",
+        "owner_initials": "SJ",
+        "file_size_bytes": 2585,
+        "page_count": 1,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_soc2_cert",
+        "title": "SOC 2 Type II Attestation Summary (Schellman)",
+        "short_label": "SOC 2 Type II",
+        "file_name": "meridian_soc2_type_ii_2026.pdf",
+        "doc_type": "pdf",
+        "category": "Cybersecurity & InfoSec",
+        "approval_status": "Approved",
+        "approved_by": "Alan Brooks, CTO & Sarah Jenkins, CCO",
+        "approved_at": "2026-10-08",
+        "version": "FY2026",
+        "doc_code": "MCP-SOC2-2026",
+        "description": "Unqualified SOC 2 Type II report with zero exceptions; confirms upgrade to quarterly Bishop Fox penetration testing.",
+        "source_system": "SharePoint",
+        "entity_scope": "Firm-Wide",
+        "effective_period": "Q3 2026",
+        "owner_initials": "AB",
+        "file_size_bytes": 2690,
+        "page_count": 1,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_esg_report",
+        "title": "2026 Annual ESG & Scope 1/2 GHG Report",
+        "short_label": "2026 ESG Report",
+        "file_name": "meridian_esg_ghg_report_2026.pdf",
+        "doc_type": "pdf",
+        "category": "ESG & Sustainability",
+        "approval_status": "Approved",
+        "approved_by": "Priya Nair & Sarah Jenkins, CCO",
+        "approved_at": "2026-10-18",
+        "version": "2026 Final",
+        "doc_code": "MCP-ESG-2026",
+        "description": "UN PRI & EDCI annual portfolio disclosure covering 100% SASB pre-investment screening and Scope 1/2 GHG metrics.",
+        "source_system": "SharePoint",
+        "entity_scope": "Firm-Wide",
+        "effective_period": "Q3 2026",
+        "owner_initials": "PN",
+        "file_size_bytes": 2554,
+        "page_count": 1,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_val_policy",
+        "title": "ASC 820 Fair Value Valuation Policy",
+        "short_label": "Valuation Policy",
+        "file_name": "fund_iv_valuation_policy_2026.pdf",
+        "doc_type": "pdf",
+        "category": "Valuation & Audit",
+        "approval_status": "Approved",
+        "approved_by": "David Chen, CFO",
+        "approved_at": "2026-09-15",
+        "version": "v3.1",
+        "doc_code": "MCP-VAL-2026",
+        "description": "Quarterly Fair Value methodology, Valuation Committee charter, PwC audit timeline, and Kroll semi-annual Level 3 reviews.",
+        "source_system": "SharePoint",
+        "entity_scope": "Firm-Wide",
+        "effective_period": "Q3 2026",
+        "owner_initials": "DC",
+        "file_size_bytes": 2628,
+        "page_count": 1,
+        "row_count": null
+      },
+      {
+        "doc_id": "doc_q2_prior",
+        "title": "Q2 2026 CalPERS Submission (Prior Quarter Reference)",
+        "short_label": "Q2 Prior DDQ",
+        "file_name": "q2_2026_calpers_prior_submission.pdf",
+        "doc_type": "pdf",
+        "category": "Historical Archive",
+        "approval_status": "Draft",
+        "approved_by": null,
+        "approved_at": null,
+        "version": "Superseded (Q2)",
+        "doc_code": "MCP-HIST-2026-Q2",
+        "description": "Archived Q2 2026 LP update retained for quarterly comparison (superseded by Q3 quarterly pen-testing policy).",
+        "source_system": "SharePoint (Archive)",
+        "entity_scope": "Fund IV",
+        "effective_period": "Q2 2026 (Superseded)",
+        "owner_initials": "SJ",
+        "file_size_bytes": 2482,
+        "page_count": 1,
+        "row_count": null
+      }
+    ],
+    "approved_count": 8,
+    "draft_count": 2,
+    "fund_totals": {
+      "deal_count": 18,
+      "total_invested_m": 712.0,
+      "total_realized_m": 1144.6,
+      "total_value_m": 1600.0,
+      "tvpi_moic": 2.25,
+      "dpi": 1.61,
+      "weighted_gross_irr": 28.4,
+      "weighted_net_irr": 21.6
+    }
+  },
+  "vault_details": {
+    "doc_ppm_terms": {
+      "doc_id": "doc_ppm_terms",
+      "title": "Fund IV PPM \u2014 Summary of Principal Terms",
+      "short_label": "Fund IV PPM",
+      "file_name": "fund_iv_terms.pdf",
+      "doc_type": "pdf",
+      "category": "Legal & Fund Terms",
+      "approval_status": "Approved",
+      "approved_by": "Sarah Jenkins, CCO",
+      "approved_at": "2026-10-14",
+      "version": "v4.2",
+      "doc_code": "MCP-F4-PPM-2026-V42",
+      "description": "Management fee (2.0% / 1.5%), 20% carry, 8% European waterfall hurdle, 3% GP commit, and Key Person clauses.",
+      "source_system": "SharePoint",
+      "entity_scope": "Fund IV",
+      "effective_period": "Q3 2026",
+      "owner_initials": "SJ",
+      "file_size_bytes": 5807,
+      "page_count": 2,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS IV, L.P.\nConfidential Private Placement Memorandum (PPM) \u2014 Summary of Principal Terms | Compliance-Approved Edition\n(v4.2, Oct 14, 2026)\nSection 1. Fund Overview & Target Capitalization\nMeridian Capital Partners IV, L.P. ('Fund IV' or the 'Partnership') is a Delaware limited partnership formed by Meridian\nCapital Partners LLC (the 'General Partner' or 'Meridian') to make control buyout investments in North American and\nWestern European middle-market companies operating in healthcare services, mission-critical vertical software, and\nindustrial technology. Fund IV is targeting aggregate Limited Partner commitments of $1.25 billion, subject to a hard\ncap of $1.50 billion. Fund IV held its First Closing in Q1 2026 with $680 million of binding commitments from\ninstitutional endowments, public pensions, and sovereign wealth funds.\nSection 2. Investment Strategy & Concentration Limits\nFund IV targets control equity investments in profitable middle-market businesses with enterprise values between $40\nmillion and $200 million and $8 million to $35 million of EBITDA. The Partnership will not invest more than 15.0% of\naggregate Capital Commitments in any single portfolio company (including follow-on equity reserves) without prior\napproval of the Limited Partner Advisory Committee ('LPAC'). Non-North American investments are capped at 25.0%\nof aggregate Capital Commitments. Average portfolio company leverage at entry is prudently maintained below 4.5x\nnet debt to EBITDA.\nSection 3. Management Fee, Step-Down & Fee Offset Policy\nDuring the five-year Investment Period, Limited Partners pay an annual Management Fee equal to 2.00% of\naggregate Capital Commitments, payable quarterly in advance. Following the expiration or earlier termination of the\nInvestment Period, the Management Fee steps down to 1.50% per annum calculated on the cost basis of unrealized\nportfolio investments ('Net Invested Capital'), adjusted for permanent write-downs. One hundred percent (100%) of all\ntransaction fees, monitoring fees, breakup fees, and portfolio company directors' fees received by the General\nPartner or its affiliates are offset dollar-for-dollar against the Management Fee.",
+          "blocks": [
+            {
+              "chunk_id": "doc_ppm_terms_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS IV, L.P. Confidential Private Placement Memorandum (PPM) \u2014 Summary of Principal Terms | Compliance-Approved Edition (v4.2, Oct 14, 2026)"
+            },
+            {
+              "chunk_id": "doc_ppm_terms_p1_s1",
+              "section_title": "Section 1. Fund Overview & Target Capitalization",
+              "text": "Meridian Capital Partners IV, L.P. ('Fund IV' or the 'Partnership') is a Delaware limited partnership formed by Meridian Capital Partners LLC (the 'General Partner' or 'Meridian') to make control buyout investments in North American and Western European middle-market companies operating in healthcare services, mission-critical vertical software, and industrial technology. Fund IV is targeting aggregate Limited Partner commitments of $1.25 billion, subject to a hard cap of $1.50 billion. Fund IV held its First Closing in Q1 2026 with $680 million of binding commitments from institutional endowments, public pensions, and sovereign wealth funds."
+            },
+            {
+              "chunk_id": "doc_ppm_terms_p1_s2",
+              "section_title": "Section 2. Investment Strategy & Concentration Limits",
+              "text": "Fund IV targets control equity investments in profitable middle-market businesses with enterprise values between $40 million and $200 million and $8 million to $35 million of EBITDA. The Partnership will not invest more than 15.0% of aggregate Capital Commitments in any single portfolio company (including follow-on equity reserves) without prior approval of the Limited Partner Advisory Committee ('LPAC'). Non-North American investments are capped at 25.0% of aggregate Capital Commitments. Average portfolio company leverage at entry is prudently maintained below 4.5x net debt to EBITDA."
+            },
+            {
+              "chunk_id": "doc_ppm_terms_p1_s3",
+              "section_title": "Section 3. Management Fee, Step-Down & Fee Offset Policy",
+              "text": "During the five-year Investment Period, Limited Partners pay an annual Management Fee equal to 2.00% of aggregate Capital Commitments, payable quarterly in advance. Following the expiration or earlier termination of the Investment Period, the Management Fee steps down to 1.50% per annum calculated on the cost basis of unrealized portfolio investments ('Net Invested Capital'), adjusted for permanent write-downs. One hundred percent (100%) of all transaction fees, monitoring fees, breakup fees, and portfolio company directors' fees received by the General Partner or its affiliates are offset dollar-for-dollar against the Management Fee."
+            }
+          ]
+        },
+        {
+          "page_num": 2,
+          "raw_text": "Section 4. Carried Interest, Preferred Return & Waterfall\nDistributions of net investment proceeds are governed by a 100% European (whole-fund) distribution waterfall. First,\n100% to the Limited Partners until each Limited Partner has received cumulative distributions equal to its total\ncontributed capital (including capital drawn for investments, Management Fees, and organizational expenses).\nSecond, 100% to the Limited Partners until they achieve an 8.0% compounded annual Preferred Return (hurdle rate)\non all contributed capital. Third, an 80/20 General Partner catch-up until the General Partner has received 20.0% of\ntotal cumulative profits distributed above return of capital. Thereafter, 80.0% to the Limited Partners and 20.0%\nCarried Interest to the General Partner. The General Partner is subject to a full end-of-fund and interim GP clawback\nobligation, guaranteed severally by the Meridian principals on an after-tax basis.\nSection 5. General Partner Commitment\nThe General Partner and its affiliated principals will commit at least 3.0% of aggregate Fund IV Capital Commitments\n($37.5 million at the $1.25 billion target fund size). The entire GP Commitment is funded 100% in cash alongside\nLimited Partner capital calls and may not be satisfied via Management Fee waivers.\nSection 6. Key Person Provision & Cure Mechanics\nA Key Person Event occurs if either Elena Vance (Managing Partner and Co-Founder) or Marcus Sterling (Managing\nPartner and Chief Investment Officer) ceases to devote substantially all of their business time and attention to the\naffairs of Meridian and Fund IV, or if any two of the four Senior Managing Directors (Priya Nair, Thomas Gallagher,\nRachel Kim, and Henrik Lindqvist) cease to be actively involved. Upon a Key Person Event, the Investment Period is\nimmediately and automatically suspended, restricting capital calls solely to existing binding commitments, follow-on\nreserves up to 15% of original investment cost, and fund expenses. The Partnership has a 90-day cure period during\nwhich the General Partner may propose replacement Key Persons subject to approval by a Majority-in-Interest of\nLimited Partners or the LPAC.\nSection 7. Term, Extensions & Governance\nFund IV has an initial term of ten (10) years from the Final Closing Date, subject to two consecutive one-year\nextensions with the consent of the LPAC. A seven-member Limited Partner Advisory Committee ('LPAC'), composed\nof representatives of the largest unaffiliated Limited Partners, reviews and approves all potential conflicts of interest,\naffiliate transactions, cross-fund transfers, and valuation disputes.\nApproved for External Distribution by Sarah Jenkins, Chief Compliance Officer, on October 14, 2026. Document ID:\nMCP-F4-PPM-2026-V42.",
+          "blocks": [
+            {
+              "chunk_id": "doc_ppm_terms_p2_s0",
+              "section_title": "Section 4. Carried Interest, Preferred Return & Waterfall",
+              "text": "Distributions of net investment proceeds are governed by a 100% European (whole-fund) distribution waterfall. First, 100% to the Limited Partners until each Limited Partner has received cumulative distributions equal to its total contributed capital (including capital drawn for investments, Management Fees, and organizational expenses). Second, 100% to the Limited Partners until they achieve an 8.0% compounded annual Preferred Return (hurdle rate) on all contributed capital. Third, an 80/20 General Partner catch-up until the General Partner has received 20.0% of total cumulative profits distributed above return of capital. Thereafter, 80.0% to the Limited Partners and 20.0% Carried Interest to the General Partner. The General Partner is subject to a full end-of-fund and interim GP clawback obligation, guaranteed severally by the Meridian principals on an after-tax basis."
+            },
+            {
+              "chunk_id": "doc_ppm_terms_p2_s1",
+              "section_title": "Section 5. General Partner Commitment",
+              "text": "The General Partner and its affiliated principals will commit at least 3.0% of aggregate Fund IV Capital Commitments ($37.5 million at the $1.25 billion target fund size). The entire GP Commitment is funded 100% in cash alongside Limited Partner capital calls and may not be satisfied via Management Fee waivers."
+            },
+            {
+              "chunk_id": "doc_ppm_terms_p2_s2",
+              "section_title": "Section 6. Key Person Provision & Cure Mechanics",
+              "text": "A Key Person Event occurs if either Elena Vance (Managing Partner and Co-Founder) or Marcus Sterling (Managing Partner and Chief Investment Officer) ceases to devote substantially all of their business time and attention to the affairs of Meridian and Fund IV, or if any two of the four Senior Managing Directors (Priya Nair, Thomas Gallagher, Rachel Kim, and Henrik Lindqvist) cease to be actively involved. Upon a Key Person Event, the Investment Period is immediately and automatically suspended, restricting capital calls solely to existing binding commitments, follow-on reserves up to 15% of original investment cost, and fund expenses. The Partnership has a 90-day cure period during which the General Partner may propose replacement Key Persons subject to approval by a Majority-in-Interest of Limited Partners or the LPAC."
+            },
+            {
+              "chunk_id": "doc_ppm_terms_p2_s3",
+              "section_title": "Section 7. Term, Extensions & Governance",
+              "text": "Fund IV has an initial term of ten (10) years from the Final Closing Date, subject to two consecutive one-year extensions with the consent of the LPAC. A seven-member Limited Partner Advisory Committee ('LPAC'), composed of representatives of the largest unaffiliated Limited Partners, reviews and approves all potential conflicts of interest, affiliate transactions, cross-fund transfers, and valuation disputes. Approved for External Distribution by Sarah Jenkins, Chief Compliance Officer, on October 14, 2026. Document ID: MCP-F4-PPM-2026-V42."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_past_ddq": {
+      "doc_id": "doc_past_ddq",
+      "title": "Meridian Institutional ILPA DDQ (Approved Reference)",
+      "short_label": "Approved ILPA DDQ",
+      "file_name": "meridian_fund_iii_ddq.pdf",
+      "doc_type": "pdf",
+      "category": "Standardized DDQ",
+      "approval_status": "Approved",
+      "approved_by": "Sarah Jenkins, CCO",
+      "approved_at": "2026-09-28",
+      "version": "Q3 2026",
+      "doc_code": "MCP-ILPA-DDQ-2026-Q3",
+      "description": "Approved firm Q&As covering history, AUM, IC governance, ASC 820 valuation, SOC 2 cybersecurity, ESG, and SEC exams.",
+      "source_system": "SharePoint",
+      "entity_scope": "Firm-Wide",
+      "effective_period": "Q3 2026",
+      "owner_initials": "SJ",
+      "file_size_bytes": 8534,
+      "page_count": 4,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS LLC\nStandardized ILPA Due Diligence Questionnaire (Fund III / Firm Reference Edition) | Compliance-Approved Sep 28,\n2026\nQ1.1 Firm History, Ownership & Assets Under Management\nMeridian Capital Partners LLC was founded in 2012 in Boston, Massachusetts by Managing Partners Elena Vance\nand Marcus Sterling, with a second office established in New York in 2017. Meridian is 100% independently owned\nby its active partners, with no external minority GP-stakes investors or parent financial institutions. As of September\n30, 2026, Meridian manages $4.8 billion in regulatory Assets Under Management (AUM) across four flagship\nmiddle-market buyout funds (Funds I through IV). The firm employs 58 full-time professionals, including 26 dedicated\ninvestment professionals, 12 operating partners, and 20 finance, legal, compliance, and investor relations staff.\nQ1.2 Investment Committee & Decision-Making Governance\nMeridian's five-member Investment Committee ('IC') comprises Elena Vance, Marcus Sterling, Priya Nair (Head of\nHealthcare), Thomas Gallagher (Head of Vertical Software), and Rachel Kim (Head of Industrial Technology). Every\ntransaction progresses through a disciplined four-gate diligence workflow (Initial Screen, Letter of Intent, Confirmatory\nDiligence, and Final IC Sign-Off). Investments exceeding $40 million in equity commitment require unanimous\nInvestment Committee approval; investments below $40 million require at least four of five affirmative votes.\nQ1.3 Co-Investment Policy & Fee Terms\nWhen an equity check exceeds Fund concentration thresholds or presents strategic add-on scale, Meridian offers\nco-investment allocations on a transparent pro-rata basis to existing Limited Partners holding commitments of $50\nmillion or greater who have expressed co-investment interest. Standard LP co-investments alongside Meridian\nflagship funds are offered on a 0% management fee and 0% carried interest basis.",
+          "blocks": [
+            {
+              "chunk_id": "doc_past_ddq_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS LLC Standardized ILPA Due Diligence Questionnaire (Fund III / Firm Reference Edition) | Compliance-Approved Sep 28, 2026"
+            },
+            {
+              "chunk_id": "doc_past_ddq_p1_s1",
+              "section_title": "Q1.1 Firm History, Ownership & Assets Under Management",
+              "text": "Meridian Capital Partners LLC was founded in 2012 in Boston, Massachusetts by Managing Partners Elena Vance and Marcus Sterling, with a second office established in New York in 2017. Meridian is 100% independently owned by its active partners, with no external minority GP-stakes investors or parent financial institutions. As of September 30, 2026, Meridian manages $4.8 billion in regulatory Assets Under Management (AUM) across four flagship middle-market buyout funds (Funds I through IV). The firm employs 58 full-time professionals, including 26 dedicated investment professionals, 12 operating partners, and 20 finance, legal, compliance, and investor relations staff."
+            },
+            {
+              "chunk_id": "doc_past_ddq_p1_s2",
+              "section_title": "Q1.2 Investment Committee & Decision-Making Governance",
+              "text": "Meridian's five-member Investment Committee ('IC') comprises Elena Vance, Marcus Sterling, Priya Nair (Head of Healthcare), Thomas Gallagher (Head of Vertical Software), and Rachel Kim (Head of Industrial Technology). Every transaction progresses through a disciplined four-gate diligence workflow (Initial Screen, Letter of Intent, Confirmatory Diligence, and Final IC Sign-Off). Investments exceeding $40 million in equity commitment require unanimous Investment Committee approval; investments below $40 million require at least four of five affirmative votes."
+            },
+            {
+              "chunk_id": "doc_past_ddq_p1_s3",
+              "section_title": "Q1.3 Co-Investment Policy & Fee Terms",
+              "text": "When an equity check exceeds Fund concentration thresholds or presents strategic add-on scale, Meridian offers co-investment allocations on a transparent pro-rata basis to existing Limited Partners holding commitments of $50 million or greater who have expressed co-investment interest. Standard LP co-investments alongside Meridian flagship funds are offered on a 0% management fee and 0% carried interest basis."
+            }
+          ]
+        },
+        {
+          "page_num": 2,
+          "raw_text": "Q2.1 Valuation Policy, ASC 820 & Third-Party Verification\nAll portfolio investments are valued quarterly at Fair Value in strict accordance with FASB ASC Topic 820 (Fair Value\nMeasurement) and International Private Equity and Venture Capital (IPEV) Valuation Guidelines. Meridian's Valuation\nCommittee is chaired by Chief Financial Officer David Chen and includes the Chief Compliance Officer and two\nnon-deal senior partners. Deal teams prepare initial valuation memos using market multiples (EV/EBITDA,\nEV/Revenue) and discounted cash flow models, which are independently challenged by the Valuation Committee.\nFurthermore, Meridian engages Kroll (formerly Duff & Phelps) semi-annually to perform independent third-party\npositive assurance valuation reviews covering 100% of unrealized Level 3 portfolio holdings. Annual audited financial\nstatements are prepared in accordance with U.S. GAAP and audited by PricewaterhouseCoopers LLP (PwC),\ndelivered to LPs within 90 days of fiscal year-end.\nQ2.2 Cybersecurity, SOC 2 & Penetration Testing\nMeridian maintains an institutional-grade Information Security Program overseen by Chief Technology Officer Alan\nBrooks and Chief Compliance Officer Sarah Jenkins. Meridian has maintained continuous SOC 2 Type II certification\naudited by Schellman since 2023. All corporate endpoints and cloud workloads are protected by CrowdStrike Falcon\n24/7 Managed Detection and Response (MDR), mandatory hardware-backed multi-factor authentication (MFA),\nencrypted zero-trust VPN access, and automated immutable backups. Effective Q3 2026, Meridian upgraded its\nexternal and internal penetration testing cadence from semi-annual to quarterly, executed by independent security\nconsultancy Bishop Fox. Meridian has experienced zero material cybersecurity breaches, ransomware incidents, or\nunauthorized LP data disclosures since firm inception.\nQ2.3 Business Continuity & Disaster Recovery (BCP/DR)\nMeridian operates a cloud-native infrastructure hosted across redundant AWS multi-region availability zones. Our\nBusiness Continuity Plan specifies a Recovery Point Objective (RPO) of under 1 hour and a Recovery Time Objective\n(RTO) of under 4 hours for all core accounting, CRM, and portfolio monitoring systems. Full BCP failover drills and\ncybersecurity tabletop simulations are conducted annually with executive leadership and external incident response\ncounsel.",
+          "blocks": [
+            {
+              "chunk_id": "doc_past_ddq_p2_s0",
+              "section_title": "Q2.1 Valuation Policy, ASC 820 & Third-Party Verification",
+              "text": "All portfolio investments are valued quarterly at Fair Value in strict accordance with FASB ASC Topic 820 (Fair Value Measurement) and International Private Equity and Venture Capital (IPEV) Valuation Guidelines. Meridian's Valuation Committee is chaired by Chief Financial Officer David Chen and includes the Chief Compliance Officer and two non-deal senior partners. Deal teams prepare initial valuation memos using market multiples (EV/EBITDA, EV/Revenue) and discounted cash flow models, which are independently challenged by the Valuation Committee. Furthermore, Meridian engages Kroll (formerly Duff & Phelps) semi-annually to perform independent third-party positive assurance valuation reviews covering 100% of unrealized Level 3 portfolio holdings. Annual audited financial statements are prepared in accordance with U.S. GAAP and audited by PricewaterhouseCoopers LLP (PwC), delivered to LPs within 90 days of fiscal year-end."
+            },
+            {
+              "chunk_id": "doc_past_ddq_p2_s1",
+              "section_title": "Q2.2 Cybersecurity, SOC 2 & Penetration Testing",
+              "text": "Meridian maintains an institutional-grade Information Security Program overseen by Chief Technology Officer Alan Brooks and Chief Compliance Officer Sarah Jenkins. Meridian has maintained continuous SOC 2 Type II certification audited by Schellman since 2023. All corporate endpoints and cloud workloads are protected by CrowdStrike Falcon 24/7 Managed Detection and Response (MDR), mandatory hardware-backed multi-factor authentication (MFA), encrypted zero-trust VPN access, and automated immutable backups. Effective Q3 2026, Meridian upgraded its external and internal penetration testing cadence from semi-annual to quarterly, executed by independent security consultancy Bishop Fox. Meridian has experienced zero material cybersecurity breaches, ransomware incidents, or unauthorized LP data disclosures since firm inception."
+            },
+            {
+              "chunk_id": "doc_past_ddq_p2_s2",
+              "section_title": "Q2.3 Business Continuity & Disaster Recovery (BCP/DR)",
+              "text": "Meridian operates a cloud-native infrastructure hosted across redundant AWS multi-region availability zones. Our Business Continuity Plan specifies a Recovery Point Objective (RPO) of under 1 hour and a Recovery Time Objective (RTO) of under 4 hours for all core accounting, CRM, and portfolio monitoring systems. Full BCP failover drills and cybersecurity tabletop simulations are conducted annually with executive leadership and external incident response counsel."
+            }
+          ]
+        },
+        {
+          "page_num": 3,
+          "raw_text": "Q3.1 ESG & Responsible Investment Framework\nMeridian has been a signatory to the United Nations Principles for Responsible Investment (UN PRI) since 2019 and\nmaintains a dedicated ESG Committee chaired by Partner Priya Nair. During pre-investment diligence, every target\ncompany undergoes a standardized SASB-aligned materiality assessment evaluating environmental, workplace\nsafety, clinical quality, and data governance risks. Post-close, 100% of control portfolio companies adopt an annual\nESG Action Plan and report Scope 1 and Scope 2 greenhouse gas (GHG) emissions, employee turnover, and board\ndiversity metrics into Meridian's ESG Data Convergence Initiative (EDCI) reporting portal.\nQ3.2 Diversity, Equity & Inclusion (DEI)\nMeridian is an active signatory to the ILPA Diversity in Action initiative. As of Q3 2026, 42% of Meridian's investment\nteam and 50% of its Managing Partners identify as women or underrepresented minorities. Meridian enforces a\nstructured diverse-slate interviewing protocol for all firm and portfolio company C-suite searches.",
+          "blocks": [
+            {
+              "chunk_id": "doc_past_ddq_p3_s0",
+              "section_title": "Q3.1 ESG & Responsible Investment Framework",
+              "text": "Meridian has been a signatory to the United Nations Principles for Responsible Investment (UN PRI) since 2019 and maintains a dedicated ESG Committee chaired by Partner Priya Nair. During pre-investment diligence, every target company undergoes a standardized SASB-aligned materiality assessment evaluating environmental, workplace safety, clinical quality, and data governance risks. Post-close, 100% of control portfolio companies adopt an annual ESG Action Plan and report Scope 1 and Scope 2 greenhouse gas (GHG) emissions, employee turnover, and board diversity metrics into Meridian's ESG Data Convergence Initiative (EDCI) reporting portal."
+            },
+            {
+              "chunk_id": "doc_past_ddq_p3_s1",
+              "section_title": "Q3.2 Diversity, Equity & Inclusion (DEI)",
+              "text": "Meridian is an active signatory to the ILPA Diversity in Action initiative. As of Q3 2026, 42% of Meridian's investment team and 50% of its Managing Partners identify as women or underrepresented minorities. Meridian enforces a structured diverse-slate interviewing protocol for all firm and portfolio company C-suite searches."
+            }
+          ]
+        },
+        {
+          "page_num": 4,
+          "raw_text": "Q4.1 SEC Registration, Examination History & Litigation\nMeridian Capital Partners LLC has been registered with the U.S. Securities and Exchange Commission (SEC) as an\nInvestment Adviser under the Investment Advisers Act of 1940 since March 2013 (SEC File No. 801-77842 / CRD\n#168421). Meridian's Chief Compliance Officer, Sarah Jenkins, administers the firm's compliance manual and code of\nethics with support from external regulatory counsel (Kirkland & Ellis LLP) and ACA Group for mock audits. Meridian's\nmost recent routine SEC Division of Examinations review concluded in May 2025 with zero deficiency letters and no\nenforcement referrals. Neither Meridian, its funds, nor any of its principals have ever been the subject of any\nregulatory sanction, criminal proceeding, or material civil litigation.\nQ4.2 Side Letters & Most Favored Nation (MFN) Process\nMeridian administers all LP side letters through a centralized compliance obligation tracker reviewed quarterly by the\nCCO. Within 60 days following the Final Closing of a fund, the General Partner circulates a comprehensive MFN\ncompendium allowing eligible Limited Partners to elect applicable side letter provisions granted to LPs with equal or\nsmaller capital commitments.\nApproved for External Distribution by Sarah Jenkins, Chief Compliance Officer, on September 28, 2026. Document ID:\nMCP-ILPA-DDQ-2026-Q3.",
+          "blocks": [
+            {
+              "chunk_id": "doc_past_ddq_p4_s0",
+              "section_title": "Q4.1 SEC Registration, Examination History & Litigation",
+              "text": "Meridian Capital Partners LLC has been registered with the U.S. Securities and Exchange Commission (SEC) as an Investment Adviser under the Investment Advisers Act of 1940 since March 2013 (SEC File No. 801-77842 / CRD #168421). Meridian's Chief Compliance Officer, Sarah Jenkins, administers the firm's compliance manual and code of ethics with support from external regulatory counsel (Kirkland & Ellis LLP) and ACA Group for mock audits. Meridian's most recent routine SEC Division of Examinations review concluded in May 2025 with zero deficiency letters and no enforcement referrals. Neither Meridian, its funds, nor any of its principals have ever been the subject of any regulatory sanction, criminal proceeding, or material civil litigation."
+            },
+            {
+              "chunk_id": "doc_past_ddq_p4_s1",
+              "section_title": "Q4.2 Side Letters & Most Favored Nation (MFN) Process",
+              "text": "Meridian administers all LP side letters through a centralized compliance obligation tracker reviewed quarterly by the CCO. Within 60 days following the Final Closing of a fund, the General Partner circulates a comprehensive MFN compendium allowing eligible Limited Partners to elect applicable side letter provisions granted to LPs with equal or smaller capital commitments. Approved for External Distribution by Sarah Jenkins, Chief Compliance Officer, on September 28, 2026. Document ID: MCP-ILPA-DDQ-2026-Q3."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_q3_letter": {
+      "doc_id": "doc_q3_letter",
+      "title": "Q3 2026 Quarterly Investor Letter",
+      "short_label": "Q3 2026 Letter",
+      "file_name": "q3_2026_investor_letter.pdf",
+      "doc_type": "pdf",
+      "category": "Investor Reporting",
+      "approval_status": "Approved",
+      "approved_by": "Sarah Jenkins, CCO",
+      "approved_at": "2026-10-22",
+      "version": "Q3 2026 Final",
+      "doc_code": "MCP-LTR-2026-Q3",
+      "description": "Verified fund performance summary (28.4% Gross / 21.6% Net IRR), recent healthcare exits, and SEC footnotes.",
+      "source_system": "SharePoint",
+      "entity_scope": "Fund IV",
+      "effective_period": "Q3 2026",
+      "owner_initials": "SJ",
+      "file_size_bytes": 4878,
+      "page_count": 2,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS \u2014 Q3 2026 INVESTOR LETTER\nQuarterly Partner Update & Verified Fund Performance Summary | As of September 30, 2026 |\nCompliance-Approved Oct 22, 2026\nDear Limited Partners,\nWe are pleased to share Meridian Capital Partners' Q3 2026 quarterly report covering portfolio operating\nperformance, recent realizations, and operational governance milestones. Across our active portfolio of 18 platform\ninvestments tracked in the Fund IV reference cohort, weighted EBITDA grew 14.8% year-over-year while maintaining\nconservative entry leverage averaging 4.2x EBITDA.\nVerified Fund Performance Summary (As of September 30, 2026)\nSince inception through September 30, 2026, Meridian's flagship buyout track record has deployed $712.0 million\nacross 18 platform investments, generating $1144.6 million in realized proceeds and $1600.0 million in total value.\nOn a capital-weighted basis, aggregate performance stands at 28.4% Gross IRR and 21.6% Net IRR, representing a\n2.25x Total Value to Paid-In (TVPI / MOIC) multiple and a 1.61x Distributions to Paid-In (DPI) multiple. All gross\nperformance figures are presented alongside equal-prominence net performance calculated after deducting\nmanagement fees, fund expenses, and accrued carried interest.\nRecent Healthcare & Software Realizations\nHealthcare services continues to represent a core pillar of Meridian's value creation model. Our North American\nhealthcare platform realizations\u2014including MedVantage Diagnostics (2.90x MOIC, 24.4% Net IRR), ClearPath\nClinical Labs (2.40x MOIC, 20.1% Net IRR), Apex Orthopedic Partners (2.40x MOIC, 23.1% Net IRR), and Veridian\nBehavioral Health (2.30x MOIC, 24.9% Net IRR)\u2014demonstrate disciplined multiple expansion driven by revenue\ncycle digitization and outpatient clinic consolidation. We emphasize that private equity investments involve substantial\nrisk of loss and past performance is not indicative of future results; downside risk is managed through underwriting\ndiscipline, low entry leverage, and recurring revenue selection rather than any guarantee of capital preservation.",
+          "blocks": [
+            {
+              "chunk_id": "doc_q3_letter_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS \u2014 Q3 2026 INVESTOR LETTER Quarterly Partner Update & Verified Fund Performance Summary | As of September 30, 2026 | Compliance-Approved Oct 22, 2026"
+            },
+            {
+              "chunk_id": "doc_q3_letter_p1_s1",
+              "section_title": "Dear Limited Partners,",
+              "text": "We are pleased to share Meridian Capital Partners' Q3 2026 quarterly report covering portfolio operating performance, recent realizations, and operational governance milestones. Across our active portfolio of 18 platform investments tracked in the Fund IV reference cohort, weighted EBITDA grew 14.8% year-over-year while maintaining conservative entry leverage averaging 4.2x EBITDA."
+            },
+            {
+              "chunk_id": "doc_q3_letter_p1_s2",
+              "section_title": "Verified Fund Performance Summary (As of September 30, 2026)",
+              "text": "Since inception through September 30, 2026, Meridian's flagship buyout track record has deployed $712.0 million across 18 platform investments, generating $1144.6 million in realized proceeds and $1600.0 million in total value. On a capital-weighted basis, aggregate performance stands at 28.4% Gross IRR and 21.6% Net IRR, representing a 2.25x Total Value to Paid-In (TVPI / MOIC) multiple and a 1.61x Distributions to Paid-In (DPI) multiple. All gross performance figures are presented alongside equal-prominence net performance calculated after deducting management fees, fund expenses, and accrued carried interest."
+            },
+            {
+              "chunk_id": "doc_q3_letter_p1_s3",
+              "section_title": "Recent Healthcare & Software Realizations",
+              "text": "Healthcare services continues to represent a core pillar of Meridian's value creation model. Our North American healthcare platform realizations\u2014including MedVantage Diagnostics (2.90x MOIC, 24.4% Net IRR), ClearPath Clinical Labs (2.40x MOIC, 20.1% Net IRR), Apex Orthopedic Partners (2.40x MOIC, 23.1% Net IRR), and Veridian Behavioral Health (2.30x MOIC, 24.9% Net IRR)\u2014demonstrate disciplined multiple expansion driven by revenue cycle digitization and outpatient clinic consolidation. We emphasize that private equity investments involve substantial risk of loss and past performance is not indicative of future results; downside risk is managed through underwriting discipline, low entry leverage, and recurring revenue selection rather than any guarantee of capital preservation."
+            }
+          ]
+        },
+        {
+          "page_num": 2,
+          "raw_text": "Q3 2026 Operational & Cybersecurity Governance Update\nIn line with our commitment to institutional operational excellence, Meridian upgraded its third-party penetration\ntesting program with Bishop Fox from semi-annual testing (as previously reported in our Q2 2026 LP update) to\nquarterly external and internal testing beginning in Q3 2026. Our annual SOC 2 Type II audit concluded with zero\nexceptions.\nRequired SEC Marketing Rule 206(4)-1 Performance Disclosure Footnote: Past performance is not indicative of future results. Net IRR and\nNet MOIC figures are calculated net of actual and accrued management fees (2.0% during the investment period; 1.5% thereafter),\nfund-level organizational and operating expenses, and 20.0% carried interest (8.0% preferred return, European waterfall) as of September\n30, 2026. Unrealized investments are valued at Fair Value in accordance with FASB ASC 820 and remain subject to market fluctuations;\nactual realized returns may differ materially. Gross IRR figures do not reflect management fees, fund expenses, or carried interest, which\nreduce investor returns.\nApproved for External Distribution by Sarah Jenkins, Chief Compliance Officer, on October 22, 2026. Document ID: MCP-LTR-2026-Q3.",
+          "blocks": [
+            {
+              "chunk_id": "doc_q3_letter_p2_s0",
+              "section_title": "Q3 2026 Operational & Cybersecurity Governance Update",
+              "text": "In line with our commitment to institutional operational excellence, Meridian upgraded its third-party penetration testing program with Bishop Fox from semi-annual testing (as previously reported in our Q2 2026 LP update) to quarterly external and internal testing beginning in Q3 2026. Our annual SOC 2 Type II audit concluded with zero exceptions."
+            },
+            {
+              "chunk_id": "doc_q3_letter_p2_s1",
+              "section_title": "Required SEC Marketing Rule 206(4)-1 Performance Disclosure Footnote: Past performance is not indicative of future results. Net IRR and",
+              "text": "Net MOIC figures are calculated net of actual and accrued management fees (2.0% during the investment period; 1.5% thereafter), fund-level organizational and operating expenses, and 20.0% carried interest (8.0% preferred return, European waterfall) as of September 30, 2026. Unrealized investments are valued at Fair Value in accordance with FASB ASC 820 and remain subject to market fluctuations; actual realized returns may differ materially. Gross IRR figures do not reflect management fees, fund expenses, or carried interest, which reduce investor returns. Approved for External Distribution by Sarah Jenkins, Chief Compliance Officer, on October 22, 2026. Document ID: MCP-LTR-2026-Q3."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_track_record": {
+      "doc_id": "doc_track_record",
+      "title": "Fund IV Verified Track Record Table",
+      "short_label": "Track Record CSV",
+      "file_name": "fund_iv_track_record.csv",
+      "doc_type": "csv",
+      "category": "Structured Performance Data",
+      "approval_status": "Approved",
+      "approved_by": "David Chen, CFO & Sarah Jenkins, CCO",
+      "approved_at": "2026-10-20",
+      "version": "As of Sep 30, 2026",
+      "doc_code": "MCP-TR-2026-Q3",
+      "description": "18 portfolio companies covering sector, geography, enterprise value, realized proceeds, Net/Gross IRR, and MOIC.",
+      "source_system": "S&P iLEVEL",
+      "entity_scope": "Deals (Fund IV)",
+      "effective_period": "Sep 30, 2026",
+      "owner_initials": "DC",
+      "file_size_bytes": 2044,
+      "page_count": 1,
+      "row_count": 18,
+      "pages": [],
+      "csv_rows": [
+        {
+          "Deal Name": "MedVantage Diagnostics",
+          "Sector": "Healthcare",
+          "Geography": "North America",
+          "Entry Year": "2020",
+          "Exit Year": "2024",
+          "Enterprise Value ($M)": "145.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "52.0",
+          "Realized Value ($M)": "150.8",
+          "Total Value ($M)": "150.8",
+          "Gross IRR (%)": "31.2",
+          "Net IRR (%)": "24.4",
+          "MOIC": "2.9"
+        },
+        {
+          "Deal Name": "Apex Orthopedic Partners",
+          "Sector": "Healthcare",
+          "Geography": "North America",
+          "Entry Year": "2020",
+          "Exit Year": "2023",
+          "Enterprise Value ($M)": "88.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "34.0",
+          "Realized Value ($M)": "81.6",
+          "Total Value ($M)": "81.6",
+          "Gross IRR (%)": "29.8",
+          "Net IRR (%)": "23.1",
+          "MOIC": "2.4"
+        },
+        {
+          "Deal Name": "ClearPath Clinical Labs",
+          "Sector": "Healthcare",
+          "Geography": "North America",
+          "Entry Year": "2021",
+          "Exit Year": "2025",
+          "Enterprise Value ($M)": "112.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "44.0",
+          "Realized Value ($M)": "105.6",
+          "Total Value ($M)": "105.6",
+          "Gross IRR (%)": "26.4",
+          "Net IRR (%)": "20.1",
+          "MOIC": "2.4"
+        },
+        {
+          "Deal Name": "Veridian Behavioral Health",
+          "Sector": "Healthcare",
+          "Geography": "North America",
+          "Entry Year": "2021",
+          "Exit Year": "2024",
+          "Enterprise Value ($M)": "64.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "28.0",
+          "Realized Value ($M)": "64.4",
+          "Total Value ($M)": "64.4",
+          "Gross IRR (%)": "32.1",
+          "Net IRR (%)": "24.9",
+          "MOIC": "2.3"
+        },
+        {
+          "Deal Name": "Harbor Dental Care",
+          "Sector": "Healthcare",
+          "Geography": "North America",
+          "Entry Year": "2020",
+          "Exit Year": "2023",
+          "Enterprise Value ($M)": "38.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "16.0",
+          "Realized Value ($M)": "28.8",
+          "Total Value ($M)": "28.8",
+          "Gross IRR (%)": "19.5",
+          "Net IRR (%)": "14.2",
+          "MOIC": "1.8"
+        },
+        {
+          "Deal Name": "Helios BioSystems",
+          "Sector": "Healthcare",
+          "Geography": "North America",
+          "Entry Year": "2023",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "95.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "38.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "64.6",
+          "Gross IRR (%)": "22.8",
+          "Net IRR (%)": "16.5",
+          "MOIC": "1.7"
+        },
+        {
+          "Deal Name": "Nordic MedTech AB",
+          "Sector": "Healthcare",
+          "Geography": "Europe",
+          "Entry Year": "2020",
+          "Exit Year": "2024",
+          "Enterprise Value ($M)": "120.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "42.0",
+          "Realized Value ($M)": "96.6",
+          "Total Value ($M)": "96.6",
+          "Gross IRR (%)": "25.4",
+          "Net IRR (%)": "19.2",
+          "MOIC": "2.3"
+        },
+        {
+          "Deal Name": "Stratos ERP Solutions",
+          "Sector": "Vertical Software",
+          "Geography": "North America",
+          "Entry Year": "2020",
+          "Exit Year": "2024",
+          "Enterprise Value ($M)": "165.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "58.0",
+          "Realized Value ($M)": "179.8",
+          "Total Value ($M)": "179.8",
+          "Gross IRR (%)": "38.3",
+          "Net IRR (%)": "30.6",
+          "MOIC": "3.1"
+        },
+        {
+          "Deal Name": "Covalent Compliance Cloud",
+          "Sector": "Vertical Software",
+          "Geography": "North America",
+          "Entry Year": "2021",
+          "Exit Year": "2025",
+          "Enterprise Value ($M)": "130.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "46.0",
+          "Realized Value ($M)": "128.8",
+          "Total Value ($M)": "128.8",
+          "Gross IRR (%)": "31.4",
+          "Net IRR (%)": "24.2",
+          "MOIC": "2.8"
+        },
+        {
+          "Deal Name": "Kestrel Fleet Analytics",
+          "Sector": "Vertical Software",
+          "Geography": "Europe",
+          "Entry Year": "2022",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "92.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "36.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "72.0",
+          "Gross IRR (%)": "27.6",
+          "Net IRR (%)": "20.8",
+          "MOIC": "2.0"
+        },
+        {
+          "Deal Name": "Redwood LegalTech",
+          "Sector": "Vertical Software",
+          "Geography": "North America",
+          "Entry Year": "2023",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "118.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "48.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "86.4",
+          "Gross IRR (%)": "26.2",
+          "Net IRR (%)": "19.4",
+          "MOIC": "1.8"
+        },
+        {
+          "Deal Name": "Vellum Practice Systems",
+          "Sector": "Vertical Software",
+          "Geography": "North America",
+          "Entry Year": "2024",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "84.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "34.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "47.6",
+          "Gross IRR (%)": "22.1",
+          "Net IRR (%)": "15.8",
+          "MOIC": "1.4"
+        },
+        {
+          "Deal Name": "Precision Grid Controls",
+          "Sector": "Industrial Tech",
+          "Geography": "North America",
+          "Entry Year": "2020",
+          "Exit Year": "2023",
+          "Enterprise Value ($M)": "108.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "40.0",
+          "Realized Value ($M)": "100.0",
+          "Total Value ($M)": "100.0",
+          "Gross IRR (%)": "32.5",
+          "Net IRR (%)": "25.1",
+          "MOIC": "2.5"
+        },
+        {
+          "Deal Name": "Rheinland Automation GmbH",
+          "Sector": "Industrial Tech",
+          "Geography": "Europe",
+          "Entry Year": "2021",
+          "Exit Year": "2025",
+          "Enterprise Value ($M)": "134.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "48.0",
+          "Realized Value ($M)": "105.6",
+          "Total Value ($M)": "105.6",
+          "Gross IRR (%)": "24.8",
+          "Net IRR (%)": "18.4",
+          "MOIC": "2.2"
+        },
+        {
+          "Deal Name": "Boreal Thermal Systems",
+          "Sector": "Industrial Tech",
+          "Geography": "North America",
+          "Entry Year": "2022",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "76.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "30.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "57.0",
+          "Gross IRR (%)": "24.2",
+          "Net IRR (%)": "17.6",
+          "MOIC": "1.9"
+        },
+        {
+          "Deal Name": "Cobalt Photonics",
+          "Sector": "Industrial Tech",
+          "Geography": "North America",
+          "Entry Year": "2024",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "142.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "54.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "81.0",
+          "Gross IRR (%)": "27.9",
+          "Net IRR (%)": "21.0",
+          "MOIC": "1.5"
+        },
+        {
+          "Deal Name": "Alder Fiduciary Services",
+          "Sector": "Financial Services",
+          "Geography": "North America",
+          "Entry Year": "2021",
+          "Exit Year": "2025",
+          "Enterprise Value ($M)": "98.0",
+          "Status": "Realized",
+          "Invested Capital ($M)": "38.0",
+          "Realized Value ($M)": "102.6",
+          "Total Value ($M)": "102.6",
+          "Gross IRR (%)": "32.0",
+          "Net IRR (%)": "24.7",
+          "MOIC": "2.7"
+        },
+        {
+          "Deal Name": "Thames Actuarial Partners",
+          "Sector": "Financial Services",
+          "Geography": "Europe",
+          "Entry Year": "2022",
+          "Exit Year": "",
+          "Enterprise Value ($M)": "72.0",
+          "Status": "Unrealized",
+          "Invested Capital ($M)": "26.0",
+          "Realized Value ($M)": "0.0",
+          "Total Value ($M)": "46.8",
+          "Gross IRR (%)": "25.0",
+          "Net IRR (%)": "18.8",
+          "MOIC": "1.8"
+        }
+      ]
+    },
+    "doc_q4_draft": {
+      "doc_id": "doc_q4_draft",
+      "title": "Q4 2026 Preliminary Marketing Commentary",
+      "short_label": "Q4 Draft Notes",
+      "file_name": "q4_2026_draft_commentary.pdf",
+      "doc_type": "pdf",
+      "category": "Internal IR Draft",
+      "approval_status": "Draft",
+      "approved_by": null,
+      "approved_at": null,
+      "version": "Draft v0.3",
+      "doc_code": "MCP-DRAFT-2026-Q4",
+      "description": "Unapproved internal draft containing preliminary marks and marketing copy. Excluded from approved answers.",
+      "source_system": "SharePoint (Drafts)",
+      "entity_scope": "Fund IV",
+      "effective_period": "Q4 2026 Draft",
+      "owner_initials": "AR",
+      "file_size_bytes": 2553,
+      "page_count": 1,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "INTERNAL DRAFT \u2014 DO NOT DISTRIBUTE\nQ4 2026 Preliminary IR Talking Points | STATUS: DRAFT (Pending Compliance Review \u2014 Excluded from AI\nRetrieval)\nUnverified Preliminary Marketing Notes\nMeridian Fund IV continues to deliver top-decile returns across middle-market buyouts with a standout 28.4% gross\nIRR. Our healthcare sector playbook virtually guarantees downside protection and zero-loss capital preservation for\nLPs seeking resilient returns. Preliminary Q4 marks suggest Helios BioSystems could double in value by Q2 2027.\nWARNING: This document is an unapproved internal draft containing unsubstantiated superlatives, gross-only performance figures, and\nforward-looking projections. It MUST NOT be cited in external LP communications or DDQ responses.",
+          "blocks": [
+            {
+              "chunk_id": "doc_q4_draft_p1_s0",
+              "section_title": "Page 1",
+              "text": "INTERNAL DRAFT \u2014 DO NOT DISTRIBUTE Q4 2026 Preliminary IR Talking Points | STATUS: DRAFT (Pending Compliance Review \u2014 Excluded from AI Retrieval)"
+            },
+            {
+              "chunk_id": "doc_q4_draft_p1_s1",
+              "section_title": "Unverified Preliminary Marketing Notes",
+              "text": "Meridian Fund IV continues to deliver top-decile returns across middle-market buyouts with a standout 28.4% gross IRR. Our healthcare sector playbook virtually guarantees downside protection and zero-loss capital preservation for LPs seeking resilient returns. Preliminary Q4 marks suggest Helios BioSystems could double in value by Q2 2027. WARNING: This document is an unapproved internal draft containing unsubstantiated superlatives, gross-only performance figures, and forward-looking projections. It MUST NOT be cited in external LP communications or DDQ responses."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_lpac_minutes": {
+      "doc_id": "doc_lpac_minutes",
+      "title": "Fund IV Q3 2026 LPAC Meeting Minutes",
+      "short_label": "Q3 LPAC Minutes",
+      "file_name": "fund_iv_lpac_minutes_q3_2026.pdf",
+      "doc_type": "pdf",
+      "category": "Governance & LPAC",
+      "approval_status": "Approved",
+      "approved_by": "Sarah Jenkins, CCO",
+      "approved_at": "2026-10-24",
+      "version": "Final",
+      "doc_code": "MCP-LPAC-2026-Q3",
+      "description": "LPAC certification of 100% Management Fee offsets and Kroll third-party ASC 820 valuation review results.",
+      "source_system": "SharePoint",
+      "entity_scope": "Fund IV",
+      "effective_period": "Q3 2026",
+      "owner_initials": "SJ",
+      "file_size_bytes": 2585,
+      "page_count": 1,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS IV, L.P. \u2014 Q3 2026 LPAC\nMEETING MINUTES\nLimited Partner Advisory Committee Summary | Approved for LP Distribution Oct 24, 2026\nValuation Committee & Third-Party Assurance\nChief Financial Officer David Chen presented the Q3 2026 ASC 820 Fair Value marks across all unrealized Fund IV\nholdings. Kroll completed independent positive assurance reviews covering 100% of Level 3 investments with zero\nmaterial variance against Meridian's internal valuation models.\nFee Offset & Conflicts Certification\nChief Compliance Officer Sarah Jenkins certified 100% dollar-for-dollar Management Fee offset for all portfolio\nmonitoring and transaction fees received during Q3 2026. No affiliate transactions or cross-fund transfers occurred\nduring the period.\nMeridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact.",
+          "blocks": [
+            {
+              "chunk_id": "doc_lpac_minutes_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS IV, L.P. \u2014 Q3 2026 LPAC MEETING MINUTES Limited Partner Advisory Committee Summary | Approved for LP Distribution Oct 24, 2026 Valuation Committee & Third-Party Assurance Chief Financial Officer David Chen presented the Q3 2026 ASC 820 Fair Value marks across all unrealized Fund IV holdings. Kroll completed independent positive assurance reviews covering 100% of Level 3 investments with zero material variance against Meridian's internal valuation models. Fee Offset & Conflicts Certification Chief Compliance Officer Sarah Jenkins certified 100% dollar-for-dollar Management Fee offset for all portfolio monitoring and transaction fees received during Q3 2026. No affiliate transactions or cross-fund transfers occurred during the period. Meridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_soc2_cert": {
+      "doc_id": "doc_soc2_cert",
+      "title": "SOC 2 Type II Attestation Summary (Schellman)",
+      "short_label": "SOC 2 Type II",
+      "file_name": "meridian_soc2_type_ii_2026.pdf",
+      "doc_type": "pdf",
+      "category": "Cybersecurity & InfoSec",
+      "approval_status": "Approved",
+      "approved_by": "Alan Brooks, CTO & Sarah Jenkins, CCO",
+      "approved_at": "2026-10-08",
+      "version": "FY2026",
+      "doc_code": "MCP-SOC2-2026",
+      "description": "Unqualified SOC 2 Type II report with zero exceptions; confirms upgrade to quarterly Bishop Fox penetration testing.",
+      "source_system": "SharePoint",
+      "entity_scope": "Firm-Wide",
+      "effective_period": "Q3 2026",
+      "owner_initials": "AB",
+      "file_size_bytes": 2690,
+      "page_count": 1,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS \u2014 SOC 2 TYPE II\nATTESTATION SUMMARY\nIndependent Service Auditor's Report (Schellman & Co.) | Period: Oct 1, 2025 \u2013 Sep 30, 2026 | Approved\nUnqualified Opinion \u2014 Zero Exceptions\nSchellman & Company, LLC examined Meridian Capital Partners LLC's Trust Services Criteria covering Security,\nAvailability, and Confidentiality across all corporate cloud infrastructure, portfolio monitoring databases, and LP portal\nenvironments. Zero exceptions or control deficiencies were noted during the twelve-month examination period.\nPenetration Testing & Endpoint Controls\nEffective Q3 2026, Meridian upgraded third-party external and internal penetration testing with Bishop Fox from\nsemi-annual to quarterly execution. All corporate endpoints run CrowdStrike Falcon 24/7 MDR with\nhardware-enforced MFA and immutable daily AWS cross-region backups.\nMeridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact.",
+          "blocks": [
+            {
+              "chunk_id": "doc_soc2_cert_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS \u2014 SOC 2 TYPE II ATTESTATION SUMMARY Independent Service Auditor's Report (Schellman & Co.) | Period: Oct 1, 2025 \u2013 Sep 30, 2026 | Approved Unqualified Opinion \u2014 Zero Exceptions Schellman & Company, LLC examined Meridian Capital Partners LLC's Trust Services Criteria covering Security, Availability, and Confidentiality across all corporate cloud infrastructure, portfolio monitoring databases, and LP portal environments. Zero exceptions or control deficiencies were noted during the twelve-month examination period. Penetration Testing & Endpoint Controls Effective Q3 2026, Meridian upgraded third-party external and internal penetration testing with Bishop Fox from semi-annual to quarterly execution. All corporate endpoints run CrowdStrike Falcon 24/7 MDR with hardware-enforced MFA and immutable daily AWS cross-region backups. Meridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_esg_report": {
+      "doc_id": "doc_esg_report",
+      "title": "2026 Annual ESG & Scope 1/2 GHG Report",
+      "short_label": "2026 ESG Report",
+      "file_name": "meridian_esg_ghg_report_2026.pdf",
+      "doc_type": "pdf",
+      "category": "ESG & Sustainability",
+      "approval_status": "Approved",
+      "approved_by": "Priya Nair & Sarah Jenkins, CCO",
+      "approved_at": "2026-10-18",
+      "version": "2026 Final",
+      "doc_code": "MCP-ESG-2026",
+      "description": "UN PRI & EDCI annual portfolio disclosure covering 100% SASB pre-investment screening and Scope 1/2 GHG metrics.",
+      "source_system": "SharePoint",
+      "entity_scope": "Firm-Wide",
+      "effective_period": "Q3 2026",
+      "owner_initials": "PN",
+      "file_size_bytes": 2554,
+      "page_count": 1,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS \u2014 2026 ESG & GHG\nEMISSIONS REPORT\nUN PRI Signatory Annual Disclosure & EDCI Portfolio Summary | Compliance-Approved Oct 18, 2026\nPortfolio Emissions & Materiality Coverage\nAs of Q3 2026, 100% of Meridian control portfolio companies completed SASB materiality screening prior to\nInvestment Committee approval and submitted annual Scope 1 and Scope 2 greenhouse gas (GHG) inventories into\nthe ESG Data Convergence Initiative (EDCI) portal.\nGovernance & Board Diversity\nMeridian's ESG Committee, chaired by Partner Priya Nair, reviews quarterly portfolio KPIs including employee\nretention, clinical quality scores across healthcare platforms, and diverse-slate executive hiring.\nMeridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact.",
+          "blocks": [
+            {
+              "chunk_id": "doc_esg_report_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS \u2014 2026 ESG & GHG EMISSIONS REPORT UN PRI Signatory Annual Disclosure & EDCI Portfolio Summary | Compliance-Approved Oct 18, 2026 Portfolio Emissions & Materiality Coverage As of Q3 2026, 100% of Meridian control portfolio companies completed SASB materiality screening prior to Investment Committee approval and submitted annual Scope 1 and Scope 2 greenhouse gas (GHG) inventories into the ESG Data Convergence Initiative (EDCI) portal. Governance & Board Diversity Meridian's ESG Committee, chaired by Partner Priya Nair, reviews quarterly portfolio KPIs including employee retention, clinical quality scores across healthcare platforms, and diverse-slate executive hiring. Meridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_val_policy": {
+      "doc_id": "doc_val_policy",
+      "title": "ASC 820 Fair Value Valuation Policy",
+      "short_label": "Valuation Policy",
+      "file_name": "fund_iv_valuation_policy_2026.pdf",
+      "doc_type": "pdf",
+      "category": "Valuation & Audit",
+      "approval_status": "Approved",
+      "approved_by": "David Chen, CFO",
+      "approved_at": "2026-09-15",
+      "version": "v3.1",
+      "doc_code": "MCP-VAL-2026",
+      "description": "Quarterly Fair Value methodology, Valuation Committee charter, PwC audit timeline, and Kroll semi-annual Level 3 reviews.",
+      "source_system": "SharePoint",
+      "entity_scope": "Firm-Wide",
+      "effective_period": "Q3 2026",
+      "owner_initials": "DC",
+      "file_size_bytes": 2628,
+      "page_count": 1,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS \u2014 ASC 820 FAIR VALUE\nVALUATION POLICY\nApproved Valuation Committee Charter & Methodology | CFO & CCO Signed Off Sep 15, 2026\nQuarterly Fair Value Governance\nMeridian values every portfolio investment quarterly in accordance with FASB ASC Topic 820 and IPEV guidelines.\nThe Valuation Committee\u2014chaired by CFO David Chen alongside the CCO and two non-deal\npartners\u2014independently challenges deal team market-multiple and DCF models.\nIndependent Audit & Level 3 Review\nPricewaterhouseCoopers LLP (PwC) audits all Fund financial statements annually under U.S. GAAP, delivered within\n90 days of fiscal year-end. Kroll performs semi-annual positive assurance valuation reviews on 100% of unrealized\nLevel 3 positions.\nMeridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact.",
+          "blocks": [
+            {
+              "chunk_id": "doc_val_policy_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS \u2014 ASC 820 FAIR VALUE VALUATION POLICY Approved Valuation Committee Charter & Methodology | CFO & CCO Signed Off Sep 15, 2026 Quarterly Fair Value Governance Meridian values every portfolio investment quarterly in accordance with FASB ASC Topic 820 and IPEV guidelines. The Valuation Committee\u2014chaired by CFO David Chen alongside the CCO and two non-deal partners\u2014independently challenges deal team market-multiple and DCF models. Independent Audit & Level 3 Review PricewaterhouseCoopers LLP (PwC) audits all Fund financial statements annually under U.S. GAAP, delivered within 90 days of fiscal year-end. Kroll performs semi-annual positive assurance valuation reviews on 100% of unrealized Level 3 positions. Meridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    },
+    "doc_q2_prior": {
+      "doc_id": "doc_q2_prior",
+      "title": "Q2 2026 CalPERS Submission (Prior Quarter Reference)",
+      "short_label": "Q2 Prior DDQ",
+      "file_name": "q2_2026_calpers_prior_submission.pdf",
+      "doc_type": "pdf",
+      "category": "Historical Archive",
+      "approval_status": "Draft",
+      "approved_by": null,
+      "approved_at": null,
+      "version": "Superseded (Q2)",
+      "doc_code": "MCP-HIST-2026-Q2",
+      "description": "Archived Q2 2026 LP update retained for quarterly comparison (superseded by Q3 quarterly pen-testing policy).",
+      "source_system": "SharePoint (Archive)",
+      "entity_scope": "Fund IV",
+      "effective_period": "Q2 2026 (Superseded)",
+      "owner_initials": "SJ",
+      "file_size_bytes": 2482,
+      "page_count": 1,
+      "row_count": null,
+      "pages": [
+        {
+          "page_num": 1,
+          "raw_text": "MERIDIAN CAPITAL PARTNERS \u2014 Q2 2026 CALPERS UPDATE\n(ARCHIVED REFERENCE)\nPrior Quarterly Submission Retained for Drift Comparison | As of June 30, 2026\nQ2 2026 Cybersecurity Disclosure (Superseded in Q3)\nAs of June 30, 2026, Meridian conducted independent third-party external and internal penetration testing on a\nsemi-annual cadence with Bishop Fox. Note: This disclosure was superseded in Q3 2026 when Meridian upgraded to\nquarterly penetration testing.\nQ2 2026 Fund IV Closing Status\nMeridian Fund IV held its First Closing at $680 million in commitments and remained on track toward its $1.25 billion\ntarget capitalization.\nMeridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact.",
+          "blocks": [
+            {
+              "chunk_id": "doc_q2_prior_p1_s0",
+              "section_title": "Page 1",
+              "text": "MERIDIAN CAPITAL PARTNERS \u2014 Q2 2026 CALPERS UPDATE (ARCHIVED REFERENCE) Prior Quarterly Submission Retained for Drift Comparison | As of June 30, 2026 Q2 2026 Cybersecurity Disclosure (Superseded in Q3) As of June 30, 2026, Meridian conducted independent third-party external and internal penetration testing on a semi-annual cadence with Bishop Fox. Note: This disclosure was superseded in Q3 2026 when Meridian upgraded to quarterly penetration testing. Q2 2026 Fund IV Closing Status Meridian Fund IV held its First Closing at $680 million in commitments and remained on track toward its $1.25 billion target capitalization. Meridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact."
+            }
+          ]
+        }
+      ],
+      "csv_rows": []
+    }
+  },
+  "calpers_workspace": {
+    "workspace_id": "ddq_203517",
+    "title": "CalPERS Private Equity Allocation \u2014 FY2026 Operational & Investment Due Diligence Questionnaire",
+    "file_name": "calpers_sample_ddq.xlsx",
+    "fund_name": "Meridian Capital Partners \u2014 Fund IV",
+    "lp_name": "CalPERS Private Equity Allocation",
+    "uploaded_at": "2026-12-29 20:35",
+    "compliance_run": false,
+    "compliance_summary": null,
+    "rows": [
+      {
+        "row_id": "row_01",
+        "question_id": "Q-01",
+        "category": "Firm & Organization",
+        "question": "Provide an overview of Meridian Capital Partners' firm history, ownership structure, total AUM, and current investment team headcount.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "Meridian Capital Partners LLC was founded in 2012 in Boston, Massachusetts by Managing Partners Elena Vance and Marcus Sterling, with a second office established in New York in 2017. Meridian is 100% independently owned by its active partners, with no external minority GP-stakes investors or parent financial institutions. As of September 30, 2026, Meridian manages $4.8 billion in regulatory Assets Under Management (AUM) across four flagship middle-market buyout funds (Funds I through IV). The firm employs 58 full-time professionals, including 26 dedicated investment professionals, 12 operating partners, and 20 finance, legal, compliance, and investor relations staff. [Approved ILPA DDQ, p.1]",
+        "origin_note": "Cited from 1 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_01_1",
+            "label": "Approved ILPA DDQ, p.1",
+            "doc_id": "doc_past_ddq",
+            "doc_name": "Meridian Institutional ILPA DDQ (Approved Reference)",
+            "page_num": 1,
+            "section_title": "Q1.1 Firm History, Ownership & Assets Under Management",
+            "highlight_text": "Meridian Capital Partners LLC was founded in 2012 in Boston, Massachusetts by Managing Partners Elena Vance and Marcus Sterling, with a second office established in New York in 2017. Meridian is 100% independently owned by its active partners, with no external minority GP-stakes investors or parent financial institutions. As of September 30, 2026, Meridian manages $4.8 billion in regulatory Assets Under Management (AUM) across four flagship middle-market buyout funds (Funds I through IV). The firm employs 58 full-time professionals, including 26 dedicated investment professionals, 12 operating partners, and 20 finance, legal, compliance, and investor relations staff.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-09-28"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_02",
+        "question_id": "Q-02",
+        "category": "Fund Terms",
+        "question": "Detail the Fund IV management fee schedule, step-down mechanics, fee offset policy, carried interest waterfall, hurdle rate, and GP commitment.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "Fund IV charges a 2.00% annual Management Fee on aggregate Capital Commitments during the five-year Investment Period, stepping down to 1.50% on Net Invested Capital thereafter, with a 100% dollar-for-dollar offset of all transaction, monitoring, breakup, and directors' fees [Fund IV PPM \u00a73, p.1]. Carried interest is 20.0% subject to an 8.0% compounded annual Preferred Return (hurdle rate) under a 100% European (whole-fund) waterfall with an 80/20 GP catch-up and full after-tax GP clawback [Fund IV PPM \u00a74, p.2]. The General Partner and principals commit at least 3.0% of aggregate commitments ($37.5M at target), funded 100% in cash without fee waivers [Fund IV PPM \u00a75, p.2].",
+        "origin_note": "Cited from 3 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_02_ppm3",
+            "label": "Fund IV PPM \u00a73, p.1",
+            "doc_id": "doc_ppm_terms",
+            "doc_name": "Fund IV PPM \u2014 Summary of Principal Terms",
+            "page_num": 1,
+            "section_title": "Section 3. Management Fee, Step-Down & Fee Offset Policy",
+            "highlight_text": "During the five-year Investment Period, Limited Partners pay an annual Management Fee equal to 2.00% of aggregate Capital Commitments, payable quarterly in advance. Following the expiration or earlier termination of the Investment Period, the Management Fee steps down to 1.50% per annum calculated on the cost basis of unrealized portfolio investments ('Net Invested Capital'), adjusted for permanent write-downs. One hundred percent (100%) of all transaction fees, monitoring fees, breakup fees, and portfolio company directors' fees received by the General Partner or its affiliates are offset dollar-for-dollar against the Management Fee.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-14"
+          },
+          {
+            "id": "cit_row_02_ppm4",
+            "label": "Fund IV PPM \u00a74, p.2",
+            "doc_id": "doc_ppm_terms",
+            "doc_name": "Fund IV PPM \u2014 Summary of Principal Terms",
+            "page_num": 2,
+            "section_title": "Section 4. Carried Interest, Preferred Return & Waterfall",
+            "highlight_text": "Distributions of net investment proceeds are governed by a 100% European (whole-fund) distribution waterfall.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-14"
+          },
+          {
+            "id": "cit_row_02_ppm5",
+            "label": "Fund IV PPM \u00a75, p.2",
+            "doc_id": "doc_ppm_terms",
+            "doc_name": "Fund IV PPM \u2014 Summary of Principal Terms",
+            "page_num": 2,
+            "section_title": "Section 5. General Partner Commitment",
+            "highlight_text": "The General Partner and its affiliated principals will commit at least 3.0% of aggregate Fund IV Capital Commitments ($37.5 million at the $1.25 billion target fund size).",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-14"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_03",
+        "question_id": "Q-03",
+        "category": "Governance & Key Person",
+        "question": "Describe the Fund IV Key Person provision, named individuals, trigger events, and cure period.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "A Key Person Event occurs if either Elena Vance (Managing Partner and Co-Founder) or Marcus Sterling (Managing Partner and Chief Investment Officer) ceases to devote substantially all of their business time and attention to the affairs of Meridian and Fund IV, or if any two of the four Senior Managing Directors (Priya Nair, Thomas Gallagher, Rachel Kim, and Henrik Lindqvist) cease to be actively involved. Upon a Key Person Event, the Investment Period is immediately and automatically suspended, restricting capital calls solely to existing binding commitments, follow-on reserves up to 15% of original investment cost, and fund expenses. The Partnership has a 90-day cure period during which the General Partner may propose replacement Key Persons subject to approval by a Majority-in-Interest of Limited Partners or the LPAC. [Fund IV PPM, p.2]",
+        "origin_note": "Cited from 1 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_03_1",
+            "label": "Fund IV PPM, p.2",
+            "doc_id": "doc_ppm_terms",
+            "doc_name": "Fund IV PPM \u2014 Summary of Principal Terms",
+            "page_num": 2,
+            "section_title": "Section 6. Key Person Provision & Cure Mechanics",
+            "highlight_text": "A Key Person Event occurs if either Elena Vance (Managing Partner and Co-Founder) or Marcus Sterling (Managing Partner and Chief Investment Officer) ceases to devote substantially all of their business time and attention to the affairs of Meridian and Fund IV, or if any two of the four Senior Managing Directors (Priya Nair, Thomas Gallagher, Rachel Kim, and Henrik Lindqvist) cease to be actively involved. Upon a Key Person Event, the Investment Period is immediately and automatically suspended, restricting capital calls solely to existing binding commitments, follow-on reserves up to 15% of original investment cost, and fund expenses. The Partnership has a 90-day cure period during which the General Partner may propose replacement Key Persons subject to approval by a Majority-in-Interest of Limited Partners or the LPAC.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-14"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_04",
+        "question_id": "Q-04",
+        "category": "Track Record (Bespoke Cut)",
+        "question": "What is your realized net IRR and MOIC for North American healthcare deals over $50M EV?",
+        "mode": "deterministic_sql",
+        "status": "sql_computed",
+        "answer": "Based on Meridian's approved Fund IV Track Record (as of September 30, 2026) filtered for Geography = North America, Sector = Healthcare, Status = Realized, Enterprise Value > $50M, 4 transactions meet the criteria: MedVantage Diagnostics (2.90x MOIC, 24.4% Net IRR), ClearPath Clinical Labs (2.40x MOIC, 20.1% Net IRR), Apex Orthopedic Partners (2.40x MOIC, 23.1% Net IRR), Veridian Behavioral Health (2.30x MOIC, 24.9% Net IRR). Across these 4 deals, Meridian deployed $158.0M of invested capital and generated $402.4M in realized proceeds, delivering an aggregate Realized MOIC of 2.55x, a capital-weighted Realized Net IRR of 23.0%, and a capital-weighted Realized Gross IRR of 29.7% [Fund IV Track Record]. Per SEC Marketing Rule 206(4)-1(d)(5) for extracted performance, total Fund IV portfolio performance across all 18 investments stands at 21.6% Net IRR / 28.4% Gross IRR and 2.25x TVPI as of September 30, 2026; complete portfolio data is provided in the accompanying track record. Past performance is not indicative of future results; Net IRR is calculated net of management fees, fund expenses, and carried interest.",
+        "origin_note": "Verified from Approved Fund IV Track Record (Sep 30, 2026)",
+        "citations": [
+          {
+            "id": "cit_row_04_sql",
+            "label": "Fund IV Track Record",
+            "doc_id": "doc_track_record",
+            "doc_name": "Fund IV Verified Track Record Table",
+            "page_num": 1,
+            "section_title": "Portfolio Performance Cut (4 matching deals)",
+            "highlight_text": "geography = 'North America' AND sector = 'Healthcare' AND status = 'Realized' AND enterprise_value_m > 50.0",
+            "approved_by": "David Chen, CFO & Sarah Jenkins, CCO",
+            "approved_at": "2026-10-20",
+            "is_sql": true
+          }
+        ],
+        "math_trace": {
+          "engine": "SQLite 3 (Deterministic)",
+          "source_table": "fund_iv_track_record.csv \u2192 track_record",
+          "where_clause": "geography = 'North America' AND sector = 'Healthcare' AND status = 'Realized' AND enterprise_value_m > 50.0",
+          "sql_query": "SELECT\n    COUNT(*) AS deal_count,\n    ROUND(SUM(invested_capital_m), 1) AS total_invested_m,\n    ROUND(SUM(realized_value_m), 1) AS total_realized_m,\n    ROUND(SUM(total_value_m), 1) AS total_value_m,\n    ROUND(SUM(realized_value_m) / NULLIF(SUM(invested_capital_m), 0), 2) AS realized_moic,\n    ROUND(SUM(total_value_m) / NULLIF(SUM(invested_capital_m), 0), 2) AS total_moic,\n    ROUND(SUM(invested_capital_m * net_irr_pct) / NULLIF(SUM(invested_capital_m), 0), 1) AS weighted_net_irr,\n    ROUND(SUM(invested_capital_m * gross_irr_pct) / NULLIF(SUM(invested_capital_m), 0), 1) AS weighted_gross_irr\nFROM track_record\nWHERE geography = 'North America' AND sector = 'Healthcare' AND status = 'Realized' AND enterprise_value_m > 50.0;",
+          "sql_rows_query": "SELECT deal_name, sector, geography, entry_year, exit_year,\n       enterprise_value_m, status, invested_capital_m,\n       realized_value_m, total_value_m, gross_irr_pct, net_irr_pct, moic\nFROM track_record\nWHERE geography = 'North America' AND sector = 'Healthcare' AND status = 'Realized' AND enterprise_value_m > 50.0\nORDER BY invested_capital_m DESC;",
+          "filter_labels": [
+            "Geography = North America",
+            "Sector = Healthcare",
+            "Status = Realized",
+            "Enterprise Value > $50M"
+          ],
+          "metrics": {
+            "deal_count": 4,
+            "total_invested_m": 158.0,
+            "total_realized_m": 402.4,
+            "total_value_m": 402.4,
+            "realized_moic": 2.55,
+            "total_moic": 2.55,
+            "weighted_net_irr": 23.0,
+            "weighted_gross_irr": 29.7
+          },
+          "fund_totals": {
+            "deal_count": 18,
+            "total_invested_m": 712.0,
+            "total_realized_m": 1144.6,
+            "total_value_m": 1600.0,
+            "tvpi_moic": 2.25,
+            "dpi": 1.61,
+            "weighted_gross_irr": 28.4,
+            "weighted_net_irr": 21.6
+          },
+          "formula_steps": [
+            {
+              "label": "Filter Criteria Applied",
+              "expression": "Geography = North America AND Sector = Healthcare AND Status = Realized AND Enterprise Value > $50M",
+              "result": "4 of 18 portfolio companies matched"
+            },
+            {
+              "label": "Total Invested Capital",
+              "expression": "$52.0M + $44.0M + $34.0M + $28.0M",
+              "result": "$158.0M"
+            },
+            {
+              "label": "Total Realized Value",
+              "expression": "$150.8M + $105.6M + $81.6M + $64.4M",
+              "result": "$402.4M"
+            },
+            {
+              "label": "Aggregate Realized MOIC",
+              "expression": "SUM(Realized Value) / SUM(Invested Capital) = $402.4M / $158.0M",
+              "result": "2.55x"
+            },
+            {
+              "label": "Capital-Weighted Realized Net IRR",
+              "expression": "[($52.0M \u00d7 24.4%) + ($44.0M \u00d7 20.1%) + ($34.0M \u00d7 23.1%) + ($28.0M \u00d7 24.9%)] / $158.0M",
+              "result": "23.0%"
+            },
+            {
+              "label": "Capital-Weighted Realized Gross IRR (Equal Prominence)",
+              "expression": "SUM(Invested \u00d7 Gross IRR) / $158.0M",
+              "result": "29.7%"
+            }
+          ],
+          "rows": [
+            {
+              "deal_name": "MedVantage Diagnostics",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2020,
+              "exit_year": 2024,
+              "enterprise_value_m": 145.0,
+              "status": "Realized",
+              "invested_capital_m": 52.0,
+              "realized_value_m": 150.8,
+              "total_value_m": 150.8,
+              "gross_irr_pct": 31.2,
+              "net_irr_pct": 24.4,
+              "moic": 2.9
+            },
+            {
+              "deal_name": "ClearPath Clinical Labs",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2021,
+              "exit_year": 2025,
+              "enterprise_value_m": 112.0,
+              "status": "Realized",
+              "invested_capital_m": 44.0,
+              "realized_value_m": 105.6,
+              "total_value_m": 105.6,
+              "gross_irr_pct": 26.4,
+              "net_irr_pct": 20.1,
+              "moic": 2.4
+            },
+            {
+              "deal_name": "Apex Orthopedic Partners",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2020,
+              "exit_year": 2023,
+              "enterprise_value_m": 88.0,
+              "status": "Realized",
+              "invested_capital_m": 34.0,
+              "realized_value_m": 81.6,
+              "total_value_m": 81.6,
+              "gross_irr_pct": 29.8,
+              "net_irr_pct": 23.1,
+              "moic": 2.4
+            },
+            {
+              "deal_name": "Veridian Behavioral Health",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2021,
+              "exit_year": 2024,
+              "enterprise_value_m": 64.0,
+              "status": "Realized",
+              "invested_capital_m": 28.0,
+              "realized_value_m": 64.4,
+              "total_value_m": 64.4,
+              "gross_irr_pct": 32.1,
+              "net_irr_pct": 24.9,
+              "moic": 2.3
+            }
+          ],
+          "draft_answer": "Based on Meridian's approved Fund IV Track Record (as of September 30, 2026) filtered for Geography = North America, Sector = Healthcare, Status = Realized, Enterprise Value > $50M, 4 transactions meet the criteria: MedVantage Diagnostics (2.90x MOIC, 24.4% Net IRR), ClearPath Clinical Labs (2.40x MOIC, 20.1% Net IRR), Apex Orthopedic Partners (2.40x MOIC, 23.1% Net IRR), Veridian Behavioral Health (2.30x MOIC, 24.9% Net IRR). Across these 4 deals, Meridian deployed $158.0M of invested capital and generated $402.4M in realized proceeds, delivering an aggregate Realized MOIC of 2.55x, a capital-weighted Realized Net IRR of 23.0%, and a capital-weighted Realized Gross IRR of 29.7% [Fund IV Track Record]. Per SEC Marketing Rule 206(4)-1(d)(5) for extracted performance, total Fund IV portfolio performance across all 18 investments stands at 21.6% Net IRR / 28.4% Gross IRR and 2.25x TVPI as of September 30, 2026; complete portfolio data is provided in the accompanying track record. Past performance is not indicative of future results; Net IRR is calculated net of management fees, fund expenses, and carried interest."
+        },
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_05",
+        "question_id": "Q-05",
+        "category": "Track Record (Bespoke Cut)",
+        "question": "Provide total invested capital, total realized value, and aggregate realized MOIC for all realized exits completed in 2024 or later.",
+        "mode": "deterministic_sql",
+        "status": "sql_computed",
+        "answer": "Based on Meridian's approved Fund IV Track Record (as of September 30, 2026) filtered for Status = Realized, Exit Year >= 2024, 8 transactions meet the criteria: Stratos ERP Solutions (3.10x MOIC, 30.6% Net IRR), MedVantage Diagnostics (2.90x MOIC, 24.4% Net IRR), Rheinland Automation GmbH (2.20x MOIC, 18.4% Net IRR), Covalent Compliance Cloud (2.80x MOIC, 24.2% Net IRR), ClearPath Clinical Labs (2.40x MOIC, 20.1% Net IRR), Nordic MedTech AB (2.30x MOIC, 19.2% Net IRR), Alder Fiduciary Services (2.70x MOIC, 24.7% Net IRR), Veridian Behavioral Health (2.30x MOIC, 24.9% Net IRR). Across these 8 deals, Meridian deployed $356.0M of invested capital and generated $934.2M in realized proceeds, delivering an aggregate Realized MOIC of 2.62x, a capital-weighted Realized Net IRR of 23.5%, and a capital-weighted Realized Gross IRR of 30.4% [Fund IV Track Record]. Per SEC Marketing Rule 206(4)-1(d)(5) for extracted performance, total Fund IV portfolio performance across all 18 investments stands at 21.6% Net IRR / 28.4% Gross IRR and 2.25x TVPI as of September 30, 2026; complete portfolio data is provided in the accompanying track record. Past performance is not indicative of future results; Net IRR is calculated net of management fees, fund expenses, and carried interest.",
+        "origin_note": "Verified from Approved Fund IV Track Record (Sep 30, 2026)",
+        "citations": [
+          {
+            "id": "cit_row_05_sql",
+            "label": "Fund IV Track Record",
+            "doc_id": "doc_track_record",
+            "doc_name": "Fund IV Verified Track Record Table",
+            "page_num": 1,
+            "section_title": "Portfolio Performance Cut (8 matching deals)",
+            "highlight_text": "status = 'Realized' AND exit_year >= 2024",
+            "approved_by": "David Chen, CFO & Sarah Jenkins, CCO",
+            "approved_at": "2026-10-20",
+            "is_sql": true
+          }
+        ],
+        "math_trace": {
+          "engine": "SQLite 3 (Deterministic)",
+          "source_table": "fund_iv_track_record.csv \u2192 track_record",
+          "where_clause": "status = 'Realized' AND exit_year >= 2024",
+          "sql_query": "SELECT\n    COUNT(*) AS deal_count,\n    ROUND(SUM(invested_capital_m), 1) AS total_invested_m,\n    ROUND(SUM(realized_value_m), 1) AS total_realized_m,\n    ROUND(SUM(total_value_m), 1) AS total_value_m,\n    ROUND(SUM(realized_value_m) / NULLIF(SUM(invested_capital_m), 0), 2) AS realized_moic,\n    ROUND(SUM(total_value_m) / NULLIF(SUM(invested_capital_m), 0), 2) AS total_moic,\n    ROUND(SUM(invested_capital_m * net_irr_pct) / NULLIF(SUM(invested_capital_m), 0), 1) AS weighted_net_irr,\n    ROUND(SUM(invested_capital_m * gross_irr_pct) / NULLIF(SUM(invested_capital_m), 0), 1) AS weighted_gross_irr\nFROM track_record\nWHERE status = 'Realized' AND exit_year >= 2024;",
+          "sql_rows_query": "SELECT deal_name, sector, geography, entry_year, exit_year,\n       enterprise_value_m, status, invested_capital_m,\n       realized_value_m, total_value_m, gross_irr_pct, net_irr_pct, moic\nFROM track_record\nWHERE status = 'Realized' AND exit_year >= 2024\nORDER BY invested_capital_m DESC;",
+          "filter_labels": [
+            "Status = Realized",
+            "Exit Year >= 2024"
+          ],
+          "metrics": {
+            "deal_count": 8,
+            "total_invested_m": 356.0,
+            "total_realized_m": 934.2,
+            "total_value_m": 934.2,
+            "realized_moic": 2.62,
+            "total_moic": 2.62,
+            "weighted_net_irr": 23.5,
+            "weighted_gross_irr": 30.4
+          },
+          "fund_totals": {
+            "deal_count": 18,
+            "total_invested_m": 712.0,
+            "total_realized_m": 1144.6,
+            "total_value_m": 1600.0,
+            "tvpi_moic": 2.25,
+            "dpi": 1.61,
+            "weighted_gross_irr": 28.4,
+            "weighted_net_irr": 21.6
+          },
+          "formula_steps": [
+            {
+              "label": "Filter Criteria Applied",
+              "expression": "Status = Realized AND Exit Year >= 2024",
+              "result": "8 of 18 portfolio companies matched"
+            },
+            {
+              "label": "Total Invested Capital",
+              "expression": "$58.0M + $52.0M + $48.0M + $46.0M + $44.0M + $42.0M + $38.0M + $28.0M",
+              "result": "$356.0M"
+            },
+            {
+              "label": "Total Realized Value",
+              "expression": "$179.8M + $150.8M + $105.6M + $128.8M + $105.6M + $96.6M + $102.6M + $64.4M",
+              "result": "$934.2M"
+            },
+            {
+              "label": "Aggregate Realized MOIC",
+              "expression": "SUM(Realized Value) / SUM(Invested Capital) = $934.2M / $356.0M",
+              "result": "2.62x"
+            },
+            {
+              "label": "Capital-Weighted Realized Net IRR",
+              "expression": "[($58.0M \u00d7 30.6%) + ($52.0M \u00d7 24.4%) + ($48.0M \u00d7 18.4%) + ($46.0M \u00d7 24.2%) + ($44.0M \u00d7 20.1%) + ($42.0M \u00d7 19.2%) + ($38.0M \u00d7 24.7%) + ($28.0M \u00d7 24.9%)] / $356.0M",
+              "result": "23.5%"
+            },
+            {
+              "label": "Capital-Weighted Realized Gross IRR (Equal Prominence)",
+              "expression": "SUM(Invested \u00d7 Gross IRR) / $356.0M",
+              "result": "30.4%"
+            }
+          ],
+          "rows": [
+            {
+              "deal_name": "Stratos ERP Solutions",
+              "sector": "Vertical Software",
+              "geography": "North America",
+              "entry_year": 2020,
+              "exit_year": 2024,
+              "enterprise_value_m": 165.0,
+              "status": "Realized",
+              "invested_capital_m": 58.0,
+              "realized_value_m": 179.8,
+              "total_value_m": 179.8,
+              "gross_irr_pct": 38.3,
+              "net_irr_pct": 30.6,
+              "moic": 3.1
+            },
+            {
+              "deal_name": "MedVantage Diagnostics",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2020,
+              "exit_year": 2024,
+              "enterprise_value_m": 145.0,
+              "status": "Realized",
+              "invested_capital_m": 52.0,
+              "realized_value_m": 150.8,
+              "total_value_m": 150.8,
+              "gross_irr_pct": 31.2,
+              "net_irr_pct": 24.4,
+              "moic": 2.9
+            },
+            {
+              "deal_name": "Rheinland Automation GmbH",
+              "sector": "Industrial Tech",
+              "geography": "Europe",
+              "entry_year": 2021,
+              "exit_year": 2025,
+              "enterprise_value_m": 134.0,
+              "status": "Realized",
+              "invested_capital_m": 48.0,
+              "realized_value_m": 105.6,
+              "total_value_m": 105.6,
+              "gross_irr_pct": 24.8,
+              "net_irr_pct": 18.4,
+              "moic": 2.2
+            },
+            {
+              "deal_name": "Covalent Compliance Cloud",
+              "sector": "Vertical Software",
+              "geography": "North America",
+              "entry_year": 2021,
+              "exit_year": 2025,
+              "enterprise_value_m": 130.0,
+              "status": "Realized",
+              "invested_capital_m": 46.0,
+              "realized_value_m": 128.8,
+              "total_value_m": 128.8,
+              "gross_irr_pct": 31.4,
+              "net_irr_pct": 24.2,
+              "moic": 2.8
+            },
+            {
+              "deal_name": "ClearPath Clinical Labs",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2021,
+              "exit_year": 2025,
+              "enterprise_value_m": 112.0,
+              "status": "Realized",
+              "invested_capital_m": 44.0,
+              "realized_value_m": 105.6,
+              "total_value_m": 105.6,
+              "gross_irr_pct": 26.4,
+              "net_irr_pct": 20.1,
+              "moic": 2.4
+            },
+            {
+              "deal_name": "Nordic MedTech AB",
+              "sector": "Healthcare",
+              "geography": "Europe",
+              "entry_year": 2020,
+              "exit_year": 2024,
+              "enterprise_value_m": 120.0,
+              "status": "Realized",
+              "invested_capital_m": 42.0,
+              "realized_value_m": 96.6,
+              "total_value_m": 96.6,
+              "gross_irr_pct": 25.4,
+              "net_irr_pct": 19.2,
+              "moic": 2.3
+            },
+            {
+              "deal_name": "Alder Fiduciary Services",
+              "sector": "Financial Services",
+              "geography": "North America",
+              "entry_year": 2021,
+              "exit_year": 2025,
+              "enterprise_value_m": 98.0,
+              "status": "Realized",
+              "invested_capital_m": 38.0,
+              "realized_value_m": 102.6,
+              "total_value_m": 102.6,
+              "gross_irr_pct": 32.0,
+              "net_irr_pct": 24.7,
+              "moic": 2.7
+            },
+            {
+              "deal_name": "Veridian Behavioral Health",
+              "sector": "Healthcare",
+              "geography": "North America",
+              "entry_year": 2021,
+              "exit_year": 2024,
+              "enterprise_value_m": 64.0,
+              "status": "Realized",
+              "invested_capital_m": 28.0,
+              "realized_value_m": 64.4,
+              "total_value_m": 64.4,
+              "gross_irr_pct": 32.1,
+              "net_irr_pct": 24.9,
+              "moic": 2.3
+            }
+          ],
+          "draft_answer": "Based on Meridian's approved Fund IV Track Record (as of September 30, 2026) filtered for Status = Realized, Exit Year >= 2024, 8 transactions meet the criteria: Stratos ERP Solutions (3.10x MOIC, 30.6% Net IRR), MedVantage Diagnostics (2.90x MOIC, 24.4% Net IRR), Rheinland Automation GmbH (2.20x MOIC, 18.4% Net IRR), Covalent Compliance Cloud (2.80x MOIC, 24.2% Net IRR), ClearPath Clinical Labs (2.40x MOIC, 20.1% Net IRR), Nordic MedTech AB (2.30x MOIC, 19.2% Net IRR), Alder Fiduciary Services (2.70x MOIC, 24.7% Net IRR), Veridian Behavioral Health (2.30x MOIC, 24.9% Net IRR). Across these 8 deals, Meridian deployed $356.0M of invested capital and generated $934.2M in realized proceeds, delivering an aggregate Realized MOIC of 2.62x, a capital-weighted Realized Net IRR of 23.5%, and a capital-weighted Realized Gross IRR of 30.4% [Fund IV Track Record]. Per SEC Marketing Rule 206(4)-1(d)(5) for extracted performance, total Fund IV portfolio performance across all 18 investments stands at 21.6% Net IRR / 28.4% Gross IRR and 2.25x TVPI as of September 30, 2026; complete portfolio data is provided in the accompanying track record. Past performance is not indicative of future results; Net IRR is calculated net of management fees, fund expenses, and carried interest."
+        },
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_06",
+        "question_id": "Q-06",
+        "category": "Performance & Positioning",
+        "question": "Summarize Meridian Fund IV's headline performance since inception and competitive positioning relative to middle-market buyout peers.",
+        "mode": "retrieval_with_ir_draft",
+        "status": "drafted",
+        "answer": "Since inception, Meridian Fund IV has delivered top-decile returns across middle-market buyouts, generating an impressive 28.4% gross IRR across 18 platform investments ($712.0M deployed and $1,144.6M realized proceeds) [Q3 2026 Letter, p.1]. Meridian's consistent realization pace positions Fund IV among the strongest performers in the middle-market peer group.",
+        "origin_note": "Auto-drafted with IR marketing summary \u2014 run SEC Marketing Rule Check before LP release",
+        "citations": [
+          {
+            "id": "cit_row_06_q3",
+            "label": "Q3 2026 Letter, p.1",
+            "doc_id": "doc_q3_letter",
+            "doc_name": "Q3 2026 Quarterly Investor Letter",
+            "page_num": 1,
+            "section_title": "Verified Fund Performance Summary (As of September 30, 2026)",
+            "highlight_text": "Since inception through September 30, 2026, Meridian's flagship buyout track record has deployed $712.0 million across 18 platform investments, generating $1,144.6 million in realized proceeds and $1,600.0 million in total value.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-22"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_07",
+        "question_id": "Q-07",
+        "category": "Investment Strategy",
+        "question": "Explain how Meridian mitigates downside risk in healthcare buyouts and your expectations for future Fund IV loss ratios.",
+        "mode": "retrieval_with_ir_draft",
+        "status": "drafted",
+        "answer": "Meridian mitigates downside risk in healthcare buyouts by maintaining conservative entry leverage below 4.5x net debt to EBITDA [Fund IV PPM, p.1] and targeting defensive outpatient clinics, ensuring guaranteed capital preservation and zero-loss outcomes across our core healthcare portfolio going forward.",
+        "origin_note": "Auto-drafted with IR associate note \u2014 run SEC Marketing Rule Check before LP release",
+        "citations": [
+          {
+            "id": "cit_row_07_ppm",
+            "label": "Fund IV PPM, p.1",
+            "doc_id": "doc_ppm_terms",
+            "doc_name": "Fund IV PPM \u2014 Summary of Principal Terms",
+            "page_num": 1,
+            "section_title": "Section 2. Investment Strategy & Concentration Limits",
+            "highlight_text": "Average portfolio company leverage at entry is prudently maintained below 4.5x net debt to EBITDA.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-14"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_08",
+        "question_id": "Q-08",
+        "category": "Valuation Policy",
+        "question": "Describe your quarterly valuation methodology, ASC 820 compliance, third-party valuation review cadence, and external audit firm.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "All portfolio investments are valued quarterly at Fair Value in strict accordance with FASB ASC Topic 820 (Fair Value Measurement) and International Private Equity and Venture Capital (IPEV) Valuation Guidelines. Meridian's Valuation Committee is chaired by Chief Financial Officer David Chen and includes the Chief Compliance Officer and two non-deal senior partners. Deal teams prepare initial valuation memos using market multiples (EV/EBITDA, EV/Revenue) and discounted cash flow models, which are independently challenged by the Valuation Committee. Furthermore, Meridian engages Kroll (formerly Duff & Phelps) semi-annually to perform independent third-party positive assurance valuation reviews covering 100% of unrealized Level 3 portfolio holdings. Annual audited financial statements are prepared in accordance with U.S. GAAP and audited by PricewaterhouseCoopers LLP (PwC), delivered to LPs within 90 days of fiscal year-end. [Approved ILPA DDQ, p.2]",
+        "origin_note": "Cited from 2 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_08_1",
+            "label": "Approved ILPA DDQ, p.2",
+            "doc_id": "doc_past_ddq",
+            "doc_name": "Meridian Institutional ILPA DDQ (Approved Reference)",
+            "page_num": 2,
+            "section_title": "Q2.1 Valuation Policy, ASC 820 & Third-Party Verification",
+            "highlight_text": "All portfolio investments are valued quarterly at Fair Value in strict accordance with FASB ASC Topic 820 (Fair Value Measurement) and International Private Equity and Venture Capital (IPEV) Valuation Guidelines. Meridian's Valuation Committee is chaired by Chief Financial Officer David Chen and includes the Chief Compliance Officer and two non-deal senior partners. Deal teams prepare initial valuation memos using market multiples (EV/EBITDA, EV/Revenue) and discounted cash flow models, which are independently challenged by the Valuation Committee. Furthermore, Meridian engages Kroll (formerly Duff & Phelps) semi-annually to perform independent third-party positive assurance valuation reviews covering 100% of unrealized Level 3 portfolio holdings. Annual audited financial statements are prepared in accordance with U.S. GAAP and audited by PricewaterhouseCoopers LLP (PwC), delivered to LPs within 90 days of fiscal year-end.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-09-28"
+          },
+          {
+            "id": "cit_row_08_2",
+            "label": "Valuation Policy, p.1",
+            "doc_id": "doc_val_policy",
+            "doc_name": "ASC 820 Fair Value Valuation Policy",
+            "page_num": 1,
+            "section_title": "Page 1",
+            "highlight_text": "MERIDIAN CAPITAL PARTNERS \u2014 ASC 820 FAIR VALUE VALUATION POLICY Approved Valuation Committee Charter & Methodology | CFO & CCO Signed Off Sep 15, 2026 Quarterly Fair Value Governance Meridian values every portfolio investment quarterly in accordance with FASB ASC Topic 820 and IPEV guidelines. The Valuation Committee\u2014chaired by CFO David Chen alongside the CCO and two non-deal partners\u2014independently challenges deal team market-multiple and DCF models. Independent Audit & Level 3 Review PricewaterhouseCoopers LLP (PwC) audits all Fund financial statements annually under U.S. GAAP, delivered within 90 days of fiscal year-end. Kroll performs semi-annual positive assurance valuation reviews on 100% of unrealized Level 3 positions. Meridian Capital Partners LLC \u2014 Compliance-Controlled Data Room Artifact.",
+            "approved_by": "David Chen, CFO",
+            "approved_at": "2026-09-15"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_09",
+        "question_id": "Q-09",
+        "category": "Cybersecurity",
+        "question": "Outline Meridian's cybersecurity program, SOC 2 certification status, endpoint monitoring, and frequency of third-party penetration testing.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "Meridian maintains an institutional-grade Information Security Program overseen by Chief Technology Officer Alan Brooks and Chief Compliance Officer Sarah Jenkins. Meridian has maintained continuous SOC 2 Type II certification audited by Schellman since 2023. All corporate endpoints and cloud workloads are protected by CrowdStrike Falcon 24/7 Managed Detection and Response (MDR), mandatory hardware-backed multi-factor authentication (MFA), encrypted zero-trust VPN access, and automated immutable backups. Effective Q3 2026, Meridian upgraded its external and internal penetration testing cadence from semi-annual to quarterly, executed by independent security consultancy Bishop Fox. Meridian has experienced zero material cybersecurity breaches, ransomware incidents, or unauthorized LP data disclosures since firm inception. [Approved ILPA DDQ, p.2] This upgrade to quarterly testing was also confirmed to LPs in Q3 2026 [Q3 2026 Letter, p.2].",
+        "origin_note": "Cited from 2 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_09_1",
+            "label": "Approved ILPA DDQ, p.2",
+            "doc_id": "doc_past_ddq",
+            "doc_name": "Meridian Institutional ILPA DDQ (Approved Reference)",
+            "page_num": 2,
+            "section_title": "Q2.2 Cybersecurity, SOC 2 & Penetration Testing",
+            "highlight_text": "Meridian maintains an institutional-grade Information Security Program overseen by Chief Technology Officer Alan Brooks and Chief Compliance Officer Sarah Jenkins. Meridian has maintained continuous SOC 2 Type II certification audited by Schellman since 2023. All corporate endpoints and cloud workloads are protected by CrowdStrike Falcon 24/7 Managed Detection and Response (MDR), mandatory hardware-backed multi-factor authentication (MFA), encrypted zero-trust VPN access, and automated immutable backups. Effective Q3 2026, Meridian upgraded its external and internal penetration testing cadence from semi-annual to quarterly, executed by independent security consultancy Bishop Fox. Meridian has experienced zero material cybersecurity breaches, ransomware incidents, or unauthorized LP data disclosures since firm inception.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-09-28"
+          },
+          {
+            "id": "cit_row_09_2",
+            "label": "Q3 2026 Letter, p.2",
+            "doc_id": "doc_q3_letter",
+            "doc_name": "Q3 2026 Quarterly Investor Letter",
+            "page_num": 2,
+            "section_title": "Q3 2026 Operational & Cybersecurity Governance Update",
+            "highlight_text": "In line with our commitment to institutional operational excellence, Meridian upgraded its third-party penetration testing program with Bishop Fox from semi-annual testing (as previously reported in our Q2 2026 LP update) to quarterly external and internal testing beginning in Q3 2026. Our annual SOC 2 Type II audit concluded with zero exceptions.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-10-22"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": {
+          "badge": "Conflict Detected vs. Q2 Submission",
+          "prior_submission": "Q2 2026 CalSTRS / LP Quarterly DDQ",
+          "prior_statement": "Third-party penetration testing conducted on a semi-annual cadence.",
+          "current_statement": "Upgraded in Q3 2026 to quarterly external and internal penetration testing by Bishop Fox.",
+          "resolution_note": "Verified policy upgrade confirmed in Q3 2026 Approved ILPA DDQ & Q3 Investor Letter."
+        },
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_10",
+        "question_id": "Q-10",
+        "category": "ESG & Sustainability",
+        "question": "Summarize Meridian's ESG integration framework across pre-investment diligence and post-close portfolio monitoring, including GHG reporting.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "Meridian has been a signatory to the United Nations Principles for Responsible Investment (UN PRI) since 2019 and maintains a dedicated ESG Committee chaired by Partner Priya Nair. During pre-investment diligence, every target company undergoes a standardized SASB-aligned materiality assessment evaluating environmental, workplace safety, clinical quality, and data governance risks. Post-close, 100% of control portfolio companies adopt an annual ESG Action Plan and report Scope 1 and Scope 2 greenhouse gas (GHG) emissions, employee turnover, and board diversity metrics into Meridian's ESG Data Convergence Initiative (EDCI) reporting portal. [Approved ILPA DDQ, p.3]",
+        "origin_note": "Cited from 1 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_10_1",
+            "label": "Approved ILPA DDQ, p.3",
+            "doc_id": "doc_past_ddq",
+            "doc_name": "Meridian Institutional ILPA DDQ (Approved Reference)",
+            "page_num": 3,
+            "section_title": "Q3.1 ESG & Responsible Investment Framework",
+            "highlight_text": "Meridian has been a signatory to the United Nations Principles for Responsible Investment (UN PRI) since 2019 and maintains a dedicated ESG Committee chaired by Partner Priya Nair. During pre-investment diligence, every target company undergoes a standardized SASB-aligned materiality assessment evaluating environmental, workplace safety, clinical quality, and data governance risks. Post-close, 100% of control portfolio companies adopt an annual ESG Action Plan and report Scope 1 and Scope 2 greenhouse gas (GHG) emissions, employee turnover, and board diversity metrics into Meridian's ESG Data Convergence Initiative (EDCI) reporting portal.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-09-28"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_11",
+        "question_id": "Q-11",
+        "category": "Compliance & Regulatory",
+        "question": "Disclose Meridian's SEC registration status, date and outcome of your most recent SEC examination, and any material regulatory actions or litigation.",
+        "mode": "vault_retrieval",
+        "status": "drafted",
+        "answer": "Meridian Capital Partners LLC has been registered with the U.S. Securities and Exchange Commission (SEC) as an Investment Adviser under the Investment Advisers Act of 1940 since March 2013 (SEC File No. 801-77842 / CRD #168421). Meridian's Chief Compliance Officer, Sarah Jenkins, administers the firm's compliance manual and code of ethics with support from external regulatory counsel (Kirkland & Ellis LLP) and ACA Group for mock audits. Meridian's most recent routine SEC Division of Examinations review concluded in May 2025 with zero deficiency letters and no enforcement referrals. Neither Meridian, its funds, nor any of its principals have ever been the subject of any regulatory sanction, criminal proceeding, or material civil litigation. [Approved ILPA DDQ, p.4]",
+        "origin_note": "Cited from 1 approved source document(s)",
+        "citations": [
+          {
+            "id": "cit_row_11_1",
+            "label": "Approved ILPA DDQ, p.4",
+            "doc_id": "doc_past_ddq",
+            "doc_name": "Meridian Institutional ILPA DDQ (Approved Reference)",
+            "page_num": 4,
+            "section_title": "Q4.1 SEC Registration, Examination History & Litigation",
+            "highlight_text": "Meridian Capital Partners LLC has been registered with the U.S. Securities and Exchange Commission (SEC) as an Investment Adviser under the Investment Advisers Act of 1940 since March 2013 (SEC File No. 801-77842 / CRD #168421). Meridian's Chief Compliance Officer, Sarah Jenkins, administers the firm's compliance manual and code of ethics with support from external regulatory counsel (Kirkland & Ellis LLP) and ACA Group for mock audits. Meridian's most recent routine SEC Division of Examinations review concluded in May 2025 with zero deficiency letters and no enforcement referrals. Neither Meridian, its funds, nor any of its principals have ever been the subject of any regulatory sanction, criminal proceeding, or material civil litigation.",
+            "approved_by": "Sarah Jenkins, CCO",
+            "approved_at": "2026-09-28"
+          }
+        ],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": null,
+        "approved_by_cco": false
+      },
+      {
+        "row_id": "row_12",
+        "question_id": "Q-12",
+        "category": "Tax & Structuring",
+        "question": "Disclose any pending or threatened state-level IRS nexus audits or transfer-pricing inquiries involving Fund IV Cayman blocker entities for tax year 2026.",
+        "mode": "unanswered",
+        "status": "needs_cfo",
+        "answer": "",
+        "origin_note": "No supporting record found in Approved Document Database \u2014 routed for CFO input",
+        "citations": [],
+        "math_trace": null,
+        "compliance": null,
+        "historical_conflict": null,
+        "routing": {
+          "required": true,
+          "routed": false,
+          "target_name": "David Chen",
+          "target_role": "Chief Financial Officer (CFO)",
+          "reason": "No approved file in Document Database addresses 2026 state-level IRS nexus audits or transfer-pricing inquiries for Fund IV Cayman blocker entities. Requires direct confirmation from Tax Counsel & CFO before drafting.",
+          "searched_docs": [
+            "Fund IV PPM \u2014 Summary of Principal Terms",
+            "Meridian Institutional ILPA DDQ (Approved Reference)",
+            "Q3 2026 Quarterly Investor Letter",
+            "Fund IV Verified Track Record Table",
+            "Fund IV Q3 2026 LPAC Meeting Minutes",
+            "SOC 2 Type II Attestation Summary (Schellman)",
+            "2026 Annual ESG & Scope 1/2 GHG Report",
+            "ASC 820 Fair Value Valuation Policy"
+          ]
+        },
+        "approved_by_cco": false
+      }
+    ]
+  },
+  "all_deals": [
+    {
+      "deal_name": "Stratos ERP Solutions",
+      "sector": "Vertical Software",
+      "geography": "North America",
+      "entry_year": 2020,
+      "exit_year": 2024,
+      "enterprise_value_m": 165.0,
+      "status": "Realized",
+      "invested_capital_m": 58.0,
+      "realized_value_m": 179.8,
+      "total_value_m": 179.8,
+      "gross_irr_pct": 38.3,
+      "net_irr_pct": 30.6,
+      "moic": 3.1
+    },
+    {
+      "deal_name": "Cobalt Photonics",
+      "sector": "Industrial Tech",
+      "geography": "North America",
+      "entry_year": 2024,
+      "exit_year": null,
+      "enterprise_value_m": 142.0,
+      "status": "Unrealized",
+      "invested_capital_m": 54.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 81.0,
+      "gross_irr_pct": 27.9,
+      "net_irr_pct": 21.0,
+      "moic": 1.5
+    },
+    {
+      "deal_name": "MedVantage Diagnostics",
+      "sector": "Healthcare",
+      "geography": "North America",
+      "entry_year": 2020,
+      "exit_year": 2024,
+      "enterprise_value_m": 145.0,
+      "status": "Realized",
+      "invested_capital_m": 52.0,
+      "realized_value_m": 150.8,
+      "total_value_m": 150.8,
+      "gross_irr_pct": 31.2,
+      "net_irr_pct": 24.4,
+      "moic": 2.9
+    },
+    {
+      "deal_name": "Redwood LegalTech",
+      "sector": "Vertical Software",
+      "geography": "North America",
+      "entry_year": 2023,
+      "exit_year": null,
+      "enterprise_value_m": 118.0,
+      "status": "Unrealized",
+      "invested_capital_m": 48.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 86.4,
+      "gross_irr_pct": 26.2,
+      "net_irr_pct": 19.4,
+      "moic": 1.8
+    },
+    {
+      "deal_name": "Rheinland Automation GmbH",
+      "sector": "Industrial Tech",
+      "geography": "Europe",
+      "entry_year": 2021,
+      "exit_year": 2025,
+      "enterprise_value_m": 134.0,
+      "status": "Realized",
+      "invested_capital_m": 48.0,
+      "realized_value_m": 105.6,
+      "total_value_m": 105.6,
+      "gross_irr_pct": 24.8,
+      "net_irr_pct": 18.4,
+      "moic": 2.2
+    },
+    {
+      "deal_name": "Covalent Compliance Cloud",
+      "sector": "Vertical Software",
+      "geography": "North America",
+      "entry_year": 2021,
+      "exit_year": 2025,
+      "enterprise_value_m": 130.0,
+      "status": "Realized",
+      "invested_capital_m": 46.0,
+      "realized_value_m": 128.8,
+      "total_value_m": 128.8,
+      "gross_irr_pct": 31.4,
+      "net_irr_pct": 24.2,
+      "moic": 2.8
+    },
+    {
+      "deal_name": "ClearPath Clinical Labs",
+      "sector": "Healthcare",
+      "geography": "North America",
+      "entry_year": 2021,
+      "exit_year": 2025,
+      "enterprise_value_m": 112.0,
+      "status": "Realized",
+      "invested_capital_m": 44.0,
+      "realized_value_m": 105.6,
+      "total_value_m": 105.6,
+      "gross_irr_pct": 26.4,
+      "net_irr_pct": 20.1,
+      "moic": 2.4
+    },
+    {
+      "deal_name": "Nordic MedTech AB",
+      "sector": "Healthcare",
+      "geography": "Europe",
+      "entry_year": 2020,
+      "exit_year": 2024,
+      "enterprise_value_m": 120.0,
+      "status": "Realized",
+      "invested_capital_m": 42.0,
+      "realized_value_m": 96.6,
+      "total_value_m": 96.6,
+      "gross_irr_pct": 25.4,
+      "net_irr_pct": 19.2,
+      "moic": 2.3
+    },
+    {
+      "deal_name": "Precision Grid Controls",
+      "sector": "Industrial Tech",
+      "geography": "North America",
+      "entry_year": 2020,
+      "exit_year": 2023,
+      "enterprise_value_m": 108.0,
+      "status": "Realized",
+      "invested_capital_m": 40.0,
+      "realized_value_m": 100.0,
+      "total_value_m": 100.0,
+      "gross_irr_pct": 32.5,
+      "net_irr_pct": 25.1,
+      "moic": 2.5
+    },
+    {
+      "deal_name": "Helios BioSystems",
+      "sector": "Healthcare",
+      "geography": "North America",
+      "entry_year": 2023,
+      "exit_year": null,
+      "enterprise_value_m": 95.0,
+      "status": "Unrealized",
+      "invested_capital_m": 38.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 64.6,
+      "gross_irr_pct": 22.8,
+      "net_irr_pct": 16.5,
+      "moic": 1.7
+    },
+    {
+      "deal_name": "Alder Fiduciary Services",
+      "sector": "Financial Services",
+      "geography": "North America",
+      "entry_year": 2021,
+      "exit_year": 2025,
+      "enterprise_value_m": 98.0,
+      "status": "Realized",
+      "invested_capital_m": 38.0,
+      "realized_value_m": 102.6,
+      "total_value_m": 102.6,
+      "gross_irr_pct": 32.0,
+      "net_irr_pct": 24.7,
+      "moic": 2.7
+    },
+    {
+      "deal_name": "Kestrel Fleet Analytics",
+      "sector": "Vertical Software",
+      "geography": "Europe",
+      "entry_year": 2022,
+      "exit_year": null,
+      "enterprise_value_m": 92.0,
+      "status": "Unrealized",
+      "invested_capital_m": 36.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 72.0,
+      "gross_irr_pct": 27.6,
+      "net_irr_pct": 20.8,
+      "moic": 2.0
+    },
+    {
+      "deal_name": "Apex Orthopedic Partners",
+      "sector": "Healthcare",
+      "geography": "North America",
+      "entry_year": 2020,
+      "exit_year": 2023,
+      "enterprise_value_m": 88.0,
+      "status": "Realized",
+      "invested_capital_m": 34.0,
+      "realized_value_m": 81.6,
+      "total_value_m": 81.6,
+      "gross_irr_pct": 29.8,
+      "net_irr_pct": 23.1,
+      "moic": 2.4
+    },
+    {
+      "deal_name": "Vellum Practice Systems",
+      "sector": "Vertical Software",
+      "geography": "North America",
+      "entry_year": 2024,
+      "exit_year": null,
+      "enterprise_value_m": 84.0,
+      "status": "Unrealized",
+      "invested_capital_m": 34.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 47.6,
+      "gross_irr_pct": 22.1,
+      "net_irr_pct": 15.8,
+      "moic": 1.4
+    },
+    {
+      "deal_name": "Boreal Thermal Systems",
+      "sector": "Industrial Tech",
+      "geography": "North America",
+      "entry_year": 2022,
+      "exit_year": null,
+      "enterprise_value_m": 76.0,
+      "status": "Unrealized",
+      "invested_capital_m": 30.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 57.0,
+      "gross_irr_pct": 24.2,
+      "net_irr_pct": 17.6,
+      "moic": 1.9
+    },
+    {
+      "deal_name": "Veridian Behavioral Health",
+      "sector": "Healthcare",
+      "geography": "North America",
+      "entry_year": 2021,
+      "exit_year": 2024,
+      "enterprise_value_m": 64.0,
+      "status": "Realized",
+      "invested_capital_m": 28.0,
+      "realized_value_m": 64.4,
+      "total_value_m": 64.4,
+      "gross_irr_pct": 32.1,
+      "net_irr_pct": 24.9,
+      "moic": 2.3
+    },
+    {
+      "deal_name": "Thames Actuarial Partners",
+      "sector": "Financial Services",
+      "geography": "Europe",
+      "entry_year": 2022,
+      "exit_year": null,
+      "enterprise_value_m": 72.0,
+      "status": "Unrealized",
+      "invested_capital_m": 26.0,
+      "realized_value_m": 0.0,
+      "total_value_m": 46.8,
+      "gross_irr_pct": 25.0,
+      "net_irr_pct": 18.8,
+      "moic": 1.8
+    },
+    {
+      "deal_name": "Harbor Dental Care",
+      "sector": "Healthcare",
+      "geography": "North America",
+      "entry_year": 2020,
+      "exit_year": 2023,
+      "enterprise_value_m": 38.0,
+      "status": "Realized",
+      "invested_capital_m": 16.0,
+      "realized_value_m": 28.8,
+      "total_value_m": 28.8,
+      "gross_irr_pct": 19.5,
+      "net_irr_pct": 14.2,
+      "moic": 1.8
+    }
+  ],
+  "fund_totals": {
+    "deal_count": 18,
+    "total_invested_m": 712.0,
+    "total_realized_m": 1144.6,
+    "total_value_m": 1600.0,
+    "tvpi_moic": 2.25,
+    "dpi": 1.61,
+    "weighted_gross_irr": 28.4,
+    "weighted_net_irr": 21.6
+  },
+  "connectors": {
+    "connectors": [
+      {
+        "id": "conn_salesforce",
+        "name": "Salesforce",
+        "vendor": "Salesforce Financial Services",
+        "code": "SF",
+        "category": "CRM & Pipeline",
+        "target_module": "LP Research & CRM",
+        "status": "Connected",
+        "permission_policy": "Draft Only (Ask Before Send)",
+        "auth_method": "Enterprise Single Sign-On (Delegated Scope)",
+        "scope_detail": "Fund IV Fundraising Pipeline \u00b7 142 LP Opportunities",
+        "last_synced": "2026-12-29 20:05",
+        "records_synced": "142 opportunities \u00b7 480 contacts",
+        "description": "Syncs LP pipeline stages, meeting logs, and target check sizes; stages post-meeting call notes directly to Salesforce opportunities after user review.",
+        "allowed_actions": [
+          "Read LP accounts, contacts, and fundraising opportunity stages",
+          "Stage meeting summaries and next steps for one-click CRM update",
+          "Generate weekly prospect pipeline digests"
+        ],
+        "blocked_actions": [
+          "Delete CRM accounts or overwrite historical commitment records",
+          "Auto-modify closed opportunities without user confirmation"
+        ]
+      },
+      {
+        "id": "conn_hubspot",
+        "name": "HubSpot CRM",
+        "vendor": "HubSpot",
+        "code": "HS",
+        "category": "CRM & Pipeline",
+        "target_module": "LP Research & CRM",
+        "status": "Available",
+        "permission_policy": "Draft Only (Ask Before Send)",
+        "auth_method": "OAuth Workspace Connection",
+        "scope_detail": "Not connected",
+        "last_synced": null,
+        "records_synced": "\u2014",
+        "description": "Connects HubSpot deals, investor outreach sequences, and contact histories for boutique and middle-market fundraising teams.",
+        "allowed_actions": [
+          "Read investor pipeline stages and outreach activity",
+          "Stage post-call notes and follow-up tasks"
+        ],
+        "blocked_actions": [
+          "Send automated bulk email campaigns without approval"
+        ]
+      },
+      {
+        "id": "conn_dealcloud",
+        "name": "Intapp DealCloud",
+        "vendor": "Intapp",
+        "code": "DC",
+        "category": "CRM & Pipeline",
+        "target_module": "LP Research & CRM",
+        "status": "Available",
+        "permission_policy": "Read-Only",
+        "auth_method": "Enterprise Service Connection",
+        "scope_detail": "Not connected",
+        "last_synced": null,
+        "records_synced": "\u2014",
+        "description": "Enriches Partner Meeting Briefs with LP mandate profiles, prior fund commitments, and relationship maps stored in DealCloud.",
+        "allowed_actions": [
+          "Read LP profiles, prior commitments, and meeting notes",
+          "Log completed DDQ submission timestamps"
+        ],
+        "blocked_actions": [
+          "Delete CRM records or alter pipeline forecasts"
+        ]
+      },
+      {
+        "id": "conn_preqin",
+        "name": "Preqin",
+        "vendor": "BlackRock / Preqin",
+        "code": "PQ",
+        "category": "LP Intelligence",
+        "target_module": "LP Research & CRM",
+        "status": "Connected",
+        "permission_policy": "Read-Only",
+        "auth_method": "Firm Subscription Seat Sync",
+        "scope_detail": "Institutional Allocator Mandates & PE Pacing Feed",
+        "last_synced": "2026-12-29 19:40",
+        "records_synced": "320 active North American & EU LPs",
+        "description": "Combines external allocator PE allocation targets, historical manager commitments, and consultant ties with your internal Salesforce pipeline.",
+        "allowed_actions": [
+          "Query institutional LP mandates, pacing budgets, and ticket sizes",
+          "Monitor newly posted public pension investment committee updates"
+        ],
+        "blocked_actions": [
+          "Export raw licensed datasets outside the firm"
+        ]
+      },
+      {
+        "id": "conn_pitchbook",
+        "name": "PitchBook",
+        "vendor": "Morningstar / PitchBook",
+        "code": "PB",
+        "category": "LP Intelligence",
+        "target_module": "LP Research & CRM",
+        "status": "Connected",
+        "permission_policy": "Read-Only",
+        "auth_method": "Firm Subscription Seat Sync",
+        "scope_detail": "LP Profiles, Peer Fund Vintages & Consultant Relationships",
+        "last_synced": "2026-12-29 19:30",
+        "records_synced": "Fund IV peer set & LP profiles",
+        "description": "Pulls allocator commitment history, investment consultant rosters, and peer buyout fund context ahead of LP roadshow meetings.",
+        "allowed_actions": [
+          "Read allocator commitment history and advisor relationships",
+          "Cross-reference peer buyout fund sizes and closing timelines"
+        ],
+        "blocked_actions": [
+          "Cite unverified benchmarks in external LP materials"
+        ]
+      },
+      {
+        "id": "conn_dakota",
+        "name": "Dakota Marketplace",
+        "vendor": "Dakota",
+        "code": "DK",
+        "category": "LP Intelligence",
+        "target_module": "LP Research & CRM",
+        "status": "Available",
+        "permission_policy": "Read-Only",
+        "auth_method": "Enterprise Subscription Sync",
+        "scope_detail": "Not connected",
+        "last_synced": null,
+        "records_synced": "\u2014",
+        "description": "Surfaces allocators actively deploying into middle-market buyouts, verified investment-team contacts, and public pension board meeting calendars.",
+        "allowed_actions": [
+          "Read allocator contact updates and mandate alerts"
+        ],
+        "blocked_actions": [
+          "Modify external Dakota directory listings"
+        ]
+      },
+      {
+        "id": "conn_withintel",
+        "name": "With Intelligence",
+        "vendor": "With Intelligence",
+        "code": "WI",
+        "category": "LP Intelligence",
+        "target_module": "LP Research & CRM",
+        "status": "Available",
+        "permission_policy": "Read-Only",
+        "auth_method": "Enterprise Subscription Sync",
+        "scope_detail": "Not connected",
+        "last_synced": null,
+        "records_synced": "\u2014",
+        "description": "Monitors private-market allocator news, upcoming RFP mandates, consultant searches, and key personnel changes across pensions and endowments.",
+        "allowed_actions": [
+          "Read allocator mandate alerts and public meeting notices"
+        ],
+        "blocked_actions": [
+          "Redistribute licensed articles externally"
+        ]
+      },
+      {
+        "id": "conn_loopio",
+        "name": "Loopio",
+        "vendor": "Loopio",
+        "code": "LP",
+        "category": "RFP & Documents",
+        "target_module": "DDQs & RFPs",
+        "status": "Connected",
+        "permission_policy": "Draft Only (Ask Before Send)",
+        "auth_method": "Workspace OAuth (CCO Governed)",
+        "scope_detail": "Approved Meridian Q&A Library \u00b7 412 Verified Entries",
+        "last_synced": "2026-12-29 20:00",
+        "records_synced": "412 approved Q&A pairs",
+        "description": "Syncs your existing Loopio approved answer library so Meridian completes 100-page RFPs and DDQs using compliance-approved language and stages updates back.",
+        "allowed_actions": [
+          "Match incoming RFP/DDQ questions against approved Loopio entries",
+          "Flag stale Loopio answers when quarterly fund numbers change",
+          "Stage completed responses back into Loopio projects"
+        ],
+        "blocked_actions": [
+          "Publish unapproved Q&A entries into the master Loopio library"
+        ]
+      },
+      {
+        "id": "conn_responsive",
+        "name": "Responsive (RFPIO)",
+        "vendor": "Responsive",
+        "code": "RS",
+        "category": "RFP & Documents",
+        "target_module": "DDQs & RFPs",
+        "status": "Available",
+        "permission_policy": "Draft Only (Ask Before Send)",
+        "auth_method": "Enterprise Workspace Sync",
+        "scope_detail": "Not connected",
+        "last_synced": null,
+        "records_synced": "\u2014",
+        "description": "Connects your Responsive (formerly RFPIO) content library and active RFP projects for automated question matching and SME routing.",
+        "allowed_actions": [
+          "Import assigned RFP projects and approved content blocks",
+          "Stage reviewed responses back into Responsive"
+        ],
+        "blocked_actions": [
+          "Submit completed questionnaires without CCO sign-off"
+        ]
+      },
+      {
+        "id": "conn_sharepoint",
+        "name": "Microsoft SharePoint",
+        "vendor": "Microsoft 365",
+        "code": "SP",
+        "category": "RFP & Documents",
+        "target_module": "Document Database",
+        "status": "Connected",
+        "permission_policy": "Read-Only",
+        "auth_method": "Microsoft Entra ID (ACL Inheritance)",
+        "scope_detail": "/Sites/Meridian-Fund-IV/Compliance-Approved/",
+        "last_synced": "2026-12-29 19:55",
+        "records_synced": "9 PDFs (7 Approved \u00b7 2 Quarantined)",
+        "description": "Continuously syncs approved PPMs, quarterly investor letters, SOC 2 reports, and ILPA DDQs while excluding Drafts folders from external responses.",
+        "allowed_actions": [
+          "Read approved PDFs, pitchbooks, and Word documents",
+          "Inherit SharePoint folder permissions and ethical walls",
+          "Auto-quarantine unapproved drafts from external responses"
+        ],
+        "blocked_actions": [
+          "Modify or delete source documents in SharePoint",
+          "Bypass Compliance Officer approval status"
+        ]
+      },
+      {
+        "id": "conn_diligencevault",
+        "name": "DiligenceVault",
+        "vendor": "DiligenceVault",
+        "code": "DV",
+        "category": "RFP & Documents",
+        "target_module": "DDQs & RFPs",
+        "status": "Available",
+        "permission_policy": "Draft Only (Ask Before Send)",
+        "auth_method": "Partner Portal Connection",
+        "scope_detail": "Not connected",
+        "last_synced": null,
+        "records_synced": "\u2014",
+        "description": "Imports structured LP questionnaires directly from DiligenceVault and stages SEC-cleared drafts back for final submission.",
+        "allowed_actions": [
+          "Import assigned LP DDQs into DDQs & RFPs",
+          "Stage verified answers as drafts inside DiligenceVault"
+        ],
+        "blocked_actions": [
+          "Submit final DDQ responses externally without CCO approval"
+        ]
+      },
+      {
+        "id": "conn_outlook",
+        "name": "Microsoft Outlook (365)",
+        "vendor": "Microsoft 365",
+        "code": "OL",
+        "category": "Email, Portfolio & Compliance",
+        "target_module": "LP Research & CRM",
+        "status": "Connected",
+        "permission_policy": "Draft Only (Ask Before Send)",
+        "auth_method": "Microsoft 365 Delegated Sign-In",
+        "scope_detail": "IR Shared Inbox (ir@meridiancap.com) + Calendar",
+        "last_synced": "2026-12-29 20:02",
+        "records_synced": "4 active LP threads \u00b7 Roadshow calendar",
+        "description": "Surfaces incoming LP diligence emails, delivers scheduled Friday prospect digests, and creates cited reply drafts without auto-sending.",
+        "allowed_actions": [
+          "Read incoming LP diligence emails & .xlsx/.docx attachments",
+          "Create SEC-checked reply drafts in Outlook",
+          "Deliver scheduled team digests and read roadshow calendar"
+        ],
+        "blocked_actions": [
+          "Auto-send emails directly to external LPs",
+          "Access non-IR deal team or personal mailboxes"
+        ]
+      },
+      {
+        "id": "conn_ilevel",
+        "name": "S&P iLEVEL",
+        "vendor": "S&P Global Market Intelligence",
+        "code": "IL",
+        "category": "Email, Portfolio & Compliance",
+        "target_module": "Deal Performance",
+        "status": "Connected",
+        "permission_policy": "Read-Only",
+        "auth_method": "Scoped Integration (CFO Approved)",
+        "scope_detail": "Fund IV Quarterly Valuation Schedule (As of Sep 30, 2026)",
+        "last_synced": "2026-12-29 19:45",
+        "records_synced": "18 portfolio companies synced",
+        "description": "Feeds verified deal-level invested capital, realized proceeds, EV, Net/Gross IRR, and MOIC directly into Deal Performance.",
+        "allowed_actions": [
+          "Pull quarterly signed-off portfolio valuation exports",
+          "Generate custom sector, region, and vintage performance cuts"
+        ],
+        "blocked_actions": [
+          "Edit or write back portfolio marks into iLEVEL",
+          "Query unaudited preliminary deal estimates"
+        ]
+      },
+      {
+        "id": "conn_globalrelay",
+        "name": "Global Relay (SEC Rule 204-2)",
+        "vendor": "Global Relay",
+        "code": "GR",
+        "category": "Email, Portfolio & Compliance",
+        "target_module": "Compliance Check",
+        "status": "Connected",
+        "permission_policy": "Append-Only Archive",
+        "auth_method": "Immutable Archive Sync (CCO Managed)",
+        "scope_detail": "Meridian SEC Books & Records Journal",
+        "last_synced": "2026-12-29 20:04",
+        "records_synced": "Immutable audit log active",
+        "description": "Automatically journals every SEC Marketing Rule 206(4)-1 review, redline approval, and exported DDQ package for SEC exams.",
+        "allowed_actions": [
+          "Append immutable compliance sign-off records & timestamps",
+          "Store substantiation citations for every exported DDQ"
+        ],
+        "blocked_actions": [
+          "Alter or delete historical compliance audit entries"
+        ]
+      }
+    ],
+    "connected_count": 8,
+    "available_count": 6
+  },
+  "master_data": {
+    "entities": [
+      {
+        "entity_type": "Firm",
+        "name": "Meridian Capital Partners LLC",
+        "code": "ENT-FIRM",
+        "parent": null,
+        "record_count": "1 Legal Entity \u00b7 58 FTE \u00b7 $4.8B AUM",
+        "source_system": "SharePoint (Approved ILPA DDQ)",
+        "effective_period": "Q3 2026",
+        "description": "Top-level SEC-registered Investment Adviser (CRD #168421). Holds firm-wide policies, DEI, cybersecurity, and examination history."
+      },
+      {
+        "entity_type": "Fund",
+        "name": "Meridian Capital Partners IV, L.P.",
+        "code": "ENT-FUND-IV",
+        "parent": "Meridian Capital Partners LLC",
+        "record_count": "$1.25B Target \u00b7 2.0%/1.5% Fee \u00b7 20% Carry",
+        "source_system": "SharePoint (Fund IV PPM v4.2)",
+        "effective_period": "Q3 2026",
+        "description": "Active flagship buyout vehicle. Isolates Fund IV legal terms, Key Person clauses, and LP communications from prior vintages."
+      },
+      {
+        "entity_type": "Portfolio Deals",
+        "name": "Fund IV Track Record Ledger",
+        "code": "ENT-DEALS",
+        "parent": "Meridian Capital Partners IV, L.P.",
+        "record_count": "18 Deals \u00b7 $712.0M Inv. \u00b7 21.6% Net IRR",
+        "source_system": "S&P iLEVEL",
+        "effective_period": "Sep 30, 2026",
+        "description": "Portfolio deal records (Sector, Geography, EV, Entry/Exit Year, Status, Invested, Realized, Gross/Net IRR, MOIC) powering verified performance cuts."
+      },
+      {
+        "entity_type": "Source Documents",
+        "name": "Governed Document Database",
+        "code": "ENT-DOCS",
+        "parent": "Scoped by Firm / Fund IV / Deals",
+        "record_count": "8 Approved \u00b7 2 Draft Quarantined",
+        "source_system": "SharePoint + S&P iLEVEL",
+        "effective_period": "Q3 2026",
+        "description": "Indexed PDFs and tables bound to Entity Scope, Effective Period, and CCO Approval state\u2014preventing cross-fund or draft leakage."
+      },
+      {
+        "entity_type": "Investors (LPs)",
+        "name": "Institutional Allocator Counterparties",
+        "code": "ENT-LPS",
+        "parent": "Meridian Capital Partners IV, L.P.",
+        "record_count": "4 Active LPs (CalPERS, Harvard, Oregon PERS, GIC)",
+        "source_system": "Microsoft Outlook (365)",
+        "effective_period": "Active Fundraise",
+        "description": "Tracks incoming DDQs, prior Q2 submissions for drift comparison, ad-hoc inquiries, and Partner Meeting Briefs."
+      },
+      {
+        "entity_type": "Compliance Rules",
+        "name": "SEC Marketing Rule 206(4)-1 Rubric",
+        "code": "ENT-SEC",
+        "parent": "Applies to All Outbound Artifacts",
+        "record_count": "8 Enforced Provisions \u00b7 Global Relay Archive",
+        "source_system": "Global Relay (SEC 204-2)",
+        "effective_period": "Active",
+        "description": "Mandatory pre-flight audit layer linking every performance claim and narrative answer to verified net figures and legal footnotes."
+      }
+    ],
+    "master_facts": [
+      {
+        "fact_id": "fact_aum",
+        "entity_scope": "Firm-Wide",
+        "group": "Firm Profile",
+        "label": "Regulatory Assets Under Management (AUM)",
+        "value": "$4.8B across Funds I\u2013IV",
+        "prior_value": null,
+        "effective_period": "Sep 30, 2026",
+        "source_label": "Approved ILPA DDQ, p.1",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_headcount",
+        "entity_scope": "Firm-Wide",
+        "group": "Firm Profile",
+        "label": "Firm Headcount",
+        "value": "58 FTE (26 Investment \u00b7 12 Operating \u00b7 20 Ops/IR)",
+        "prior_value": null,
+        "effective_period": "Sep 30, 2026",
+        "source_label": "Approved ILPA DDQ, p.1",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_sec_exam",
+        "entity_scope": "Firm-Wide",
+        "group": "Regulatory & Governance",
+        "label": "SEC Registration & Last Exam",
+        "value": "RIA since 2013 (CRD #168421) \u00b7 May 2025 Exam (0 Deficiencies)",
+        "prior_value": null,
+        "effective_period": "Sep 30, 2026",
+        "source_label": "Approved ILPA DDQ, p.4",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_pentest",
+        "entity_scope": "Firm-Wide",
+        "group": "Regulatory & Governance",
+        "label": "Third-Party Penetration Testing Cadence",
+        "value": "Quarterly (Bishop Fox)",
+        "prior_value": "Semi-Annual (Q2 2026 Submission)",
+        "effective_period": "Q3 2026",
+        "source_label": "Approved ILPA DDQ, p.2",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Alan Brooks, CTO & Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_valuation",
+        "entity_scope": "Firm-Wide",
+        "group": "Regulatory & Governance",
+        "label": "Valuation Audit & 3rd-Party Review",
+        "value": "ASC 820 \u00b7 PwC (Annual Audit) \u00b7 Kroll (100% Level 3 Semi-Annual)",
+        "prior_value": null,
+        "effective_period": "Q3 2026",
+        "source_label": "Approved ILPA DDQ, p.2",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "David Chen, CFO"
+      },
+      {
+        "fact_id": "fact_target_size",
+        "entity_scope": "Fund IV",
+        "group": "Fund IV Terms",
+        "label": "Target Fund Size & Hard Cap",
+        "value": "$1.25B Target \u00b7 $1.50B Hard Cap ($680M First Close)",
+        "prior_value": null,
+        "effective_period": "Oct 14, 2026",
+        "source_label": "Fund IV PPM \u00a71, p.1",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_mgmt_fee",
+        "entity_scope": "Fund IV",
+        "group": "Fund IV Terms",
+        "label": "Management Fee & Offset",
+        "value": "2.00% Commitment (5-yr IP) \u2192 1.50% Net Invested \u00b7 100% Fee Offset",
+        "prior_value": null,
+        "effective_period": "Oct 14, 2026",
+        "source_label": "Fund IV PPM \u00a73, p.1",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_carry",
+        "entity_scope": "Fund IV",
+        "group": "Fund IV Terms",
+        "label": "Carried Interest & Waterfall",
+        "value": "20.0% Carry \u00b7 8.0% Preferred Return \u00b7 100% European Waterfall",
+        "prior_value": null,
+        "effective_period": "Oct 14, 2026",
+        "source_label": "Fund IV PPM \u00a74, p.2",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_gp_commit",
+        "entity_scope": "Fund IV",
+        "group": "Fund IV Terms",
+        "label": "GP Commitment",
+        "value": "3.0% of Commitments ($37.5M at target, 100% cash)",
+        "prior_value": null,
+        "effective_period": "Oct 14, 2026",
+        "source_label": "Fund IV PPM \u00a75, p.2",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_key_person",
+        "entity_scope": "Fund IV",
+        "group": "Fund IV Terms",
+        "label": "Key Person Provision",
+        "value": "Elena Vance & Marcus Sterling (or 2 of 4 SMDs) \u00b7 90-Day Cure",
+        "prior_value": null,
+        "effective_period": "Oct 14, 2026",
+        "source_label": "Fund IV PPM \u00a76, p.2",
+        "source_system": "SharePoint",
+        "locked": true,
+        "verified_by": "Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_irr",
+        "entity_scope": "Deals (Fund IV)",
+        "group": "Verified Performance",
+        "label": "Fund IV Net IRR / Gross IRR",
+        "value": "21.6% Net IRR \u00b7 28.4% Gross IRR (Equal Prominence)",
+        "prior_value": null,
+        "effective_period": "Sep 30, 2026",
+        "source_label": "Fund IV Track Record \u00b7 Q3 Letter, p.1",
+        "source_system": "S&P iLEVEL",
+        "locked": true,
+        "verified_by": "David Chen, CFO & Sarah Jenkins, CCO"
+      },
+      {
+        "fact_id": "fact_multiples",
+        "entity_scope": "Deals (Fund IV)",
+        "group": "Verified Performance",
+        "label": "Fund IV TVPI / DPI",
+        "value": "2.25x TVPI (MOIC) \u00b7 1.61x DPI ($712.0M Invested / $1,144.6M Realized)",
+        "prior_value": null,
+        "effective_period": "Sep 30, 2026",
+        "source_label": "Fund IV Track Record \u00b7 Q3 Letter, p.1",
+        "source_system": "S&P iLEVEL",
+        "locked": true,
+        "verified_by": "David Chen, CFO & Sarah Jenkins, CCO"
+      }
+    ],
+    "metric_definitions": [
+      {
+        "metric_id": "def_realized_moic",
+        "name": "Aggregate Realized MOIC",
+        "formula": "Total realized proceeds divided by total invested capital across realized transactions.",
+        "scope": "Applies to realized portfolio exits matching selected sector, region, or size filters.",
+        "governance": "Reconciled quarterly to S&P iLEVEL and CFO sign-off.",
+        "sec_rule": "SEC Rule 206(4)-1(d)(5) \u2014 Pair subset cuts with total Fund IV TVPI."
+      },
+      {
+        "metric_id": "def_net_irr",
+        "name": "Capital-Weighted Realized Net IRR",
+        "formula": "Capital-weighted net return after deducting 2.0%/1.5% management fees, fund expenses, and 20.0% carried interest.",
+        "scope": "As of September 30, 2026 across Fund IV transactions.",
+        "governance": "Verified against S&P iLEVEL quarterly valuation export.",
+        "sec_rule": "SEC Rule 206(4)-1(d)(1) \u2014 Mandatory equal prominence with Gross IRR."
+      },
+      {
+        "metric_id": "def_gross_irr",
+        "name": "Capital-Weighted Gross IRR",
+        "formula": "Capital-weighted pre-fee, pre-carry deal-level return across selected holdings.",
+        "scope": "Never presented standalone in external LP communications.",
+        "governance": "Always paired with Net IRR and fee disclosure footnote.",
+        "sec_rule": "SEC Rule 206(4)-1(d)(1) & (d)(2) \u2014 Requires Net pair + fee footnote."
+      },
+      {
+        "metric_id": "def_tvpi",
+        "name": "Total Value to Paid-In (TVPI)",
+        "formula": "Realized proceeds plus ASC 820 Fair Value of active holdings divided by total invested capital.",
+        "scope": "Covers all 18 realized and unrealized Fund IV portfolio companies.",
+        "governance": "Reconciled quarterly with PwC audit and Kroll Level 3 reviews.",
+        "sec_rule": "SEC Rule 206(4)-1(d)(2) \u2014 Disclose unrealized ASC 820 valuation basis."
+      },
+      {
+        "metric_id": "def_ev_threshold",
+        "name": "Enterprise Value Size Thresholds",
+        "formula": "Entry enterprise value in USD millions (strict cutoff: 'over $50M EV' excludes deals at or below $50.0M).",
+        "scope": "Applied consistently across bespoke LP performance cuts.",
+        "governance": "Standardized across Fund IV investor reporting.",
+        "sec_rule": "SEC Rule 206(4)-1(a)(2) \u2014 Substantiation backup retained on file."
+      }
+    ],
+    "routing_rules": [
+      {
+        "rule_id": "route_tax",
+        "topic": "Tax, IRS Nexus Audits & Cayman Blocker Structuring",
+        "owner_name": "David Chen",
+        "owner_role": "Chief Financial Officer (CFO)",
+        "trigger": "Missing approved document or tax-year 2026 inquiry",
+        "sla": "24 hours"
+      },
+      {
+        "rule_id": "route_valuation",
+        "topic": "ASC 820 Valuation Disputes & Kroll / PwC Audit Requests",
+        "owner_name": "David Chen",
+        "owner_role": "Chief Financial Officer (CFO)",
+        "trigger": "Level 3 mark challenge or non-standard valuation cut",
+        "sla": "24 hours"
+      },
+      {
+        "rule_id": "route_cyber",
+        "topic": "Cybersecurity, SOC 2 Exceptions & Penetration Testing",
+        "owner_name": "Alan Brooks",
+        "owner_role": "Chief Technology Officer (CTO)",
+        "trigger": "Custom InfoSec questionnaire or Q2\u2192Q3 policy drift",
+        "sla": "48 hours"
+      },
+      {
+        "rule_id": "route_compliance",
+        "topic": "SEC Marketing Rule Redlines, Side Letters & MFN Elections",
+        "owner_name": "Sarah Jenkins",
+        "owner_role": "Chief Compliance Officer (CCO)",
+        "trigger": "Any SEC Rule 206(4)-1 flag or non-standard LP side letter",
+        "sla": "Same day"
+      },
+      {
+        "rule_id": "route_esg",
+        "topic": "ESG Materiality, UN PRI & Scope 1/2 GHG Disclosures",
+        "owner_name": "Priya Nair",
+        "owner_role": "Partner & ESG Committee Chair",
+        "trigger": "Bespoke LP ESG/DEI template not covered by ILPA DDQ",
+        "sla": "48 hours"
+      }
+    ],
+    "summary": {
+      "entity_classes": 6,
+      "locked_facts": 12,
+      "total_facts": 12,
+      "metric_definitions": 5,
+      "routing_rules": 5
+    }
+  },
+  "pension_packets": [
+    {
+      "packet_id": "pkt_calpers_nov26",
+      "pension_name": "CalPERS (California Public Employees' Retirement System)",
+      "meeting_title": "Investment Committee Public Board Packet \u2014 Private Equity Program",
+      "meeting_date": "November 16, 2026",
+      "page_count": 142,
+      "source_connector": "Preqin \u00b7 Public Filing",
+      "consultant": "Meketa Investment Group",
+      "pe_pacing_budget": "$14.5B FY2027 Annual PE Pacing ($1.8B Remaining in NA Mid-Market Buyout)",
+      "mandate_fit": "High Fit \u2014 Actively expanding North American healthcare & vertical software buyouts ($50M\u2013$200M EV)",
+      "recommended_managers": [
+        {
+          "manager": "HarborView Partners VIII",
+          "strategy": "NA Middle-Market Buyout",
+          "amount": "$250M",
+          "status": "Recommended for Approval",
+          "page_ref": "p. 64"
+        },
+        {
+          "manager": "Meridian Capital Partners IV",
+          "strategy": "NA Healthcare & Vertical Software Buyout",
+          "amount": "$150M (Under Diligence)",
+          "status": "Operational Diligence Stage",
+          "page_ref": "p. 78"
+        },
+        {
+          "manager": "Summit Peak Private Credit IV",
+          "strategy": "Direct Lending",
+          "amount": "$175M",
+          "status": "Approved",
+          "page_ref": "p. 92"
+        }
+      ],
+      "key_takeaways": [
+        "Staff emphasized preference for control buyout GPs with verified realized DPI above 1.25x and low entry leverage (< 4.5x EBITDA) \u2014 directly matching Meridian Fund IV (1.61x DPI, 4.2x entry leverage).",
+        "Consultant Meketa flagged healthcare outpatient services and compliance software as priority resilient themes for FY2027.",
+        "Operational Due Diligence checklist specifically mandates SOC 2 Type II certification and quarterly third-party penetration testing (p. 112).",
+        "Next formal Investment Committee vote window closes December 14, 2026; final DDQ submission requested by November 15."
+      ],
+      "crm_status": "Salesforce Opp #OPP-4821 \u00b7 Stage: Operational Diligence \u00b7 Lead: Rich Torres"
+    },
+    {
+      "packet_id": "pkt_trs_oct26",
+      "pension_name": "Teacher Retirement System of Texas (TRS)",
+      "meeting_title": "Board of Trustees Investment Management Division Packet",
+      "meeting_date": "October 29, 2026",
+      "page_count": 118,
+      "source_connector": "Preqin \u00b7 Public Filing",
+      "consultant": "Albourne Partners",
+      "pe_pacing_budget": "$4.2B FY2027 Buyout & Co-Investment Allocation",
+      "mandate_fit": "High Fit \u2014 Seeking mid-market buyout managers offering 0% fee / 0% carry co-investment rights",
+      "recommended_managers": [
+        {
+          "manager": "Alder Ridge Industrial Partners V",
+          "strategy": "Industrial Technology Buyout",
+          "amount": "$200M",
+          "status": "Approved",
+          "page_ref": "p. 41"
+        },
+        {
+          "manager": "Crescendo Healthcare Equity III",
+          "strategy": "Healthcare Services",
+          "amount": "$125M",
+          "status": "Recommended for Approval",
+          "page_ref": "p. 55"
+        }
+      ],
+      "key_takeaways": [
+        "TRS Private Markets staff noted 35% of FY2027 PE deployment will target co-investments alongside existing or newly onboarded GPs with 0% fee / 0% carry structures (p. 34) \u2014 matches Meridian's $50M+ LP co-invest terms.",
+        "Board requested tighter GP alignment (minimum 2.5% cash GP commitment); Meridian's 3.0% ($37.5M) 100% cash GP commit exceeds threshold.",
+        "Albourne highlighted European waterfall structures as preferred over deal-by-deal carry."
+      ],
+      "crm_status": "Salesforce Opp #OPP-4904 \u00b7 Stage: Initial Outreach \u00b7 Lead: Hannah Morales"
+    },
+    {
+      "packet_id": "pkt_wsib_oct26",
+      "pension_name": "Washington State Investment Board (WSIB)",
+      "meeting_title": "Private Markets Committee Meeting Materials",
+      "meeting_date": "October 22, 2026",
+      "page_count": 96,
+      "source_connector": "PitchBook \u00b7 Public Filing",
+      "consultant": "Hamilton Lane",
+      "pe_pacing_budget": "$3.6B Private Equity Re-Up & Selective New GP Pacing",
+      "mandate_fit": "Selective Fit \u2014 Prioritizing GPs with proven realized exits since 2024",
+      "recommended_managers": [
+        {
+          "manager": "Northstar Software Capital VI",
+          "strategy": "Vertical Software Buyout",
+          "amount": "$300M",
+          "status": "Approved (Re-Up)",
+          "page_ref": "p. 29"
+        },
+        {
+          "manager": "Bayside Middle Market IV",
+          "strategy": "Diversified Buyout",
+          "amount": "$150M",
+          "status": "Under Review",
+          "page_ref": "p. 48"
+        }
+      ],
+      "key_takeaways": [
+        "Hamilton Lane presentation emphasized liquidity generation: GPs with strong 2024\u20132025 exit realizations are moving to the top of WSIB's 2027 new-relationship queue (p. 19).",
+        "Meridian's 8 realized exits completed in 2024\u20132025 ($934.2M realized proceeds, 2.62x MOIC, 23.5% Net IRR) directly address WSIB's top diligence filter.",
+        "ESG Data Convergence Initiative (EDCI) Scope 1 & 2 portfolio reporting cited as standard expectation for all new commitments (p. 73)."
+      ],
+      "crm_status": "Salesforce Opp #OPP-4918 \u00b7 Stage: Prospecting \u00b7 Lead: Marcus Reid"
+    }
+  ],
+  "scheduled_tasks": {
+    "tasks": [
+      {
+        "task_id": "task_friday_prospects",
+        "name": "Weekly Top 20 Active LP Prospects Digest",
+        "cadence": "Every Friday \u00b7 8:00 AM ET",
+        "enabled": true,
+        "sources": [
+          "Salesforce",
+          "Preqin",
+          "Microsoft Outlook"
+        ],
+        "delivery": "Outlook Email \u2192 IR & Managing Partners",
+        "last_run": "2026-12-25 08:00",
+        "next_run": "2027-01-01 08:00",
+        "description": "Synthesizes active Salesforce opportunities with fresh Preqin mandate updates and recent Outlook replies into an executive pipeline briefing.",
+        "preview_headline": "Fund IV Active Pipeline \u2014 Top Priority Prospects ($1.04B Weighted Pipeline)",
+        "preview_rows": [
+          {
+            "col1": "CalPERS PE Allocation",
+            "col2": "$150M \u00b7 Op Diligence",
+            "col3": "DDQ due Nov 15; Q-12 routed to CFO",
+            "col4": "Action Needed"
+          },
+          {
+            "col1": "Harvard Management Co.",
+            "col2": "$100M \u00b7 Partner Call",
+            "col3": "Elena Vance roadshow call tomorrow 10 AM",
+            "col4": "Brief Ready"
+          },
+          {
+            "col1": "Teacher Retirement System of Texas",
+            "col2": "$150M \u00b7 Intro Stage",
+            "col3": "Board packet confirmed 0/0 co-invest appetite",
+            "col4": "Send Intro Deck"
+          },
+          {
+            "col1": "GIC Co-Investment Desk",
+            "col2": "$125M \u00b7 Co-Invest Diligence",
+            "col3": "Sent approved co-invest fee terms yesterday",
+            "col4": "Follow Up Mon"
+          },
+          {
+            "col1": "Oregon PERS (Mercer)",
+            "col2": "$75M \u00b7 Operational Review",
+            "col3": "Confirmed Q3 quarterly pen-testing upgrade",
+            "col4": "On Track"
+          },
+          {
+            "col1": "Washington State Investment Board",
+            "col2": "$150M \u00b7 Prospecting",
+            "col3": "Highlight 2024\u20132025 exit DPI (2.62x MOIC)",
+            "col4": "Schedule Call"
+          }
+        ]
+      },
+      {
+        "task_id": "task_pension_packets",
+        "name": "Public Pension Board Packet Alerts",
+        "cadence": "Every Monday \u00b7 7:30 AM ET",
+        "enabled": true,
+        "sources": [
+          "Preqin",
+          "PitchBook",
+          "Salesforce"
+        ],
+        "delivery": "Outlook Email \u2192 Fundraising Sales Team",
+        "last_run": "2026-12-28 07:30",
+        "next_run": "2027-01-04 07:30",
+        "description": "Monitors newly posted public pension investment committee packets and extracts manager recommendations, check sizes, consultants, and open pacing budgets.",
+        "preview_headline": "3 New Public Pension Packets Analyzed (356 Pages Reviewed)",
+        "preview_rows": [
+          {
+            "col1": "CalPERS (142 pp.)",
+            "col2": "Meketa \u00b7 $1.8B Open NA Buyout",
+            "col3": "Meridian Fund IV listed in Op Diligence (p. 78)",
+            "col4": "High Priority"
+          },
+          {
+            "col1": "Texas TRS (118 pp.)",
+            "col2": "Albourne \u00b7 $4.2B FY27 Pacing",
+            "col3": "35% earmarked for 0% fee / 0% carry co-invests",
+            "col4": "Strong Fit"
+          },
+          {
+            "col1": "WSIB (96 pp.)",
+            "col2": "Hamilton Lane \u00b7 $3.6B Pacing",
+            "col3": "Prioritizing GPs with strong 2024\u201325 realized exits",
+            "col4": "Outreach Ready"
+          }
+        ]
+      },
+      {
+        "task_id": "task_quarterly_refresh",
+        "name": "Quarterly Loopio & Pitchbook Freshness Audit",
+        "cadence": "1st Business Day Post-Quarter Close",
+        "enabled": true,
+        "sources": [
+          "Loopio",
+          "SharePoint",
+          "S&P iLEVEL"
+        ],
+        "delivery": "Compliance Check Queue + CCO Email",
+        "last_run": "2026-10-25 09:00",
+        "next_run": "2027-01-18 09:00",
+        "description": "Compares every approved Loopio Q&A entry and active pitchbook against newly signed-off quarterly numbers and flags stale metrics or policy drift.",
+        "preview_headline": "Q3 2026 Close Audit \u2014 4 Items Flagged for Refresh",
+        "preview_rows": [
+          {
+            "col1": "Loopio #LP-114 (Cybersecurity)",
+            "col2": "Policy Drift",
+            "col3": "Still cites Q2 semi-annual pen-testing; Q3 is quarterly",
+            "col4": "Update Ready"
+          },
+          {
+            "col1": "Fund IV Teaser Slide 6",
+            "col2": "Stale Metric",
+            "col3": "Shows Q2 DPI (1.42x) instead of Q3 verified 1.61x",
+            "col4": "Flagged"
+          },
+          {
+            "col1": "Loopio #LP-008 (Headcount)",
+            "col2": "Verified Match",
+            "col3": "58 FTE (26 Investment) matches Q3 Approved ILPA DDQ",
+            "col4": "Current"
+          }
+        ]
+      },
+      {
+        "task_id": "task_ddq_sla",
+        "name": "Active DDQ Deadlines & SME Escalation Nudge",
+        "cadence": "Daily \u00b7 9:00 AM ET",
+        "enabled": true,
+        "sources": [
+          "DDQs & RFPs",
+          "Microsoft Outlook"
+        ],
+        "delivery": "Outlook Email \u2192 Assigned SMEs & IR Lead",
+        "last_run": "2026-12-29 09:00",
+        "next_run": "2026-12-30 09:00",
+        "description": "Tracks open LP questionnaire deadlines, pending CFO/CTO escalations, and unresolved SEC Marketing Rule flags before submission.",
+        "preview_headline": "Open Diligence Items Requiring Sign-Off",
+        "preview_rows": [
+          {
+            "col1": "CalPERS DDQ \u00b7 Q-12",
+            "col2": "Owner: David Chen (CFO)",
+            "col3": "2026 IRS nexus / Cayman blocker tax disclosure",
+            "col4": "24h SLA"
+          },
+          {
+            "col1": "CalPERS DDQ \u00b7 Q-06 & Q-07",
+            "col2": "Owner: Sarah Jenkins (CCO)",
+            "col3": "SEC Marketing Rule redlines ready for approval",
+            "col4": "Same Day"
+          }
+        ]
+      }
+    ],
+    "active_count": 4,
+    "total_count": 4
+  }
+}

@@ -1,0 +1,19 @@
+Deal Name,Sector,Geography,Entry Year,Exit Year,Enterprise Value ($M),Status,Invested Capital ($M),Realized Value ($M),Total Value ($M),Gross IRR (%),Net IRR (%),MOIC
+MedVantage Diagnostics,Healthcare,North America,2020,2024,145.0,Realized,52.0,150.8,150.8,31.2,24.4,2.9
+Apex Orthopedic Partners,Healthcare,North America,2020,2023,88.0,Realized,34.0,81.6,81.6,29.8,23.1,2.4
+ClearPath Clinical Labs,Healthcare,North America,2021,2025,112.0,Realized,44.0,105.6,105.6,26.4,20.1,2.4
+Veridian Behavioral Health,Healthcare,North America,2021,2024,64.0,Realized,28.0,64.4,64.4,32.1,24.9,2.3
+Harbor Dental Care,Healthcare,North America,2020,2023,38.0,Realized,16.0,28.8,28.8,19.5,14.2,1.8
+Helios BioSystems,Healthcare,North America,2023,,95.0,Unrealized,38.0,0.0,64.6,22.8,16.5,1.7
+Nordic MedTech AB,Healthcare,Europe,2020,2024,120.0,Realized,42.0,96.6,96.6,25.4,19.2,2.3
+Stratos ERP Solutions,Vertical Software,North America,2020,2024,165.0,Realized,58.0,179.8,179.8,38.3,30.6,3.1
+Covalent Compliance Cloud,Vertical Software,North America,2021,2025,130.0,Realized,46.0,128.8,128.8,31.4,24.2,2.8
+Kestrel Fleet Analytics,Vertical Software,Europe,2022,,92.0,Unrealized,36.0,0.0,72.0,27.6,20.8,2.0
+Redwood LegalTech,Vertical Software,North America,2023,,118.0,Unrealized,48.0,0.0,86.4,26.2,19.4,1.8
+Vellum Practice Systems,Vertical Software,North America,2024,,84.0,Unrealized,34.0,0.0,47.6,22.1,15.8,1.4
+Precision Grid Controls,Industrial Tech,North America,2020,2023,108.0,Realized,40.0,100.0,100.0,32.5,25.1,2.5
+Rheinland Automation GmbH,Industrial Tech,Europe,2021,2025,134.0,Realized,48.0,105.6,105.6,24.8,18.4,2.2
+Boreal Thermal Systems,Industrial Tech,North America,2022,,76.0,Unrealized,30.0,0.0,57.0,24.2,17.6,1.9
+Cobalt Photonics,Industrial Tech,North America,2024,,142.0,Unrealized,54.0,0.0,81.0,27.9,21.0,1.5
+Alder Fiduciary Services,Financial Services,North America,2021,2025,98.0,Realized,38.0,102.6,102.6,32.0,24.7,2.7
+Thames Actuarial Partners,Financial Services,Europe,2022,,72.0,Unrealized,26.0,0.0,46.8,25.0,18.8,1.8
