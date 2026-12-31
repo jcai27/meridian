@@ -52,6 +52,7 @@ type TaskModule =
 
 export default function MeridianApp() {
   const [activeModule, setActiveModule] = useState<TaskModule>("home");
+  const [myWorkPendingCount, setMyWorkPendingCount] = useState<number>(5);
   const [role, setRole] = useState<UserRole>("Compliance Officer");
   const [vault, setVault] = useState<VaultResponse | null>(null);
   const [connectorsState, setConnectorsState] =
@@ -271,7 +272,7 @@ export default function MeridianApp() {
       label: "My Work",
       subtitle: "Approvals & today's briefs",
       icon: <CheckSquare className="w-4 h-4" />,
-      meta: "5",
+      meta: `${myWorkPendingCount}`,
     },
     {
       id: "pipeline",
@@ -381,9 +382,9 @@ export default function MeridianApp() {
         </div>
 
         {/* Task-Specific Navigation */}
-        <div className="flex-1 overflow-y-auto px-3 py-4 space-y-6">
-          <div className="space-y-1">
-            <div className="px-2.5 pb-1.5 text-[10px] font-bold uppercase tracking-[0.11em] text-[#7D7A72]">
+        <div className="flex-1 overflow-y-auto px-3 py-3 space-y-4">
+          <div className="space-y-0.5">
+            <div className="px-2.5 pb-1 text-[10px] font-bold uppercase tracking-[0.11em] text-[#7D7A72]">
               Workflows
             </div>
             {navItems.map((item) => {
@@ -392,7 +393,7 @@ export default function MeridianApp() {
                 <button
                   key={item.id}
                   onClick={() => setActiveModule(item.id)}
-                  className={`w-full relative flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer ${
+                  className={`w-full relative flex items-center justify-between px-3 py-2 rounded-lg text-left transition cursor-pointer ${
                     active
                       ? "bg-[#2A2926] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-[#3D3B37]"
                       : "text-[#B5B1A7] hover:bg-[#1F1E1C] hover:text-white"
@@ -445,13 +446,13 @@ export default function MeridianApp() {
           </div>
 
           {/* System Section (Connectors & Master Data) */}
-          <div className="pt-4 border-t border-[#262523] space-y-1">
-            <div className="px-2.5 pb-1.5 text-[10px] font-bold uppercase tracking-[0.11em] text-[#7D7A72]">
+          <div className="pt-3 border-t border-[#262523] space-y-0.5">
+            <div className="px-2.5 pb-1 text-[10px] font-bold uppercase tracking-[0.11em] text-[#7D7A72]">
               System
             </div>
             <button
               onClick={() => setActiveModule("connectors")}
-              className={`w-full relative flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer ${
+              className={`w-full relative flex items-center justify-between px-3 py-2 rounded-lg text-left transition cursor-pointer ${
                 activeModule === "connectors"
                   ? "bg-[#2A2926] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-[#3D3B37]"
                   : "text-[#B5B1A7] hover:bg-[#1F1E1C] hover:text-white"
@@ -500,7 +501,7 @@ export default function MeridianApp() {
 
             <button
               onClick={() => setActiveModule("master_data")}
-              className={`w-full relative flex items-center justify-between px-3 py-2.5 rounded-lg text-left transition cursor-pointer ${
+              className={`w-full relative flex items-center justify-between px-3 py-2 rounded-lg text-left transition cursor-pointer ${
                 activeModule === "master_data"
                   ? "bg-[#2A2926] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.06)] ring-1 ring-[#3D3B37]"
                   : "text-[#B5B1A7] hover:bg-[#1F1E1C] hover:text-white"
@@ -683,6 +684,7 @@ export default function MeridianApp() {
           {activeModule === "my_work" && (
             <MyWorkView
               onOpenModule={(id) => setActiveModule(id as TaskModule)}
+              onPendingCountChange={setMyWorkPendingCount}
             />
           )}
 

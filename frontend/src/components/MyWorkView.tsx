@@ -74,12 +74,12 @@ const INITIAL_WORK_ITEMS: WorkItem[] = [
     id: "mw_hmc_crm",
     initials: "HM",
     title: "Approve Salesforce debrief from 10:30 AM Harvard Mgmt Co. call",
-    subtitle: "2 field changes staged · $75M → $100M",
+    subtitle: "3 field changes staged · $75M → $100M",
     investor: "Harvard Management Co.",
     tag: "CRM Approval",
     urgency: "Today",
     kind: "crm_diff",
-    why: "Two Salesforce fields need your approval based on your 10:30 AM call notes with Claire Whitman. Nothing writes until you click Approve.",
+    why: "Three Salesforce fields need your approval based on your 10:30 AM call notes with Claire Whitman. Nothing writes until you click Approve.",
     sources: ["Salesforce", "Outlook Calendar", "Call Debrief"],
     crmSystem: "Salesforce",
     opportunityId: "OPP-4812",
@@ -261,9 +261,13 @@ const TODAY_MEETINGS = [
 
 interface MyWorkViewProps {
   onOpenModule: (moduleId: string) => void;
+  onPendingCountChange?: (count: number) => void;
 }
 
-export function MyWorkView({ onOpenModule }: MyWorkViewProps) {
+export function MyWorkView({
+  onOpenModule,
+  onPendingCountChange,
+}: MyWorkViewProps) {
   const [items, setItems] = useState<WorkItem[]>(INITIAL_WORK_ITEMS);
   const [tab, setTab] = useState<WorkTab>("needs_you");
   const [selectedId, setSelectedId] = useState<string>(INITIAL_WORK_ITEMS[0].id);
@@ -294,30 +298,43 @@ export function MyWorkView({ onOpenModule }: MyWorkViewProps) {
 
   const approveItem = (item: WorkItem) => {
     const undoCode = `ACT-${Math.floor(1000 + Math.random() * 9000)}`;
-    setItems((prev) =>
-      prev.map((x) =>
+    setItems((prev) => {
+      const next = prev.map((x) =>
         x.id === item.id
           ? {
               ...x,
-              tab: "handled",
+              tab: "handled" as WorkTab,
               handledAt: "Just now",
               undoId: undoCode,
             }
           : x
-      )
-    );
+      );
+      onPendingCountChange?.(
+        next.filter((i) => i.tab === "needs_you").length
+      );
+      return next;
+    });
     setEditingDraft(false);
     showToast(`Approved & verified (${undoCode}). Moved to Handled.`);
   };
 
   const undoItem = (item: WorkItem) => {
-    setItems((prev) =>
-      prev.map((x) =>
+    setItems((prev) => {
+      const next = prev.map((x) =>
         x.id === item.id
-          ? { ...x, tab: "needs_you", handledAt: undefined, undoId: undefined }
+          ? {
+              ...x,
+              tab: "needs_you" as WorkTab,
+              handledAt: undefined,
+              undoId: undefined,
+            }
           : x
-      )
-    );
+      );
+      onPendingCountChange?.(
+        next.filter((i) => i.tab === "needs_you").length
+      );
+      return next;
+    });
     setTab("needs_you");
     setSelectedId(item.id);
     showToast(`Reverted ${item.undoId || "action"} back to Needs You.`);
