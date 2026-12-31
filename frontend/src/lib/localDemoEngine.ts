@@ -1139,6 +1139,66 @@ class LocalDemoEngine {
     }
 
     if (
+      lower.includes("prep me") ||
+      lower.includes("prep memo") ||
+      lower.includes("meeting prep") ||
+      lower.includes("1:00")
+    ) {
+      const targetLp = lower.includes("harvard")
+        ? "Harvard Management Co."
+        : lower.includes("texas") || lower.includes("trs")
+        ? "Texas TRS"
+        : "CalPERS Investment Staff";
+      return {
+        run_id: `run_${Date.now()}`,
+        prompt,
+        agent_name: "Meeting Prep Agent",
+        status: "Completed",
+        cadence: null,
+        connectors_used: ["Salesforce", "Microsoft Outlook", "Preqin", "Board Filings"],
+        steps: [
+          `Matched canonical investor record for ${targetLp} across Salesforce, Outlook, and Preqin`,
+          "Checked open promises and prior threads in Microsoft Outlook",
+          "Extracted FY27 private equity pacing and consultant notes from the 142-page November board packet",
+          "Assembled 1-page Meeting Prep Memo with verified source on every fact",
+        ],
+        summary: `Your 1-page Meeting Prep Memo for ${targetLp} is ready — every fact is linked to its verified source.`,
+        deliverable_type: "prep_memo",
+        deliverable: {
+          investor: targetLp,
+          meeting_time: "Today · 1:00 PM ET",
+          subject: "Onsite Diligence — Meridian Fund IV",
+          goal: "Lock in a target Operational Diligence sign-off date for CalPERS's $150M Fund IV commitment and close out the open SOC 2 follow-up before Rich Torres raises it.",
+          overview: [
+            { label: "Plan Assets", value: "$495B AUM", source: "Preqin" },
+            { label: "Consultant", value: "Meketa", source: "eVestment" },
+            { label: "Target Ticket", value: "$150M (Fund IV)", source: "Salesforce" },
+            { label: "Stage", value: "Operational Diligence", source: "Salesforce" },
+          ],
+          points: [
+            {
+              heading: "Why now",
+              text: "November board packet confirmed a $14B–$16B FY27 private equity pacing target with an explicit shift toward mid-market healthcare and vertical software buyouts.",
+              source: "Board Packet p. 42",
+            },
+            {
+              heading: "What we owe them",
+              text: "Schellman SOC 2 Type II summary and Q3 2026 Investor Letter promised on Dec 9. Draft email is already staged in My Work for one-click send.",
+              source: "Outlook",
+            },
+            {
+              heading: "Watch out for",
+              text: "Our Q2 submission stated annual penetration testing; Meridian upgraded to semi-annual testing in Q3. Flag the upgrade proactively so diligence doesn't read it as a conflict.",
+              source: "Q2 DDQ Archive",
+            },
+          ],
+        },
+        tasks_state: clone(this.scheduledTasks),
+        ran_at: now,
+      };
+    }
+
+    if (
       lower.includes("top 20") ||
       lower.includes("prospect") ||
       lower.includes("pipeline") ||

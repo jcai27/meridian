@@ -250,9 +250,9 @@ export function LPDeskView() {
     }
   };
 
-  const markCrmPushed = (id: string) => {
+  const markCrmPushed = (id: string, pushed = true) => {
     setCrmNotes((prev) =>
-      prev.map((n) => (n.id === id ? { ...n, pushed: true } : n))
+      prev.map((n) => (n.id === id ? { ...n, pushed } : n))
     );
   };
 
@@ -523,16 +523,24 @@ export function LPDeskView() {
 
           {activeCrmEntry && crmDraft && (
             activeCrmEntry.pushed ? (
-              <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#ECFDF5] border border-[#BBF7D0] text-xs font-semibold text-[#166534]">
-                <Check className="w-3.5 h-3.5" />
-                Synced to {crmDraft.crm_system}
-              </span>
+              <div className="flex items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#ECFDF5] border border-[#BBF7D0] text-xs font-semibold text-[#166534]">
+                  <Check className="w-3.5 h-3.5" />
+                  Verified in {crmDraft.crm_system}
+                </span>
+                <button
+                  onClick={() => markCrmPushed(activeCrmEntry.id, false)}
+                  className="px-3 py-1.5 rounded-lg border border-[#D4D0C7] bg-white hover:bg-[#EFECE6] text-xs font-semibold text-[#141413] cursor-pointer"
+                >
+                  Undo
+                </button>
+              </div>
             ) : (
               <button
-                onClick={() => markCrmPushed(activeCrmEntry.id)}
+                onClick={() => markCrmPushed(activeCrmEntry.id, true)}
                 className="px-4 py-1.5 rounded-lg bg-[#141413] hover:bg-[#2B2A27] text-white text-xs font-semibold cursor-pointer shadow-sm"
               >
-                Push to {crmDraft.crm_system}
+                Approve &amp; Push to {crmDraft.crm_system}
               </button>
             )
           )}
@@ -572,32 +580,61 @@ export function LPDeskView() {
               </select>
             </div>
 
-            {/* Structured Key Fields */}
+            {/* Before / After Diff Approval Table */}
             {!creatingCrm && crmDraft && (
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-[13px] bg-[#FAF9F6] border border-[#E6E4DD] rounded-lg p-4">
-                <div>
-                  <div className="text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#66635B]">
-                    Primary Contact
-                  </div>
-                  <div className="mt-1 font-semibold text-[#141413]">
-                    {crmDraft.contact}
-                  </div>
+              <div className="space-y-2.5">
+                <div className="text-[11px] font-bold uppercase tracking-[0.09em] text-[#57554F]">
+                  Proposed {crmDraft.crm_system} Changes (Before → After)
                 </div>
-                <div>
-                  <div className="text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#66635B]">
-                    Stage Update
-                  </div>
-                  <div className="mt-1 font-semibold text-[#15803D]">
-                    {crmDraft.stage_update}
-                  </div>
-                </div>
-                <div>
-                  <div className="text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#66635B]">
-                    Est. Commitment
-                  </div>
-                  <div className="mt-1 font-mono font-bold text-[#141413]">
-                    {crmDraft.estimated_commitment}
-                  </div>
+                <div className="border border-[#DCD8CF] rounded-lg overflow-hidden">
+                  <table className="w-full text-[13px] text-left border-collapse">
+                    <thead className="bg-[#F3F2EC] border-b border-[#DCD8CF] text-[10.5px] font-bold uppercase tracking-[0.07em] text-[#57554F]">
+                      <tr>
+                        <th className="py-2.5 pl-4 pr-3">Field</th>
+                        <th className="py-2.5 px-3">Before</th>
+                        <th className="py-2.5 pl-3 pr-4">After Approval</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#ECEAE4]">
+                      <tr>
+                        <td className="py-3 pl-4 pr-3 font-semibold text-[#141413]">
+                          Primary Contact
+                        </td>
+                        <td className="py-3 px-3 text-[#78746C]">
+                          {crmDraft.contact}
+                        </td>
+                        <td className="py-3 pl-3 pr-4 font-semibold text-[#141413]">
+                          {crmDraft.contact} (Logged)
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 pl-4 pr-3 font-semibold text-[#141413]">
+                          Pipeline Stage
+                        </td>
+                        <td className="py-3 px-3 text-[#8A877E] line-through">
+                          {crmDraft.stage_update.includes("→")
+                            ? crmDraft.stage_update.split("→")[0].trim()
+                            : "Intro Diligence"}
+                        </td>
+                        <td className="py-3 pl-3 pr-4 font-semibold text-[#15803D]">
+                          {crmDraft.stage_update.includes("→")
+                            ? crmDraft.stage_update.split("→")[1].trim()
+                            : crmDraft.stage_update}
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 pl-4 pr-3 font-semibold text-[#141413]">
+                          Est. Commitment
+                        </td>
+                        <td className="py-3 px-3 font-mono text-[#8A877E] line-through">
+                          $100M
+                        </td>
+                        <td className="py-3 pl-3 pr-4 font-mono font-bold text-[#15803D]">
+                          {crmDraft.estimated_commitment}
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
                 </div>
               </div>
             )}

@@ -371,7 +371,7 @@ export interface AgentRunResult {
   connectors_used: string[];
   steps: string[];
   summary: string;
-  deliverable_type: "table" | "packet" | "crm" | "compliance" | "draft";
+  deliverable_type: "table" | "packet" | "crm" | "compliance" | "draft" | "prep_memo";
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   deliverable: any;
   tasks_state: ScheduledTasksResponse;

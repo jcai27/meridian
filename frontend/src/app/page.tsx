@@ -3,10 +3,12 @@
 import React, { useEffect, useState } from "react";
 import {
   BarChart3,
+  CheckSquare,
   Database,
   FileSpreadsheet,
   FolderLock,
   Home,
+  LayoutDashboard,
   Mail,
   Plug,
   Scale,
@@ -33,9 +35,13 @@ import { ComplianceReviewView } from "@/components/ComplianceReviewView";
 import { ConnectorsView } from "@/components/ConnectorsView";
 import { MasterDataView } from "@/components/MasterDataView";
 import { AgentHomeView } from "@/components/AgentHomeView";
+import { MyWorkView } from "@/components/MyWorkView";
+import { PipelineDashboardView } from "@/components/PipelineDashboardView";
 
 type TaskModule =
   | "home"
+  | "my_work"
+  | "pipeline"
   | "vault"
   | "ddqs"
   | "track_record"
@@ -259,6 +265,20 @@ export default function MeridianApp() {
       subtitle: "Agents & schedules",
       icon: <Home className="w-4 h-4" />,
       meta: tasksState ? `${tasksState.active_count}` : undefined,
+    },
+    {
+      id: "my_work",
+      label: "My Work",
+      subtitle: "Approvals & today's briefs",
+      icon: <CheckSquare className="w-4 h-4" />,
+      meta: "5",
+    },
+    {
+      id: "pipeline",
+      label: "Pipeline",
+      subtitle: "LP health & unified records",
+      icon: <LayoutDashboard className="w-4 h-4" />,
+      meta: "6",
     },
     {
       id: "vault",
@@ -656,6 +676,18 @@ export default function MeridianApp() {
             <AgentHomeView
               tasksState={tasksState}
               onTasksUpdated={setTasksState}
+              onOpenModule={(id) => setActiveModule(id as TaskModule)}
+            />
+          )}
+
+          {activeModule === "my_work" && (
+            <MyWorkView
+              onOpenModule={(id) => setActiveModule(id as TaskModule)}
+            />
+          )}
+
+          {activeModule === "pipeline" && (
+            <PipelineDashboardView
               onOpenModule={(id) => setActiveModule(id as TaskModule)}
             />
           )}

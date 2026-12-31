@@ -25,16 +25,15 @@ interface AgentHomeViewProps {
 
 const QUICK_PROMPTS = [
   {
+    label: "Prep me for CalPERS at 1:00 PM",
+    prompt: "Prep me for CalPERS at 1:00 PM",
+    cadence: null,
+  },
+  {
     label: "Friday top 20 prospects",
     prompt:
       "Every Friday at 8 AM, pull our top 20 active Salesforce prospects and send a pipeline digest",
     cadence: "Every Friday · 8:00 AM ET",
-  },
-  {
-    label: "Analyze CalPERS board packet",
-    prompt:
-      "Analyze the latest CalPERS 142-page board packet and extract recommended managers and open PE pacing",
-    cadence: null,
   },
   {
     label: "Push call notes to Salesforce",
@@ -417,6 +416,80 @@ export function AgentHomeView({
                               </div>
                             )
                           )}
+                        </div>
+                      </div>
+                    )}
+
+                  {/* 1-Page Sourced Meeting Prep Memo Deliverable */}
+                  {activeRun.deliverable_type === "prep_memo" &&
+                    activeRun.deliverable && (
+                      <div className="space-y-4">
+                        <div className="rounded-xl bg-[#141413] text-white p-5 space-y-1.5">
+                          <div className="flex items-center justify-between text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#B8B4AA]">
+                            <span>The Goal for This Meeting</span>
+                            <span>{activeRun.deliverable.meeting_time}</span>
+                          </div>
+                          <div className="text-[14.5px] font-medium leading-relaxed">
+                            {activeRun.deliverable.goal}
+                          </div>
+                        </div>
+
+                        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                          {activeRun.deliverable.overview.map(
+                            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                            (ov: any) => (
+                              <div
+                                key={ov.label}
+                                className="p-3 rounded-lg bg-[#FAF9F6] border border-[#E6E4DD]"
+                              >
+                                <div className="text-[10px] font-bold uppercase tracking-[0.06em] text-[#78746C]">
+                                  {ov.label}
+                                </div>
+                                <div className="mt-1 text-xs font-bold text-[#141413]">
+                                  {ov.value}
+                                </div>
+                                <div className="mt-0.5 text-[10px] font-mono text-[#78746C]">
+                                  {ov.source}
+                                </div>
+                              </div>
+                            )
+                          )}
+                        </div>
+
+                        <div className="space-y-3 pt-1">
+                          {activeRun.deliverable.points.map(
+                            // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                            (pt: any) => (
+                              <div key={pt.heading} className="space-y-1">
+                                <div className="flex items-center gap-2">
+                                  <span className="text-xs font-bold uppercase tracking-[0.06em] text-[#141413]">
+                                    {pt.heading}
+                                  </span>
+                                  <span className="px-1.5 py-0.5 rounded bg-[#F3F2EC] border border-[#DCD8CF] font-mono text-[10px] font-semibold text-[#57554F]">
+                                    {pt.source}
+                                  </span>
+                                </div>
+                                <p className="text-[13.5px] text-[#2D2C29] leading-[1.7]">
+                                  {pt.text}
+                                </p>
+                              </div>
+                            )
+                          )}
+                        </div>
+
+                        <div className="flex items-center gap-2 pt-2">
+                          <button
+                            onClick={() => onOpenModule("my_work")}
+                            className="px-3.5 py-1.5 rounded-lg bg-[#141413] hover:bg-[#2B2A27] text-white text-xs font-semibold cursor-pointer"
+                          >
+                            Open Follow-Up Draft in My Work
+                          </button>
+                          <button
+                            onClick={() => onOpenModule("pipeline")}
+                            className="px-3 py-1.5 rounded-lg border border-[#D4D0C7] text-xs font-semibold text-[#3B3A36] hover:bg-[#F5F4F0] cursor-pointer"
+                          >
+                            View Canonical Investor Record
+                          </button>
                         </div>
                       </div>
                     )}
